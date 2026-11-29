@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T04:48:38+08:00",
+  "generated": "2026-11-29T09:55:54+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 14918035,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -49,7 +49,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-11-29T04:48:38+08:00"
+      "选入时间": "2026-11-29T09:55:54+08:00"
     },
     {
       "id": 3993904369,
@@ -85,54 +85,87 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-11-29T04:48:38+08:00"
+      "选入时间": "2026-11-29T09:55:54+08:00"
     },
     {
-      "id": 596714637,
-      "标题": "【原生·一手】OpenAI 和 Cisco 推出 Shirudo",
-      "摘要": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "内容": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "来源": "OpenAI 官方",
-      "分类": "原生资讯",
-      "日期": "2026-11-23",
-      "热度": 59,
-      "链接": "https://openai.com/index/introducing-shirudo",
+      "id": 147440878,
+      "标题": "三星明年1月推出首款自研人形机器人 计划先在自有生产基地投用",
+      "摘要": "行业消息称，三星电子将于明年1月在拉斯维加斯举办的全球规模最大消费电子及IT展会——2027年国际消费电子展（CES）上，推出首款自研人形机器人。",
+      "内容": "行业消息称，三星电子将于明年1月在拉斯维加斯举办的全球规模最大消费电子及IT展会——2027年国际消费电子展（CES）上，推出首款自研人形机器人。",
+      "来源": "新浪科技",
+      "分类": "AI应用",
+      "日期": "2026-11-29",
+      "热度": 65,
+      "链接": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakine9968491.shtml",
       "标签": [
-        "原生资讯",
-        "OpenAI 官方",
-        "OpenAI"
+        "人形机器人"
       ],
-      "原标题": "【原生·一手】OpenAI and Cisco introduce Shirudo",
-      "中文提炼": "",
-      "图片": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&amp;h=900&amp;fit=fill",
+      "图片": {
+        "u": "http://n.sinaimg.cn/finance/c30320b4/20210712/wx_poster_finance1.png",
+        "w": 100,
+        "h": 100,
+        "t": ""
+      },
       "候选栏目": "AI",
-      "编辑分": 73,
+      "编辑分": 76,
       "评分分项": {
-        "可信度": 25,
-        "时效": 2,
+        "可信度": 17,
+        "时效": 20,
         "公共价值": 16,
-        "一手可追溯": 15,
+        "一手可追溯": 10,
         "完整度": 10,
         "真实图片": 0,
-        "编辑价值": 5,
+        "编辑价值": 3,
         "扣分": 0
       },
-      "来源级别": "A",
+      "来源级别": "B",
       "扣分项": [],
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-11-29T04:48:38+08:00"
+      "选入时间": "2026-11-29T09:55:54+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-11-29T04:48:38+08:00",
+    "as_of": "2026-11-29T09:55:54+08:00",
     "candidate_count": 604,
-    "rejected_count": 388,
+    "rejected_count": 389,
     "rejected": [
+      {
+        "id": 489555847,
+        "reason": "off_topic"
+      },
+      {
+        "id": 475422769,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3990391980,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3342874819,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3052851423,
+        "reason": "off_topic"
+      },
       {
         "id": 2630854452,
         "reason": "off_topic"
+      },
+      {
+        "id": 2073197520,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1194880976,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1019066250,
+        "reason": "sensational_title"
       },
       {
         "id": 769121540,
@@ -1378,35 +1411,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 719210157,
-        "reason": "sensational_title"
-      },
-      {
-        "id": 66682924,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 582391868,
-        "reason": "off_topic"
-      },
-      {
-        "id": 557089496,
-        "reason": "off_topic"
-      },
-      {
-        "id": 4208993060,
-        "reason": "off_topic"
-      },
-      {
-        "id": 4122536587,
-        "reason": "off_topic"
-      },
-      {
-        "id": 4080139368,
-        "reason": "off_topic"
-      },
-      {
         "id": 3158046548,
         "reason": "score_below_50",
         "score": 33
@@ -1457,32 +1461,27 @@
         "score": 33
       },
       {
-        "id": 3568161210,
+        "id": 2625096969,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 2002408668,
+        "id": 2456603998,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 2076706660,
+        "id": 4078631508,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 3657057250,
+        "id": 2702654387,
         "reason": "score_below_50",
-        "score": 38
+        "score": 32
       },
       {
-        "id": 2394804680,
-        "reason": "score_below_50",
-        "score": 38
-      },
-      {
-        "id": 1684406845,
+        "id": 4279882338,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1497,37 +1496,17 @@
         "score": 32
       },
       {
-        "id": 892850054,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 1791658117,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 3966497568,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 4255659264,
-        "reason": "score_below_50",
-        "score": 28
-      },
-      {
-        "id": 1606520693,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
         "id": 2488645258,
         "reason": "score_below_50",
         "score": 28
       },
       {
         "id": 4178401646,
+        "reason": "score_below_50",
+        "score": 28
+      },
+      {
+        "id": 3504453697,
         "reason": "score_below_50",
         "score": 28
       },
@@ -1552,9 +1531,9 @@
         "score": 28
       },
       {
-        "id": 917901983,
+        "id": 3638874203,
         "reason": "score_below_50",
-        "score": 26
+        "score": 28
       },
       {
         "id": 2735940050,
@@ -1562,24 +1541,49 @@
         "score": 26
       },
       {
+        "id": 3309516606,
+        "reason": "score_below_50",
+        "score": 22
+      },
+      {
         "id": 359149893,
         "reason": "score_below_50",
         "score": 20
       },
       {
-        "id": 2470484058,
+        "id": 4202516902,
         "reason": "score_below_50",
-        "score": 16
+        "score": 20
       },
       {
-        "id": 3246854698,
+        "id": 1231940551,
         "reason": "score_below_50",
-        "score": 16
+        "score": 20
       },
       {
-        "id": 461933557,
+        "id": 78679984,
         "reason": "score_below_50",
-        "score": 16
+        "score": 25
+      },
+      {
+        "id": 1033275685,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 4037892981,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 80726314,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 1346868993,
+        "reason": "score_below_50",
+        "score": 20
       },
       {
         "id": 4190298209,
@@ -1644,11 +1648,6 @@
         "score": 30
       },
       {
-        "id": 276319990,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
         "id": 138308442,
         "reason": "score_below_50",
         "score": 26
@@ -1664,49 +1663,54 @@
         "score": 26
       },
       {
-        "id": 245002577,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 4279798319,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 2527121874,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 4065851501,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 2970742308,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 3064498609,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
         "id": 1710839034,
         "reason": "score_below_50",
         "score": 20
       },
       {
-        "id": 3892170956,
+        "id": 2624698564,
+        "reason": "score_below_50",
+        "score": 25
+      },
+      {
+        "id": 2266033708,
         "reason": "score_below_50",
         "score": 24
       },
       {
-        "id": 2082870529,
+        "id": 1151341649,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 468590270,
+        "reason": "score_below_50",
+        "score": 24
+      },
+      {
+        "id": 2741619439,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 2734772322,
+        "reason": "score_below_50",
+        "score": 24
+      },
+      {
+        "id": 1269554736,
+        "reason": "score_below_50",
+        "score": 24
+      },
+      {
+        "id": 145575372,
         "reason": "score_below_50",
         "score": 29
+      },
+      {
+        "id": 3049165558,
+        "reason": "score_below_50",
+        "score": 24
       },
       {
         "id": 2573324033,
