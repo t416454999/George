@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30T20:57:04+08:00",
+  "updated": "2026-12-02T05:32:07+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "188.6k",
+      "星标": "188.8k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -13,7 +13,7 @@
       "名称": "LangChain",
       "repo": "langchain-ai/langchain",
       "说明": "LLM 应用开发框架，提供链式调用、Agent 编排、RAG 检索增强生成等核心能力。",
-      "星标": "150.2k",
+      "星标": "150.3k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -63,96 +63,96 @@
       "名称": "plannotator",
       "repo": "backnotprop/plannotator",
       "说明": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "星标": 15858,
-      "本周新增": 1370,
+      "星标": 16097,
+      "本周新增": 1222,
       "语言": "TypeScript"
     },
     {
       "名称": "stitch-skills",
       "repo": "google-labs-code/stitch-skills",
       "说明": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "星标": 14811,
-      "本周新增": 2387,
+      "星标": 15349,
+      "本周新增": 2622,
       "语言": "TypeScript"
     },
     {
       "名称": "modern-web-guidance-src",
       "repo": "GoogleChrome/modern-web-guidance-src",
       "说明": "Keep your coding agent up to date with the latest web best practices",
-      "星标": 12004,
-      "本周新增": 1662,
+      "星标": 12288,
+      "本周新增": 1487,
       "语言": "TypeScript"
     },
     {
       "名称": "nod",
       "repo": "n8n-io/nod",
       "说明": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "星标": 5602,
-      "本周新增": 2065,
+      "星标": 6042,
+      "本周新增": 2504,
       "语言": "TypeScript"
     },
     {
       "名称": "open-code-review",
       "repo": "alibaba/open-code-review",
       "说明": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "星标": 57452,
-      "本周新增": 1958,
+      "星标": 57761,
+      "本周新增": 1761,
       "语言": "Go"
     },
     {
       "名称": "last30days-skill",
       "repo": "mvanhorn/last30days-skill",
       "说明": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "星标": 78134,
-      "本周新增": 4898,
+      "星标": 79083,
+      "本周新增": 4939,
       "语言": "Python"
     },
     {
       "名称": "chrome-devtools-mcp",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "说明": "Chrome DevTools for coding agents",
-      "星标": 59946,
-      "本周新增": 1061,
+      "星标": 60122,
+      "本周新增": 969,
       "语言": "TypeScript"
     },
     {
       "名称": "claude-trading-skills",
       "repo": "tradermonty/claude-trading-skills",
       "说明": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "星标": 9217,
-      "本周新增": 1220,
+      "星标": 9405,
+      "本周新增": 1116,
       "语言": "Python"
     },
     {
       "名称": "ag-ui",
       "repo": "ag-ui-protocol/ag-ui",
       "说明": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "星标": 22260,
-      "本周新增": 1035,
+      "星标": 22423,
+      "本周新增": 883,
       "语言": "TypeScript"
     },
     {
       "名称": "astryx",
       "repo": "meta/astryx",
       "说明": "An open source design system that's fully customizable and agent ready",
-      "星标": 34094,
-      "本周新增": 1803,
+      "星标": 34339,
+      "本周新增": 1529,
       "语言": "TypeScript"
     },
     {
       "名称": "obsidian-skills",
       "repo": "obsidianmd/obsidian-skills",
       "说明": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "星标": 55317,
-      "本周新增": 1465,
+      "星标": 55666,
+      "本周新增": 1935,
       "语言": "Shell"
     },
     {
       "名称": "univer",
       "repo": "dream-num/univer",
       "说明": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "星标": 32232,
-      "本周新增": 1068,
+      "星标": 32352,
+      "本周新增": 826,
       "语言": "TypeScript"
     }
   ]
