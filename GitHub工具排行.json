@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03T09:57:06+08:00",
+  "updated": "2026-12-04T16:42:33+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "189.0k",
+      "星标": "189.1k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -13,7 +13,7 @@
       "名称": "LangChain",
       "repo": "langchain-ai/langchain",
       "说明": "LLM 应用开发框架，提供链式调用、Agent 编排、RAG 检索增强生成等核心能力。",
-      "星标": "150.3k",
+      "星标": "150.4k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -21,7 +21,7 @@
       "名称": "Vercel AI SDK",
       "repo": "vercel/ai",
       "说明": "Vercel 推出的 AI SDK，提供统一的 LLM 调用接口，支持流式输出、多模型切换。",
-      "星标": "28.3k",
+      "星标": "28.4k",
       "本周变化": "─",
       "语言": "TypeScript"
     },
@@ -60,99 +60,99 @@
   ],
   "trending": [
     {
-      "名称": "plannotator",
-      "repo": "backnotprop/plannotator",
-      "说明": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "星标": 16271,
-      "本周新增": 1177,
-      "语言": "TypeScript"
+      "名称": "formal-math",
+      "repo": "anthropics/formal-math",
+      "说明": null,
+      "星标": 1880,
+      "本周新增": 757,
+      "语言": "Lean"
     },
     {
-      "名称": "stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "说明": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "星标": 15918,
-      "本周新增": 2668,
-      "语言": "TypeScript"
+      "名称": "heretic",
+      "repo": "p-e-w/heretic",
+      "说明": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "星标": 45423,
+      "本周新增": 2043,
+      "语言": "Python"
     },
     {
-      "名称": "modern-web-guidance-src",
-      "repo": "GoogleChrome/modern-web-guidance-src",
-      "说明": "Keep your coding agent up to date with the latest web best practices",
-      "星标": 12466,
-      "本周新增": 1420,
-      "语言": "TypeScript"
+      "名称": "Claude-BugHunter",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "说明": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "星标": 35153,
+      "本周新增": 10237,
+      "语言": "Python"
     },
     {
-      "名称": "nod",
-      "repo": "n8n-io/nod",
-      "说明": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "星标": 6379,
-      "本周新增": 2709,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "open-code-review",
-      "repo": "alibaba/open-code-review",
-      "说明": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "星标": 57976,
-      "本周新增": 1678,
-      "语言": "Go"
+      "名称": "autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "说明": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "星标": 22000,
+      "本周新增": 4778,
+      "语言": "Python"
     },
     {
       "名称": "last30days-skill",
       "repo": "mvanhorn/last30days-skill",
       "说明": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "星标": 79882,
-      "本周新增": 4684,
+      "星标": 80583,
+      "本周新增": 4623,
       "语言": "Python"
     },
     {
-      "名称": "chrome-devtools-mcp",
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "说明": "Chrome DevTools for coding agents",
-      "星标": 60282,
-      "本周新增": 922,
-      "语言": "TypeScript"
+      "名称": "awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "说明": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "星标": 132725,
+      "本周新增": 3096,
+      "语言": ""
     },
     {
-      "名称": "claude-trading-skills",
-      "repo": "tradermonty/claude-trading-skills",
-      "说明": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "星标": 9577,
-      "本周新增": 1076,
+      "名称": "diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "说明": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "星标": 79063,
+      "本周新增": 4878,
+      "语言": "HTML"
+    },
+    {
+      "名称": "CLI-Anything",
+      "repo": "HKUDS/CLI-Anything",
+      "说明": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "星标": 70898,
+      "本周新增": 4253,
       "语言": "Python"
     },
     {
-      "名称": "ag-ui",
-      "repo": "ag-ui-protocol/ag-ui",
-      "说明": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "星标": 22531,
-      "本周新增": 808,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "astryx",
-      "repo": "meta/astryx",
-      "说明": "An open source design system that's fully customizable and agent ready",
-      "星标": 34577,
-      "本周新增": 1429,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "obsidian-skills",
-      "repo": "obsidianmd/obsidian-skills",
-      "说明": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "星标": 55953,
-      "本周新增": 2082,
+      "名称": "superpowers",
+      "repo": "obra/superpowers",
+      "说明": "An agentic skills framework & software development methodology that works.",
+      "星标": 332686,
+      "本周新增": 6302,
       "语言": "Shell"
     },
     {
-      "名称": "univer",
-      "repo": "dream-num/univer",
-      "说明": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "星标": 32448,
-      "本周新增": 731,
+      "名称": "stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "说明": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "星标": 16410,
+      "本周新增": 2852,
+      "语言": "TypeScript"
+    },
+    {
+      "名称": "orca",
+      "repo": "stablyai/orca",
+      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "星标": 156049,
+      "本周新增": 14192,
+      "语言": "TypeScript"
+    },
+    {
+      "名称": "AFFiNE",
+      "repo": "toeverything/AFFiNE",
+      "说明": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "星标": 82354,
+      "本周新增": 3284,
       "语言": "TypeScript"
     }
   ]
