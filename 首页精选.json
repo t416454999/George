@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:47:40+08:00",
+  "generated": "2026-12-05T08:44:43+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 1734295267,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -32,7 +32,7 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "ok",
+      "栏目状态": "partial",
       "编辑分": 90,
       "评分分项": {
         "可信度": 25,
@@ -49,7 +49,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-05T01:47:40+08:00"
+      "选入时间": "2026-12-05T08:44:43+08:00"
     },
     {
       "id": 3451658308,
@@ -85,25 +85,25 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-05T01:47:40+08:00"
+      "选入时间": "2026-12-05T08:44:43+08:00"
     },
     {
-      "id": 1236675491,
-      "标题": "【原生·一手】扩大加州公务员的人工智能使用范围",
-      "摘要": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a",
-      "内容": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a",
+      "id": 1906066471,
+      "标题": "【原生·一手】Sierra 在 2 天内完成了 Codex 3 个月的工作",
+      "摘要": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "内容": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "来源": "OpenAI 官方",
       "分类": "原生资讯",
       "日期": "2026-12-04",
-      "热度": 58,
-      "链接": "https://openai.com/index/expanding-ai-access-california-government",
+      "热度": 50,
+      "链接": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "标签": [
         "原生资讯",
-        "OpenAI 官方",
-        "ChatGPT"
+        "OpenAI 官方"
       ],
-      "原标题": "【原生·一手】Expanding AI access for California’s public servants",
+      "原标题": "【原生·一手】Sierra completes 3 months of work in 2 days with Codex",
       "中文提炼": "",
+      "图片": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&amp;h=900&amp;fit=fill",
       "候选栏目": "AI",
       "编辑分": 80,
       "评分分项": {
@@ -121,13 +121,13 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-05T01:47:40+08:00"
+      "选入时间": "2026-12-05T08:44:43+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-05T01:47:40+08:00",
+    "as_of": "2026-12-05T08:44:43+08:00",
     "candidate_count": 604,
-    "rejected_count": 390,
+    "rejected_count": 388,
     "rejected": [
       {
         "id": 517889389,
@@ -142,7 +142,19 @@
         "reason": "off_topic"
       },
       {
+        "id": 2651554613,
+        "reason": "off_topic"
+      },
+      {
         "id": 2648161626,
+        "reason": "off_topic"
+      },
+      {
+        "id": 264806656,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2521999839,
         "reason": "off_topic"
       },
       {
@@ -150,7 +162,19 @@
         "reason": "off_topic"
       },
       {
+        "id": 2000026763,
+        "reason": "off_topic"
+      },
+      {
         "id": 1894446268,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1869862637,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1655965102,
         "reason": "off_topic"
       },
       {
@@ -1367,39 +1391,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 2897081974,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2672396617,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 2593636534,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2575135652,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2556678058,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2484586855,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2462739660,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2345767386,
-        "reason": "off_topic"
-      },
-      {
         "id": 3408648106,
         "reason": "sensational_title"
       },
@@ -1484,14 +1475,24 @@
         "score": 33
       },
       {
+        "id": 2237073134,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
         "id": 3999256286,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 1598919179,
+        "id": 3360163622,
         "reason": "score_below_50",
         "score": 38
+      },
+      {
+        "id": 2488645258,
+        "reason": "score_below_50",
+        "score": 34
       },
       {
         "id": 1117118558,
@@ -1509,6 +1510,11 @@
         "score": 37
       },
       {
+        "id": 171580685,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
         "id": 4142961720,
         "reason": "score_below_50",
         "score": 32
@@ -1519,24 +1525,14 @@
         "score": 32
       },
       {
-        "id": 171580685,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 678855690,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 2488645258,
-        "reason": "score_below_50",
-        "score": 28
-      },
-      {
         "id": 2345879066,
         "reason": "score_below_50",
         "score": 26
+      },
+      {
+        "id": 3283402477,
+        "reason": "score_below_50",
+        "score": 22
       },
       {
         "id": 1902312097,
@@ -1547,6 +1543,16 @@
         "id": 203901159,
         "reason": "score_below_50",
         "score": 20
+      },
+      {
+        "id": 1427311913,
+        "reason": "score_below_50",
+        "score": 25
+      },
+      {
+        "id": 485289292,
+        "reason": "score_below_50",
+        "score": 25
       },
       {
         "id": 4202516902,
@@ -1589,22 +1595,7 @@
         "score": 16
       },
       {
-        "id": 3246854698,
-        "reason": "score_below_50",
-        "score": 16
-      },
-      {
-        "id": 444437417,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
         "id": 1930382564,
-        "reason": "score_below_50",
-        "score": 16
-      },
-      {
-        "id": 2793568773,
         "reason": "score_below_50",
         "score": 16
       },
@@ -1661,6 +1652,11 @@
         "reason": "stale_section"
       },
       {
+        "id": 1514006736,
+        "reason": "score_below_50",
+        "score": 30
+      },
+      {
         "id": 276319990,
         "reason": "score_below_50",
         "score": 30
@@ -1669,6 +1665,11 @@
         "id": 138308442,
         "reason": "score_below_50",
         "score": 26
+      },
+      {
+        "id": 1549453902,
+        "reason": "score_below_50",
+        "score": 31
       },
       {
         "id": 245002577,
@@ -1691,6 +1692,16 @@
         "score": 30
       },
       {
+        "id": 1721629838,
+        "reason": "score_below_50",
+        "score": 26
+      },
+      {
+        "id": 77257710,
+        "reason": "score_below_50",
+        "score": 26
+      },
+      {
         "id": 7149929,
         "reason": "score_below_50",
         "score": 30
@@ -1711,29 +1722,9 @@
         "score": 20
       },
       {
-        "id": 3278864918,
+        "id": 2624698564,
         "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 2266033708,
-        "reason": "score_below_50",
-        "score": 24
-      },
-      {
-        "id": 3775485832,
-        "reason": "score_below_50",
-        "score": 24
-      },
-      {
-        "id": 2741619439,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 2271116506,
-        "reason": "score_below_50",
-        "score": 20
+        "score": 25
       },
       {
         "id": 2573324033,
