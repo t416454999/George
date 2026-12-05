@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T01:50:06+08:00",
+  "generated": "2026-12-06T07:54:52+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 4007568545,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -49,11 +49,11 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-06T01:50:06+08:00"
+      "选入时间": "2026-12-06T07:54:52+08:00"
     },
     {
       "id": 2696163521,
-      "标题": "【原生·一手】Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "标题": "【原生·一手】OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
       "摘要": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are",
       "内容": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are",
       "来源": "OpenAI 官方",
@@ -68,6 +68,8 @@
         "Anthropic"
       ],
       "图片": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "原标题": "【原生·一手】Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "中文提炼": "",
       "候选栏目": "AI",
       "编辑分": 80,
       "评分分项": {
@@ -85,7 +87,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-06T01:50:06+08:00"
+      "选入时间": "2026-12-06T07:54:52+08:00"
     },
     {
       "id": 3451658308,
@@ -121,16 +123,52 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-06T01:50:06+08:00"
+      "选入时间": "2026-12-06T07:54:52+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-06T01:50:06+08:00",
+    "as_of": "2026-12-06T07:54:52+08:00",
     "candidate_count": 604,
-    "rejected_count": 380,
+    "rejected_count": 384,
     "rejected": [
       {
+        "id": 4275370486,
+        "reason": "off_topic"
+      },
+      {
+        "id": 419852202,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3880538296,
+        "reason": "off_topic"
+      },
+      {
+        "id": 344733166,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2852265790,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2653646756,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2533095259,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2501655729,
+        "reason": "off_topic"
+      },
+      {
         "id": 164009403,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1388891137,
         "reason": "off_topic"
       },
       {
@@ -1368,26 +1406,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 1817086399,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1779569363,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1647955749,
-        "reason": "off_topic"
-      },
-      {
-        "id": 162789483,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1589349664,
-        "reason": "off_topic"
-      },
-      {
         "id": 3408648106,
         "reason": "sensational_title"
       },
@@ -1442,17 +1460,22 @@
         "score": 38
       },
       {
-        "id": 3548701779,
+        "id": 13654984,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 3903430944,
+        "id": 2173824554,
         "reason": "score_below_50",
-        "score": 32
+        "score": 38
       },
       {
-        "id": 3360163622,
+        "id": 172044290,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 3389946065,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1462,22 +1485,17 @@
         "score": 32
       },
       {
-        "id": 866573083,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
         "id": 2488645258,
         "reason": "score_below_50",
         "score": 28
       },
       {
-        "id": 906419002,
+        "id": 3427214600,
         "reason": "score_below_50",
         "score": 28
       },
       {
-        "id": 3427214600,
+        "id": 906419002,
         "reason": "score_below_50",
         "score": 28
       },
@@ -1498,11 +1516,6 @@
       },
       {
         "id": 4005278789,
-        "reason": "score_below_50",
-        "score": 28
-      },
-      {
-        "id": 3884851810,
         "reason": "score_below_50",
         "score": 28
       },
@@ -1532,11 +1545,6 @@
         "score": 25
       },
       {
-        "id": 485289292,
-        "reason": "score_below_50",
-        "score": 25
-      },
-      {
         "id": 4202516902,
         "reason": "score_below_50",
         "score": 20
@@ -1560,6 +1568,16 @@
         "id": 3595969599,
         "reason": "score_below_50",
         "score": 25
+      },
+      {
+        "id": 2340358722,
+        "reason": "score_below_50",
+        "score": 25
+      },
+      {
+        "id": 2470484058,
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 4190298209,
@@ -1639,11 +1657,6 @@
         "score": 30
       },
       {
-        "id": 4279798319,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
         "id": 2527121874,
         "reason": "score_below_50",
         "score": 30
@@ -1670,6 +1683,11 @@
       },
       {
         "id": 2970742308,
+        "reason": "score_below_50",
+        "score": 30
+      },
+      {
+        "id": 2427294995,
         "reason": "score_below_50",
         "score": 30
       },
