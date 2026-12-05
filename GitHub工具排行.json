@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T16:42:33+08:00",
+  "updated": "2026-12-05T16:53:37+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "189.1k",
+      "星标": "189.2k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -63,97 +63,97 @@
       "名称": "formal-math",
       "repo": "anthropics/formal-math",
       "说明": null,
-      "星标": 1880,
-      "本周新增": 757,
+      "星标": 1992,
+      "本周新增": 761,
       "语言": "Lean"
     },
     {
       "名称": "heretic",
       "repo": "p-e-w/heretic",
       "说明": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "星标": 45423,
-      "本周新增": 2043,
-      "语言": "Python"
-    },
-    {
-      "名称": "Claude-BugHunter",
-      "repo": "elementalsouls/Claude-BugHunter",
-      "说明": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "星标": 35153,
-      "本周新增": 10237,
-      "语言": "Python"
-    },
-    {
-      "名称": "autoclip",
-      "repo": "zhouxiaoka/autoclip",
-      "说明": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "星标": 22000,
-      "本周新增": 4778,
-      "语言": "Python"
-    },
-    {
-      "名称": "last30days-skill",
-      "repo": "mvanhorn/last30days-skill",
-      "说明": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "星标": 80583,
-      "本周新增": 4623,
+      "星标": 45642,
+      "本周新增": 2050,
       "语言": "Python"
     },
     {
       "名称": "awesome-design-md",
       "repo": "VoltAgent/awesome-design-md",
       "说明": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "星标": 132725,
-      "本周新增": 3096,
+      "星标": 134373,
+      "本周新增": 3289,
       "语言": ""
+    },
+    {
+      "名称": "last30days-skill",
+      "repo": "mvanhorn/last30days-skill",
+      "说明": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "星标": 80973,
+      "本周新增": 4550,
+      "语言": "Python"
+    },
+    {
+      "名称": "autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "说明": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "星标": 22295,
+      "本周新增": 4676,
+      "语言": "Python"
     },
     {
       "名称": "diagram-design",
       "repo": "cathrynlavery/diagram-design",
       "说明": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "星标": 79063,
-      "本周新增": 4878,
+      "星标": 79462,
+      "本周新增": 4880,
       "语言": "HTML"
     },
     {
-      "名称": "CLI-Anything",
-      "repo": "HKUDS/CLI-Anything",
-      "说明": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-      "星标": 70898,
-      "本周新增": 4253,
-      "语言": "Python"
+      "名称": "orca",
+      "repo": "stablyai/orca",
+      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "星标": 157899,
+      "本周新增": 14211,
+      "语言": "TypeScript"
     },
     {
       "名称": "superpowers",
       "repo": "obra/superpowers",
       "说明": "An agentic skills framework & software development methodology that works.",
-      "星标": 332686,
-      "本周新增": 6302,
+      "星标": 333172,
+      "本周新增": 6175,
       "语言": "Shell"
     },
     {
       "名称": "stitch-skills",
       "repo": "google-labs-code/stitch-skills",
       "说明": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "星标": 16410,
-      "本周新增": 2852,
+      "星标": 16672,
+      "本周新增": 2963,
       "语言": "TypeScript"
     },
     {
-      "名称": "orca",
-      "repo": "stablyai/orca",
-      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "星标": 156049,
-      "本周新增": 14192,
+      "名称": "qm",
+      "repo": "yc-software/qm",
+      "说明": "Multiplayer agent harness for teams",
+      "星标": 16337,
+      "本周新增": 440,
       "语言": "TypeScript"
     },
     {
-      "名称": "AFFiNE",
-      "repo": "toeverything/AFFiNE",
-      "说明": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "星标": 82354,
+      "名称": "openui",
+      "repo": "thesysdev/openui",
+      "说明": "The Open Standard for Generative UI",
+      "星标": 17914,
+      "本周新增": 1386,
+      "语言": "TypeScript"
+    },
+    {
+      "名称": "app-store-compliance",
+      "repo": "mjmirza/app-store-compliance",
+      "说明": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "星标": 11189,
       "本周新增": 3284,
-      "语言": "TypeScript"
+      "语言": "Shell"
     }
   ]
 }
