@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T21:32:05+08:00",
+  "updated": "2026-12-08T20:06:49+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "189.5k",
+      "星标": "189.6k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -60,92 +60,76 @@
   ],
   "trending": [
     {
-      "名称": "formal-math",
-      "repo": "anthropics/formal-math",
-      "说明": null,
-      "星标": 2220,
-      "本周新增": 949,
-      "语言": "Lean"
-    },
-    {
       "名称": "awesome-design-md",
       "repo": "VoltAgent/awesome-design-md",
       "说明": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "星标": 136743,
-      "本周新增": 5939,
+      "星标": 137437,
+      "本周新增": 6680,
       "语言": ""
     },
     {
-      "名称": "openui",
-      "repo": "thesysdev/openui",
-      "说明": "The Open Standard for Generative UI",
-      "星标": 20465,
-      "本周新增": 3232,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "orca",
-      "repo": "stablyai/orca",
-      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "星标": 163038,
-      "本周新增": 15240,
-      "语言": "TypeScript"
+      "名称": "formal-math",
+      "repo": "anthropics/formal-math",
+      "说明": null,
+      "星标": 2306,
+      "本周新增": 1039,
+      "语言": "Lean"
     },
     {
       "名称": "heretic",
       "repo": "p-e-w/heretic",
       "说明": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "星标": 46259,
-      "本周新增": 2057,
+      "星标": 46418,
+      "本周新增": 2245,
       "语言": "Python"
     },
     {
-      "名称": "autoclip",
-      "repo": "zhouxiaoka/autoclip",
-      "说明": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "星标": 22990,
-      "本周新增": 4162,
+      "名称": "orca",
+      "repo": "stablyai/orca",
+      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "星标": 166186,
+      "本周新增": 15894,
+      "语言": "TypeScript"
+    },
+    {
+      "名称": "omlx",
+      "repo": "jundot/omlx",
+      "说明": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "星标": 25139,
+      "本周新增": 867,
       "语言": "Python"
     },
     {
       "名称": "last30days-skill",
       "repo": "mvanhorn/last30days-skill",
       "说明": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "星标": 81888,
-      "本周新增": 4233,
+      "星标": 82335,
+      "本周新增": 3959,
+      "语言": "Python"
+    },
+    {
+      "名称": "autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "说明": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "星标": 23325,
+      "本周新增": 3834,
       "语言": "Python"
     },
     {
       "名称": "diagram-design",
       "repo": "cathrynlavery/diagram-design",
       "说明": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "星标": 80309,
-      "本周新增": 4658,
+      "星标": 80744,
+      "本周新增": 4403,
       "语言": "HTML"
     },
     {
-      "名称": "Claude-BugHunter",
-      "repo": "elementalsouls/Claude-BugHunter",
-      "说明": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "星标": 36284,
-      "本周新增": 7983,
-      "语言": "Python"
-    },
-    {
-      "名称": "stitch-skills",
-      "repo": "google-labs-code/stitch-skills",
-      "说明": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "星标": 17174,
-      "本周新增": 2853,
+      "名称": "infisical",
+      "repo": "Infisical/infisical",
+      "说明": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "星标": 33344,
+      "本周新增": 1977,
       "语言": "TypeScript"
-    },
-    {
-      "名称": "superpowers",
-      "repo": "obra/superpowers",
-      "说明": "An agentic skills framework & software development methodology that works.",
-      "星标": 334403,
-      "本周新增": 5642,
-      "语言": "Shell"
     }
   ]
 }
