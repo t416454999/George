@@ -1,13 +1,40 @@
 {
-  "updated": "2026-12-10T13:54:33+08:00",
-  "as_of": "2026-12-10T13:54:33+08:00",
+  "updated": "2026-12-11T06:06:08+08:00",
+  "as_of": "2026-12-11T06:06:08+08:00",
   "category": "国际形势",
   "source": "联合国新闻 / GDELT",
   "description": "全球局势与外交动态；仅展示摘要并链接至原始来源。",
-  "status": "ok",
-  "message": "",
+  "status": "partial",
+  "message": "GDELT：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28diplomacy+OR+ceasefire+OR+summit+OR+sanctions+OR+%22peace+talks%22%29&mode=artlist&format=json&maxrecords=20&sort=datedesc&timespan=2d",
   "count": 40,
   "articles": [
+    {
+      "id": 1019531093,
+      "标题": "【专题报道】“她已离去”，生前衣物仍在替她发声——联合国特别展览呼吁关注针对妇女的暴力",
+      "摘要": "在全球开展为期16天的“联合起来制止侵害妇女的暴力行为”宣传活动之际，纽约联合国总部举办了一场名为“她已离去”的特别展览。 展览展出的是被伴侣或丈夫杀害的女性生前穿过的衣服，希望通过这些衣物唤起社会对性别暴力问题的关注，推动公众采取行动，共同制止针对妇女的暴力行为",
+      "来源": "联合国新闻",
+      "分类": "国际形势",
+      "日期": "2026-12-10",
+      "链接": "https://news.un.org/feed/view/zh/story/2026/12/1143335",
+      "标签": [
+        "国际",
+        "联合国"
+      ],
+      "图片": "assets/media/un-1019531093.webp",
+      "封面": "assets/media/un-1019531093.webp",
+      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_GBV_She's_Gone_Women_Girls.jpg/image560x340cropped.jpg",
+      "导语": "在全球开展为期16天的“联合起来制止侵害妇女的暴力行为”宣传活动之际，纽约联合国总部举办了一场名为“她已离去”的特别展览。 展览展出的是被伴侣或丈夫杀害的女性生前穿过的衣服，希望通过这些衣物唤起社会对性别暴力问题的关注",
+      "要点": [
+        "发生了什么",
+        "涉及哪些主体",
+        "后续值得关注什么"
+      ],
+      "正文": "在全球开展为期16天的“联合起来制止侵害妇女的暴力行为”宣传活动之际，纽约联合国总部举办了一场名为“她已离去”的特别展览。 展览展出的是被伴侣或丈夫杀害的女性生前穿过的衣服，希望通过这些衣物唤起社会对性别暴力问题的关注，推动公众采取行动，共同制止针对妇女的暴力行为。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
+      "编辑方式": "规则整理",
+      "原文链接": "https://news.un.org/feed/view/zh/story/2026/12/1143335",
+      "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
+      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
+    },
     {
       "id": 4171387828,
       "标题": "世卫组织报告：全球疟疾防治进展放缓，疾病演变带来新挑战",
@@ -1104,36 +1131,6 @@
       "编辑方式": "规则整理",
       "原文链接": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
       "出处说明": "根据kesq.com公开元数据/摘要整理，非原文转载。",
-      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
-    },
-    {
-      "id": 3023891969,
-      "标题": "卢比奥回应泽伦斯基对G20峰会的批评",
-      "原标题": "Рубіо відповів на критику Зеленського через саміт G20",
-      "标题翻译方式": "短译/历史复用",
-      "摘要": "全球新闻索引收录的 zn.ua 最新报道，点击阅读原文。",
-      "来源": "zn.ua",
-      "分类": "国际形势",
-      "日期": "2026-12-09",
-      "链接": "https://zn.ua/ukr/usa/rubio-pojasniv-chomu-zelenskoho-ne-zaprosili-na-g20.html",
-      "标签": [
-        "国际",
-        "全球媒体"
-      ],
-      "原始图片": "https://zn.ua/img/article/7092/69_main-v1796854384.webp",
-      "数据截至": "2026-12-10T05:54:22+00:00",
-      "图片": "assets/covers/international.svg",
-      "封面": "assets/covers/international.svg",
-      "导语": "全球新闻索引收录的 zn.ua 最新报道，点击阅读原文",
-      "要点": [
-        "发生了什么",
-        "涉及哪些主体",
-        "后续值得关注什么"
-      ],
-      "正文": "全球新闻索引收录的 zn.ua 最新报道，点击阅读原文。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
-      "编辑方式": "规则整理",
-      "原文链接": "https://zn.ua/ukr/usa/rubio-pojasniv-chomu-zelenskoho-ne-zaprosili-na-g20.html",
-      "出处说明": "根据zn.ua公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
     }
   ]
