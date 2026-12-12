@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:15:53+08:00",
+  "updated": "2026-12-12T01:17:32+08:00",
   "stable": [
     {
       "名称": "Ollama",
@@ -13,7 +13,7 @@
       "名称": "LangChain",
       "repo": "langchain-ai/langchain",
       "说明": "LLM 应用开发框架，提供链式调用、Agent 编排、RAG 检索增强生成等核心能力。",
-      "星标": "150.6k",
+      "星标": "150.7k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -63,80 +63,88 @@
       "名称": "openui",
       "repo": "thesysdev/openui",
       "说明": "The Open Standard for Generative UI",
-      "星标": 22446,
-      "本周新增": 5893,
+      "星标": 22785,
+      "本周新增": 5928,
       "语言": "TypeScript"
-    },
-    {
-      "名称": "awesome-design-md",
-      "repo": "VoltAgent/awesome-design-md",
-      "说明": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "星标": 138706,
-      "本周新增": 6790,
-      "语言": ""
     },
     {
       "名称": "Strata",
       "repo": "Niko1221/Strata",
       "说明": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "星标": 59811,
-      "本周新增": 9398,
+      "星标": 60711,
+      "本周新增": 9831,
       "语言": "C++"
     },
     {
-      "名称": "orca",
-      "repo": "stablyai/orca",
-      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "星标": 172810,
-      "本周新增": 18651,
-      "语言": "TypeScript"
+      "名称": "awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "说明": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "星标": 139198,
+      "本周新增": 6685,
+      "语言": ""
+    },
+    {
+      "名称": "Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "说明": "Autonomous Hacking Agent for Red Team",
+      "星标": 11048,
+      "本周新增": 3748,
+      "语言": "Python"
     },
     {
       "名称": "omlx",
       "repo": "jundot/omlx",
       "说明": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "星标": 25381,
-      "本周新增": 1179,
+      "星标": 25483,
+      "本周新增": 1236,
       "语言": "Python"
     },
     {
       "名称": "infisical",
       "repo": "Infisical/infisical",
       "说明": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "星标": 33654,
-      "本周新增": 2610,
+      "星标": 33777,
+      "本周新增": 2684,
       "语言": "TypeScript"
-    },
-    {
-      "名称": "Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 10649,
-      "本周新增": 3337,
-      "语言": "Python"
-    },
-    {
-      "名称": "unsloth",
-      "repo": "unslothai/unsloth",
-      "说明": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "星标": 83197,
-      "本周新增": 2496,
-      "语言": "Python"
-    },
-    {
-      "名称": "archify",
-      "repo": "tt-a1i/archify",
-      "说明": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "星标": 107468,
-      "本周新增": 4584,
-      "语言": "JavaScript"
     },
     {
       "名称": "LangBot",
       "repo": "langbot-app/LangBot",
       "说明": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "星标": 21781,
-      "本周新增": 1916,
+      "星标": 23064,
+      "本周新增": 3346,
+      "语言": "Python"
+    },
+    {
+      "名称": "orca",
+      "repo": "stablyai/orca",
+      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "星标": 175818,
+      "本周新增": 19578,
+      "语言": "TypeScript"
+    },
+    {
+      "名称": "OpenCLI",
+      "repo": "jackwener/OpenCLI",
+      "说明": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "星标": 33169,
+      "本周新增": 1558,
+      "语言": "JavaScript"
+    },
+    {
+      "名称": "unsloth",
+      "repo": "unslothai/unsloth",
+      "说明": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "星标": 83420,
+      "本周新增": 2539,
+      "语言": "Python"
+    },
+    {
+      "名称": "sellbird",
+      "repo": "ethanplusai/sellbird",
+      "说明": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "星标": 10615,
+      "本周新增": 2247,
       "语言": "Python"
     }
   ]
