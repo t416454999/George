@@ -1,13 +1,40 @@
 {
-  "updated": "2026-12-13T04:59:47+08:00",
-  "as_of": "2026-12-13T04:59:47+08:00",
+  "updated": "2026-12-13T17:04:41+08:00",
+  "as_of": "2026-12-13T17:04:41+08:00",
   "category": "国际形势",
   "source": "联合国新闻 / GDELT",
   "description": "全球局势与外交动态；仅展示摘要并链接至原始来源。",
-  "status": "ok",
-  "message": "",
+  "status": "partial",
+  "message": "GDELT：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28diplomacy+OR+ceasefire+OR+summit+OR+sanctions+OR+%22peace+talks%22%29&mode=artlist&format=json&maxrecords=20&sort=datedesc&timespan=2d",
   "count": 40,
   "articles": [
+    {
+      "id": 55803869,
+      "标题": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+      "摘要": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。这一错误情报险些导致美国军方采取行动。当错误最终被发现时，美方的军事飞机已经升空。这一事件促使人们重新审视一个重要问题：如果人工智能在情报分析中出现错误，是否可能导致军事误判和冲突升级、甚至引发核战争？本期《前方视野》就让我们",
+      "来源": "联合国新闻",
+      "分类": "国际形势",
+      "日期": "2026-12-12",
+      "链接": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+      "标签": [
+        "国际",
+        "联合国"
+      ],
+      "图片": "assets/media/un-55803869.webp",
+      "封面": "assets/media/un-55803869.webp",
+      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/UNHCR/22-01-2021_CND_nuclear-01.jpg/image560x340cropped.jpg",
+      "导语": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。这一错",
+      "要点": [
+        "发生了什么",
+        "涉及哪些主体",
+        "后续值得关注什么"
+      ],
+      "正文": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。这一错误情报险些导致美国军方采取行动。当错误最终被发现时，美方的军事飞机已经升空。这一事件促使人们重新审视一个重要问题：如果人工智能在情报分析中出现错误，是否可能导致军事误判和冲突升级、甚至引发核战争？本期《前方视野》就让我们。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
+      "编辑方式": "规则整理",
+      "原文链接": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+      "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
+      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
+    },
     {
       "id": 328409813,
       "标题": "【世界进行时】2026年12月11日",
@@ -1104,36 +1131,6 @@
       "编辑方式": "规则整理",
       "原文链接": "https://prabhanews.com/zelenskyy-backs-trump-holiday-ceasefire-russia-ukraine-war/",
       "出处说明": "根据prabhanews.com公开元数据/摘要整理，非原文转载。",
-      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
-    },
-    {
-      "id": 970926918,
-      "标题": "外文资讯",
-      "原标题": "Mt . Hood Meadows , Timberline opening ski season Saturday after winter storm brings snow",
-      "标题翻译方式": "短译/历史复用",
-      "摘要": "全球新闻索引收录的 kpic.com 最新报道，点击阅读原文。",
-      "来源": "kpic.com",
-      "分类": "国际形势",
-      "日期": "2026-12-12",
-      "链接": "https://kpic.com/news/local/mt-hood-meadows-timberline-opening-ski-season-saturday-after-winter-storm-brings-snow-snowfall-ski-snowboard-lifts-status-open-day-government-camp-oregon",
-      "标签": [
-        "国际",
-        "全球媒体"
-      ],
-      "原始图片": "https://kpic.com/resources/media2/16x9/1280/1320/center/90/c3c82786-38bc-4eb7-8a56-6276816a1984-SnowatMt.HoodMeadowsonDecember112026ImageCourtesyMtHoodMeadows.png",
-      "数据截至": "2026-12-12T20:59:40+00:00",
-      "图片": "assets/covers/international.svg",
-      "封面": "assets/covers/international.svg",
-      "导语": "全球新闻索引收录的 kpic.com 最新报道，点击阅读原文",
-      "要点": [
-        "发生了什么",
-        "涉及哪些主体",
-        "后续值得关注什么"
-      ],
-      "正文": "全球新闻索引收录的 kpic.com 最新报道，点击阅读原文。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
-      "编辑方式": "规则整理",
-      "原文链接": "https://kpic.com/news/local/mt-hood-meadows-timberline-opening-ski-season-saturday-after-winter-storm-brings-snow-snowfall-ski-snowboard-lifts-status-open-day-government-camp-oregon",
-      "出处说明": "根据kpic.com公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
     }
   ]
