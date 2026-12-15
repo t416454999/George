@@ -1,150 +1,705 @@
 {
-  "updated": "2026-12-14T11:03:26+08:00",
+  "updated": "2026-12-15T08:36:25+08:00",
   "source": "极光引擎 · 平台热点聚合",
   "description": "各平台实时热点榜单聚合（仅公开标题+链接，不缓存全文）",
-  "count": 69,
+  "count": 99,
   "platforms": {
-    "微博热搜": [],
-    "知乎热榜": [],
-    "B站热门": [
+    "微博热搜": [
       {
         "rank": 1,
-        "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
-        "heat": "115.8万",
-        "raw_heat": 1158344,
-        "link": "https://www.bilibili.com/video/BV1JGCQzMECs"
+        "title": "穿羽绒服两层比穿多层更暖",
+        "heat": "109.4万",
+        "raw_heat": 1093564,
+        "link": "https://s.weibo.com/weibo?q=%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96"
       },
       {
         "rank": 2,
-        "title": "《白银之城》公测PV | 破幕时刻",
-        "heat": "230.1万",
-        "raw_heat": 2301202,
-        "link": "https://www.bilibili.com/video/BV1V5CozGEua"
+        "title": "特朗普送的东道主礼物曝光",
+        "heat": "78.7万",
+        "raw_heat": 786786,
+        "link": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%9A%84%E4%B8%9C%E9%81%93%E4%B8%BB%E7%A4%BC%E7%89%A9%E6%9B%9D%E5%85%89"
       },
       {
         "rank": 3,
-        "title": "断眉劝你别读博",
-        "heat": "189.9万",
-        "raw_heat": 1899487,
-        "link": "https://www.bilibili.com/video/BV13RCCzqEUX"
+        "title": "11月我国经济运行总体平稳",
+        "heat": "61.0万",
+        "raw_heat": 610488,
+        "link": "https://s.weibo.com/weibo?q=11%E6%9C%88%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BF%90%E8%A1%8C%E6%80%BB%E4%BD%93%E5%B9%B3%E7%A8%B3"
       },
       {
         "rank": 4,
-        "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-        "heat": "34.4万",
-        "raw_heat": 344158,
-        "link": "https://www.bilibili.com/video/BV1qPCFzQEBR"
+        "title": "王励勤称国乒出色完成全年赛事任务",
+        "heat": "61.0万",
+        "raw_heat": 610421,
+        "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%B1%E5%8B%A4%E7%A7%B0%E5%9B%BD%E4%B9%92%E5%87%BA%E8%89%B2%E5%AE%8C%E6%88%90%E5%85%A8%E5%B9%B4%E8%B5%9B%E4%BA%8B%E4%BB%BB%E5%8A%A1"
       },
       {
         "rank": 5,
-        "title": "假如你每年增长一岁，会怎样？",
-        "heat": "205.1万",
-        "raw_heat": 2051147,
-        "link": "https://www.bilibili.com/video/BV153C1zyEvx"
+        "title": "PEL",
+        "heat": "61.0万",
+        "raw_heat": 610369,
+        "link": "https://s.weibo.com/weibo?q=PEL"
       },
       {
         "rank": 6,
-        "title": "悟空：我留下的证据【AI全民制作人】",
-        "heat": "300.4万",
-        "raw_heat": 3003805,
-        "link": "https://www.bilibili.com/video/BV1aMyPzbEh8"
+        "title": "白鹿侯明昊2017年拍的剧明天播",
+        "heat": "61.0万",
+        "raw_heat": 610301,
+        "link": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E4%BE%AF%E6%98%8E%E6%98%8A2017%E5%B9%B4%E6%8B%8D%E7%9A%84%E5%89%A7%E6%98%8E%E5%A4%A9%E6%92%AD"
       },
       {
         "rank": 7,
-        "title": "“福尔摩斯”会不会请神上身？【小约翰】",
-        "heat": "79.4万",
-        "raw_heat": 793935,
-        "link": "https://www.bilibili.com/video/BV1MUCxzmEQy"
+        "title": "G20高市早苗费尽心思的丢脸之旅",
+        "heat": "61.0万",
+        "raw_heat": 610262,
+        "link": "https://s.weibo.com/weibo?q=G20%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%B4%B9%E5%B0%BD%E5%BF%83%E6%80%9D%E7%9A%84%E4%B8%A2%E8%84%B8%E4%B9%8B%E6%97%85"
       },
       {
         "rank": 8,
-        "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP45 第一届登尼斯挑战大赛",
-        "heat": "11.6万",
-        "raw_heat": 116330,
-        "link": "https://www.bilibili.com/video/BV1zUyczeEro"
+        "title": "王嘉尔补偿方案公布",
+        "heat": "61.0万",
+        "raw_heat": 610161,
+        "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%98%89%E5%B0%94%E8%A1%A5%E5%81%BF%E6%96%B9%E6%A1%88%E5%85%AC%E5%B8%83"
       },
       {
         "rank": 9,
-        "title": "你偷开十吨吸粪车冒充消防车混进校园演习，想在校花面前英雄救美",
-        "heat": "132.7万",
-        "raw_heat": 1326929,
-        "link": "https://www.bilibili.com/video/BV19WyAzbEVH"
+        "title": "消费税调整跟你我有什么关系",
+        "heat": "61.0万",
+        "raw_heat": 610125,
+        "link": "https://s.weibo.com/weibo?q=%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E8%B7%9F%E4%BD%A0%E6%88%91%E6%9C%89%E4%BB%80%E4%B9%88%E5%85%B3%E7%B3%BB"
       },
       {
         "rank": 10,
-        "title": "照片迷雾-英国SBS特别舟艇团为什么坐地铁",
-        "heat": "36.8万",
-        "raw_heat": 368034,
-        "link": "https://www.bilibili.com/video/BV1VgCCzqEbP"
+        "title": "特朗普亲自安排G20领导人晚宴座次",
+        "heat": "61.0万",
+        "raw_heat": 610041,
+        "link": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1"
       },
       {
         "rank": 11,
-        "title": "谁写出了武器Aの小曲？【梗曲背后】",
-        "heat": "74.4万",
-        "raw_heat": 743916,
-        "link": "https://www.bilibili.com/video/BV1opCkzzEeP"
+        "title": "贾冰 无妄之灾",
+        "heat": "61.0万",
+        "raw_heat": 609938,
+        "link": "https://s.weibo.com/weibo?q=%E8%B4%BE%E5%86%B0%20%E6%97%A0%E5%A6%84%E4%B9%8B%E7%81%BE"
       },
       {
         "rank": 12,
-        "title": "《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本更新情报",
-        "heat": "55.2万",
-        "raw_heat": 551950,
-        "link": "https://www.bilibili.com/video/BV144C1zeE4X"
+        "title": "短剧演员赵早儿离世",
+        "heat": "61.0万",
+        "raw_heat": 609843,
+        "link": "https://s.weibo.com/weibo?q=%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E8%B5%B5%E6%97%A9%E5%84%BF%E7%A6%BB%E4%B8%96"
       },
       {
         "rank": 13,
-        "title": "异人之下游戏｜代言人彭于晏｜千招万式，唯有「纯」字",
-        "heat": "68.3万",
-        "raw_heat": 682903,
-        "link": "https://www.bilibili.com/video/BV1NwyAzyE5s"
+        "title": "因100元嫖资被杀女子留下百万遗产",
+        "heat": "61.0万",
+        "raw_heat": 609797,
+        "link": "https://s.weibo.com/weibo?q=%E5%9B%A0100%E5%85%83%E5%AB%96%E8%B5%84%E8%A2%AB%E6%9D%80%E5%A5%B3%E5%AD%90%E7%95%99%E4%B8%8B%E7%99%BE%E4%B8%87%E9%81%97%E4%BA%A7"
       },
       {
         "rank": 14,
-        "title": "“原来十几年前的动画，就说过纯爱是无敌的！”",
-        "heat": "294.9万",
-        "raw_heat": 2948763,
-        "link": "https://www.bilibili.com/video/BV1EKkXzME6W"
+        "title": "厉娜 许飞",
+        "heat": "61.0万",
+        "raw_heat": 609737,
+        "link": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%20%E8%AE%B8%E9%A3%9E"
       },
       {
         "rank": 15,
-        "title": "【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！",
-        "heat": "59.9万",
-        "raw_heat": 599455,
-        "link": "https://www.bilibili.com/video/BV1zWC2zsEDy"
+        "title": "日本40岁独生子女自述绝望",
+        "heat": "61.0万",
+        "raw_heat": 609644,
+        "link": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC40%E5%B2%81%E7%8B%AC%E7%94%9F%E5%AD%90%E5%A5%B3%E8%87%AA%E8%BF%B0%E7%BB%9D%E6%9C%9B"
       },
       {
         "rank": 16,
-        "title": "GPT-6.3 Astra：全网最离谱的 7 个案例",
-        "heat": "56.9万",
-        "raw_heat": 568703,
-        "link": "https://www.bilibili.com/video/BV1atyAzoEPL"
+        "title": "金晨回关贾冰",
+        "heat": "61.0万",
+        "raw_heat": 609564,
+        "link": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E5%9B%9E%E5%85%B3%E8%B4%BE%E5%86%B0"
       },
       {
         "rank": 17,
-        "title": "【白银之城】公测开荒如何最速变强？全面解析：战斗/配队/养成/玩法/肉鸽黑科技构筑",
-        "heat": "99.3万",
-        "raw_heat": 993472,
-        "link": "https://www.bilibili.com/video/BV19nyczXEyd"
+        "title": "濒死病猪流向哪里了",
+        "heat": "61.0万",
+        "raw_heat": 609540,
+        "link": "https://s.weibo.com/weibo?q=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E6%B5%81%E5%90%91%E5%93%AA%E9%87%8C%E4%BA%86"
       },
       {
         "rank": 18,
-        "title": "糖丸的故事",
-        "heat": "51.7万",
-        "raw_heat": 517079,
-        "link": "https://www.bilibili.com/video/BV1CVCyzWEW5"
+        "title": "张真源浙江跨年去向",
+        "heat": "60.9万",
+        "raw_heat": 609483,
+        "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E7%9C%9F%E6%BA%90%E6%B5%99%E6%B1%9F%E8%B7%A8%E5%B9%B4%E5%8E%BB%E5%90%91"
       },
       {
         "rank": 19,
-        "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
-        "heat": "414.1万",
-        "raw_heat": 4141074,
-        "link": "https://www.bilibili.com/video/BV1wQyAz3ELp"
+        "title": "苹果国行AI256G慎开",
+        "heat": "60.9万",
+        "raw_heat": 609344,
+        "link": "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E5%9B%BD%E8%A1%8CAI256G%E6%85%8E%E5%BC%80"
+      },
+      {
+        "rank": 20,
+        "title": "欢迎大熊猫睿宝辉宝回家",
+        "heat": "60.9万",
+        "raw_heat": 609288,
+        "link": "https://s.weibo.com/weibo?q=%E6%AC%A2%E8%BF%8E%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%9D%BF%E5%AE%9D%E8%BE%89%E5%AE%9D%E5%9B%9E%E5%AE%B6"
+      },
+      {
+        "rank": 21,
+        "title": "江苏今夜局部暴雪",
+        "heat": "60.9万",
+        "raw_heat": 609228,
+        "link": "https://s.weibo.com/weibo?q=%E6%B1%9F%E8%8B%8F%E4%BB%8A%E5%A4%9C%E5%B1%80%E9%83%A8%E6%9A%B4%E9%9B%AA"
+      },
+      {
+        "rank": 22,
+        "title": "三生三世知否知否哪个更爆",
+        "heat": "60.9万",
+        "raw_heat": 609157,
+        "link": "https://s.weibo.com/weibo?q=%E4%B8%89%E7%94%9F%E4%B8%89%E4%B8%96%E7%9F%A5%E5%90%A6%E7%9F%A5%E5%90%A6%E5%93%AA%E4%B8%AA%E6%9B%B4%E7%88%86"
+      },
+      {
+        "rank": 23,
+        "title": "嫌犯事前已感染艾滋",
+        "heat": "60.9万",
+        "raw_heat": 609096,
+        "link": "https://s.weibo.com/weibo?q=%E5%AB%8C%E7%8A%AF%E4%BA%8B%E5%89%8D%E5%B7%B2%E6%84%9F%E6%9F%93%E8%89%BE%E6%BB%8B"
+      },
+      {
+        "rank": 24,
+        "title": "母亲卖身养家成三姐妹秘密",
+        "heat": "60.9万",
+        "raw_heat": 608986,
+        "link": "https://s.weibo.com/weibo?q=%E6%AF%8D%E4%BA%B2%E5%8D%96%E8%BA%AB%E5%85%BB%E5%AE%B6%E6%88%90%E4%B8%89%E5%A7%90%E5%A6%B9%E7%A7%98%E5%AF%86"
+      },
+      {
+        "rank": 25,
+        "title": "收官文王楚然没发明年见",
+        "heat": "60.9万",
+        "raw_heat": 608969,
+        "link": "https://s.weibo.com/weibo?q=%E6%94%B6%E5%AE%98%E6%96%87%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%B2%A1%E5%8F%91%E6%98%8E%E5%B9%B4%E8%A7%81"
+      },
+      {
+        "rank": 26,
+        "title": "女装电商退货率",
+        "heat": "60.9万",
+        "raw_heat": 608906,
+        "link": "https://s.weibo.com/weibo?q=%E5%A5%B3%E8%A3%85%E7%94%B5%E5%95%86%E9%80%80%E8%B4%A7%E7%8E%87"
+      },
+      {
+        "rank": 27,
+        "title": "有意思的低成本爱好",
+        "heat": "60.9万",
+        "raw_heat": 608819,
+        "link": "https://s.weibo.com/weibo?q=%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E4%BD%8E%E6%88%90%E6%9C%AC%E7%88%B1%E5%A5%BD"
+      },
+      {
+        "rank": 28,
+        "title": "因百元嫖资被害女子早年工资全交父亲",
+        "heat": "60.9万",
+        "raw_heat": 608722,
+        "link": "https://s.weibo.com/weibo?q=%E5%9B%A0%E7%99%BE%E5%85%83%E5%AB%96%E8%B5%84%E8%A2%AB%E5%AE%B3%E5%A5%B3%E5%AD%90%E6%97%A9%E5%B9%B4%E5%B7%A5%E8%B5%84%E5%85%A8%E4%BA%A4%E7%88%B6%E4%BA%B2"
+      },
+      {
+        "rank": 29,
+        "title": "后会友期烂尾了吗",
+        "heat": "60.9万",
+        "raw_heat": 608635,
+        "link": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E7%83%82%E5%B0%BE%E4%BA%86%E5%90%97"
+      },
+      {
+        "rank": 30,
+        "title": "日乒评价孙颖莎",
+        "heat": "60.9万",
+        "raw_heat": 608595,
+        "link": "https://s.weibo.com/weibo?q=%E6%97%A5%E4%B9%92%E8%AF%84%E4%BB%B7%E5%AD%99%E9%A2%96%E8%8E%8E"
+      },
+      {
+        "rank": 31,
+        "title": "周震南粉丝 内娱最有种的秀粉",
+        "heat": "60.9万",
+        "raw_heat": 608515,
+        "link": "https://s.weibo.com/weibo?q=%E5%91%A8%E9%9C%87%E5%8D%97%E7%B2%89%E4%B8%9D%20%E5%86%85%E5%A8%B1%E6%9C%80%E6%9C%89%E7%A7%8D%E7%9A%84%E7%A7%80%E7%B2%89"
+      },
+      {
+        "rank": 32,
+        "title": "老人称饿肚子求女生给买80元膏蟹粥",
+        "heat": "60.8万",
+        "raw_heat": 608461,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%81%E4%BA%BA%E7%A7%B0%E9%A5%BF%E8%82%9A%E5%AD%90%E6%B1%82%E5%A5%B3%E7%94%9F%E7%BB%99%E4%B9%B080%E5%85%83%E8%86%8F%E8%9F%B9%E7%B2%A5"
+      },
+      {
+        "rank": 33,
+        "title": "电影空枪",
+        "heat": "60.8万",
+        "raw_heat": 608341,
+        "link": "https://s.weibo.com/weibo?q=%E7%94%B5%E5%BD%B1%E7%A9%BA%E6%9E%AA"
+      },
+      {
+        "rank": 34,
+        "title": "武汉雪的深度",
+        "heat": "60.8万",
+        "raw_heat": 608281,
+        "link": "https://s.weibo.com/weibo?q=%E6%AD%A6%E6%B1%89%E9%9B%AA%E7%9A%84%E6%B7%B1%E5%BA%A6"
+      },
+      {
+        "rank": 35,
+        "title": "消费税调整后商品涨价吗",
+        "heat": "60.8万",
+        "raw_heat": 608195,
+        "link": "https://s.weibo.com/weibo?q=%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E5%90%8E%E5%95%86%E5%93%81%E6%B6%A8%E4%BB%B7%E5%90%97"
+      },
+      {
+        "rank": 36,
+        "title": "病猪肉事件监管为何总在曝光后行动",
+        "heat": "60.8万",
+        "raw_heat": 608143,
+        "link": "https://s.weibo.com/weibo?q=%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E7%9B%91%E7%AE%A1%E4%B8%BA%E4%BD%95%E6%80%BB%E5%9C%A8%E6%9B%9D%E5%85%89%E5%90%8E%E8%A1%8C%E5%8A%A8"
+      },
+      {
+        "rank": 37,
+        "title": "青稚坐播运动会",
+        "heat": "60.8万",
+        "raw_heat": 608122,
+        "link": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E5%9D%90%E6%92%AD%E8%BF%90%E5%8A%A8%E4%BC%9A"
+      },
+      {
+        "rank": 38,
+        "title": "韩东君发微信给马天宇测试有没有被删",
+        "heat": "60.8万",
+        "raw_heat": 607990,
+        "link": "https://s.weibo.com/weibo?q=%E9%9F%A9%E4%B8%9C%E5%90%9B%E5%8F%91%E5%BE%AE%E4%BF%A1%E7%BB%99%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%B5%8B%E8%AF%95%E6%9C%89%E6%B2%A1%E6%9C%89%E8%A2%AB%E5%88%A0"
+      },
+      {
+        "rank": 39,
+        "title": "张杰演唱会四城官宣",
+        "heat": "60.8万",
+        "raw_heat": 607930,
+        "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%9D%B0%E6%BC%94%E5%94%B1%E4%BC%9A%E5%9B%9B%E5%9F%8E%E5%AE%98%E5%AE%A3"
+      },
+      {
+        "rank": 40,
+        "title": "父亲缺位 嫖客责任被忽视",
+        "heat": "60.8万",
+        "raw_heat": 607882,
+        "link": "https://s.weibo.com/weibo?q=%E7%88%B6%E4%BA%B2%E7%BC%BA%E4%BD%8D%20%E5%AB%96%E5%AE%A2%E8%B4%A3%E4%BB%BB%E8%A2%AB%E5%BF%BD%E8%A7%86"
+      },
+      {
+        "rank": 41,
+        "title": "央视曝光老物件回收直播骗局",
+        "heat": "60.8万",
+        "raw_heat": 607773,
+        "link": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E8%80%81%E7%89%A9%E4%BB%B6%E5%9B%9E%E6%94%B6%E7%9B%B4%E6%92%AD%E9%AA%97%E5%B1%80"
+      },
+      {
+        "rank": 42,
+        "title": "王菲熹菲回宫",
+        "heat": "60.8万",
+        "raw_heat": 607739,
+        "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%8F%B2%E7%86%B9%E8%8F%B2%E5%9B%9E%E5%AE%AB"
+      },
+      {
+        "rank": 43,
+        "title": "赵早儿最后动态是去世前三天",
+        "heat": "60.8万",
+        "raw_heat": 607621,
+        "link": "https://s.weibo.com/weibo?q=%E8%B5%B5%E6%97%A9%E5%84%BF%E6%9C%80%E5%90%8E%E5%8A%A8%E6%80%81%E6%98%AF%E5%8E%BB%E4%B8%96%E5%89%8D%E4%B8%89%E5%A4%A9"
+      },
+      {
+        "rank": 44,
+        "title": "北京卫视跨年有许飞周深",
+        "heat": "60.8万",
+        "raw_heat": 607575,
+        "link": "https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%9C%89%E8%AE%B8%E9%A3%9E%E5%91%A8%E6%B7%B1"
+      },
+      {
+        "rank": 45,
+        "title": "G20晚宴菜单曝光",
+        "heat": "60.8万",
+        "raw_heat": 607550,
+        "link": "https://s.weibo.com/weibo?q=G20%E6%99%9A%E5%AE%B4%E8%8F%9C%E5%8D%95%E6%9B%9D%E5%85%89"
+      },
+      {
+        "rank": 46,
+        "title": "现发5 王楚然金晨",
+        "heat": "60.7万",
+        "raw_heat": 607458,
+        "link": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%8F%915%20%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%87%91%E6%99%A8"
+      },
+      {
+        "rank": 47,
+        "title": "甲流乙流不是休息休息就能好的",
+        "heat": "60.7万",
+        "raw_heat": 607354,
+        "link": "https://s.weibo.com/weibo?q=%E7%94%B2%E6%B5%81%E4%B9%99%E6%B5%81%E4%B8%8D%E6%98%AF%E4%BC%91%E6%81%AF%E4%BC%91%E6%81%AF%E5%B0%B1%E8%83%BD%E5%A5%BD%E7%9A%84"
+      },
+      {
+        "rank": 48,
+        "title": "吴彤病危后减重40斤",
+        "heat": "60.7万",
+        "raw_heat": 607310,
+        "link": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%BD%A4%E7%97%85%E5%8D%B1%E5%90%8E%E5%87%8F%E9%87%8D40%E6%96%A4"
+      },
+      {
+        "rank": 49,
+        "title": "宰销濒死病猪多环节必须查清",
+        "heat": "60.7万",
+        "raw_heat": 607241,
+        "link": "https://s.weibo.com/weibo?q=%E5%AE%B0%E9%94%80%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E5%A4%9A%E7%8E%AF%E8%8A%82%E5%BF%85%E9%A1%BB%E6%9F%A5%E6%B8%85"
+      },
+      {
+        "rank": 50,
+        "title": "苹果国行Siri变跑马灯",
+        "heat": "60.7万",
+        "raw_heat": 607139,
+        "link": "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E5%9B%BD%E8%A1%8CSiri%E5%8F%98%E8%B7%91%E9%A9%AC%E7%81%AF"
+      }
+    ],
+    "知乎热榜": [
+      {
+        "rank": 1,
+        "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115872306731946888"
+      },
+      {
+        "rank": 2,
+        "title": "浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU ，血糖「爆表」真是无糖可乐的锅吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115841861587943875"
+      },
+      {
+        "rank": 3,
+        "title": "巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116091586006214282"
+      },
+      {
+        "rank": 4,
+        "title": "武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2114771688718193209"
+      },
+      {
+        "rank": 5,
+        "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115126539155136570"
+      },
+      {
+        "rank": 6,
+        "title": "山东三家肉企被曝与哈尔滨病猪企业存在关联，当地开启调查，哪些信息值得关注？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116103659725645044"
+      },
+      {
+        "rank": 7,
+        "title": "你陪大领导和小领导出门，突然下雨了，你只带了一把伞，该怎么办？高情商的处理方案是什么？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/1981001210204022561"
+      },
+      {
+        "rank": 8,
+        "title": "为什么如今姥姥带娃的现象越来越普遍？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2083628807873884550"
+      },
+      {
+        "rank": 9,
+        "title": "男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115811038952276610"
+      },
+      {
+        "rank": 10,
+        "title": "美国新版甲状腺癌指南遭154位中国专家质疑，体检查出 1 厘米以下的可疑甲状腺结节，到底要不要做穿刺？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115787177712018398"
+      },
+      {
+        "rank": 11,
+        "title": "如何看待冯骥称当下最重要的社会问题是因AI握有越来越大权力的人，如何看待剩下的全体同胞?",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115460419850655172"
+      },
+      {
+        "rank": 12,
+        "title": "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116092199033164333"
+      },
+      {
+        "rank": 13,
+        "title": "WCBA女裁判不堪球迷辱骂，将带头球迷夺权罚出，赛后篮协对山西主场罚款5万，这个判罚你觉得合理吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115806264085312607"
+      },
+      {
+        "rank": 14,
+        "title": "我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2097732642598924948"
+      },
+      {
+        "rank": 15,
+        "title": "网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115698343007593278"
+      },
+      {
+        "rank": 16,
+        "title": "如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115844135286600861"
+      },
+      {
+        "rank": 17,
+        "title": "如何看待Levent发布41个数学问题的lean验证代码？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116088327233446121"
+      },
+      {
+        "rank": 18,
+        "title": "为何李逍遥武功会突然变得那么高？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/266969390"
+      },
+      {
+        "rank": 19,
+        "title": "甘肃会宁地震造成6380间农村房屋倒损，现有农村自建房的抗震能力如何？有哪些加固方法？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115773726180634929"
+      },
+      {
+        "rank": 20,
+        "title": "甘肃会宁 5.8 级地震已致 62 人遇难，为何感觉震级没有很高却有这么多伤亡？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115765121440150619"
+      },
+      {
+        "rank": 21,
+        "title": "马斯克认为人类已进入AI奇点时代，5年到10年内可实现「全民极致高收入」，如何看待这一判断？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2114048141896971547"
+      },
+      {
+        "rank": 22,
+        "title": "高三儿子让我说谎请假，我该怎么教育？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2114331230724540015"
+      },
+      {
+        "rank": 23,
+        "title": "定闲师太临终把恒山派掌门传给令狐冲，全是口头遗命没有物证，为什么没人质疑？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115764086814385384"
+      },
+      {
+        "rank": 24,
+        "title": "余承东称闪充超充实际差别不大，不追求 5C6C，这个说法有技术依据吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2107187654307606572"
+      },
+      {
+        "rank": 25,
+        "title": "国模不会死，但开源模式必死，你们怎么看？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115079516548875913"
+      },
+      {
+        "rank": 26,
+        "title": "辣椒炒肉要怎么炒才好吃？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/1933446958019752944"
+      },
+      {
+        "rank": 27,
+        "title": "中央经济工作会议将就业优先政策提到新高度，整治外包乱象能托住打工人饭碗吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2114891816097035909"
+      },
+      {
+        "rank": 28,
+        "title": "为啥我觉得拜佛是一个很赖皮的篮球动作，甚至说，因为拜佛毁了篮球这项运动都不为过，你怎么看?",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2101798633792393547"
+      },
+      {
+        "rank": 29,
+        "title": "沪深北交易所发布房企发债新规：新增发债资金可投住宅项目，是否标志「三道红线」已经实质退出监管？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2115040814028153690"
+      }
+    ],
+    "B站热门": [
+      {
+        "rank": 1,
+        "title": "《卫青传》实机首曝宣传片",
+        "heat": "119.4万",
+        "raw_heat": 1193905,
+        "link": "https://www.bilibili.com/video/BV11sCRzdEA2"
+      },
+      {
+        "rank": 2,
+        "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
+        "heat": "104.7万",
+        "raw_heat": 1046850,
+        "link": "https://www.bilibili.com/video/BV1WBUAz9ERF"
+      },
+      {
+        "rank": 3,
+        "title": "从榨干全球到剥削全民，大英帝国的辉煌是怎么来的？【维多利亚时代】",
+        "heat": "67.9万",
+        "raw_heat": 678610,
+        "link": "https://www.bilibili.com/video/BV1skyAz7EaS"
+      },
+      {
+        "rank": 4,
+        "title": "新 宿 决 战 E01",
+        "heat": "26.1万",
+        "raw_heat": 260548,
+        "link": "https://www.bilibili.com/video/BV1zPUczuEFq"
+      },
+      {
+        "rank": 5,
+        "title": "奶龙：给豆包买瓜子儿去！",
+        "heat": "137.2万",
+        "raw_heat": 1371957,
+        "link": "https://www.bilibili.com/video/BV19RC1z5EYf"
+      },
+      {
+        "rank": 6,
+        "title": "十一周年最推荐点券A！侠隐照美冥实战思路",
+        "heat": "30.0万",
+        "raw_heat": 299615,
+        "link": "https://www.bilibili.com/video/BV1fcCRzGEa6"
+      },
+      {
+        "rank": 7,
+        "title": "《白银之城》公测主题曲MV——「破晓」",
+        "heat": "38.3万",
+        "raw_heat": 382775,
+        "link": "https://www.bilibili.com/video/BV1dMUcziEfB"
+      },
+      {
+        "rank": 8,
+        "title": "《各 年 代 人 刻 板 印 象》",
+        "heat": "54.8万",
+        "raw_heat": 548185,
+        "link": "https://www.bilibili.com/video/BV1HbCXzjED3"
+      },
+      {
+        "rank": 9,
+        "title": "村里的航展",
+        "heat": "195.9万",
+        "raw_heat": 1958584,
+        "link": "https://www.bilibili.com/video/BV1xQyTzoEct"
+      },
+      {
+        "rank": 10,
+        "title": "来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。",
+        "heat": "124.3万",
+        "raw_heat": 1242592,
+        "link": "https://www.bilibili.com/video/BV1NWCXzSEBT"
+      },
+      {
+        "rank": 11,
+        "title": "一个人去锦州溜达，3天吃了3顿烧烤认识了10个人",
+        "heat": "65.8万",
+        "raw_heat": 657662,
+        "link": "https://www.bilibili.com/video/BV1okCXziEv2"
+      },
+      {
+        "rank": 12,
+        "title": "改画哪有不疯的！（第36期）",
+        "heat": "31.7万",
+        "raw_heat": 317389,
+        "link": "https://www.bilibili.com/video/BV1fZCQziEAR"
+      },
+      {
+        "rank": 13,
+        "title": "糖丸的故事",
+        "heat": "115.7万",
+        "raw_heat": 1157189,
+        "link": "https://www.bilibili.com/video/BV1CVCyzWEW5"
+      },
+      {
+        "rank": 14,
+        "title": "从深圳打卡车直奔喀什，司机觉得我疯了？",
+        "heat": "49.3万",
+        "raw_heat": 492539,
+        "link": "https://www.bilibili.com/video/BV1LSC1zUEHi"
+      },
+      {
+        "rank": 15,
+        "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+        "heat": "195.2万",
+        "raw_heat": 1951799,
+        "link": "https://www.bilibili.com/video/BV1qPCFzQEBR"
+      },
+      {
+        "rank": 16,
+        "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+        "heat": "227.1万",
+        "raw_heat": 2270809,
+        "link": "https://www.bilibili.com/video/BV1JGCQzMECs"
+      },
+      {
+        "rank": 17,
+        "title": "抗日神剧惊现全妆女弓箭手！300米开外一箭射死鬼子大佐！看呆了！",
+        "heat": "63.5万",
+        "raw_heat": 634969,
+        "link": "https://www.bilibili.com/video/BV1fBCCz7EHv"
+      },
+      {
+        "rank": 18,
+        "title": "19岁少年开直播枪击清真寺，遭持枪保安反杀“倒地哀嚎”！EP431",
+        "heat": "61.0万",
+        "raw_heat": 609787,
+        "link": "https://www.bilibili.com/video/BV1dFCXzNEmi"
+      },
+      {
+        "rank": 19,
+        "title": "扎啤小镇之我是鸡煲",
+        "heat": "39.8万",
+        "raw_heat": 397544,
+        "link": "https://www.bilibili.com/video/BV1iCCRzCESZ"
       },
       {
         "rank": 20,
         "title": "【真人版】假如绝区零里也有短视频",
-        "heat": "26.9万",
-        "raw_heat": 269367,
+        "heat": "127.2万",
+        "raw_heat": 1271914,
         "link": "https://www.bilibili.com/video/BV1sXC2zvEsN"
       }
     ],
@@ -152,351 +707,7 @@
     "抖音热榜": [],
     "头条热榜": [],
     "小红书热榜": [],
-    "快手热榜": [
-      {
-        "rank": 1,
-        "title": "习近平会见德国总理默茨",
-        "heat": "",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 2,
-        "title": "习近平对甘肃会宁地震作重要指示",
-        "heat": "1224.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 3,
-        "title": "我国2027年起调整部分消费税",
-        "heat": "1224万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 4,
-        "title": "救援人员积极营救被困群众",
-        "heat": "1223.7万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 5,
-        "title": "2026双子座流星雨",
-        "heat": "1223.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 6,
-        "title": "胖虎在临沂入驻快手",
-        "heat": "1110.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 7,
-        "title": "会宁5.8级地震已造成62人遇难",
-        "heat": "1077.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 8,
-        "title": "男子偷鱼闯入铁路被火车撞亡",
-        "heat": "1060.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 9,
-        "title": "山东大爷大妈为乌克兰归属吵起来",
-        "heat": "1052.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 10,
-        "title": "读懂“稳就业”释放的民生信号",
-        "heat": "1048.4万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 11,
-        "title": "3岁女童哭着求助救下奶奶",
-        "heat": "1044.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 12,
-        "title": "甘肃会宁县发生5.8级地震",
-        "heat": "1028.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 13,
-        "title": "日本潜艇军备扩张",
-        "heat": "1023.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 14,
-        "title": "龙头屠宰企成病猪肉洗白通道",
-        "heat": "1020.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 15,
-        "title": "丫蛋儿在快手首发新歌随风去远方",
-        "heat": "1013.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 16,
-        "title": "范丞丞欧巴病大爆发",
-        "heat": "1010.4万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 17,
-        "title": "王嘉尔捐款100万驰援会宁",
-        "heat": "1008.6万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 18,
-        "title": "霍启山婚礼全程咧着嘴笑",
-        "heat": "1006.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 19,
-        "title": "西部战区陆军紧急驰援甘肃会宁",
-        "heat": "998.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 20,
-        "title": "空调停用前别直接关机断电",
-        "heat": "996.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 21,
-        "title": "103岁老人爱打麻将",
-        "heat": "993.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 22,
-        "title": "油价或大幅下调",
-        "heat": "991.6万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 23,
-        "title": "济南佛慧山失联老人已离世",
-        "heat": "985万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 24,
-        "title": "郭晶晶低调现身霍启山婚礼",
-        "heat": "981.7万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 25,
-        "title": "大众印度被追税80亿申诉遭驳回",
-        "heat": "978.4万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 26,
-        "title": "住户存款增加10.13万亿元",
-        "heat": "972.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 27,
-        "title": "高市早苗抵美 现场冷清没红毯",
-        "heat": "968万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 28,
-        "title": "院士称AI先于量子计算威胁密码",
-        "heat": "963.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 29,
-        "title": "王蓉现场教学新年要抱抱手势舞",
-        "heat": "961万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 30,
-        "title": "安徽12市启动强降雪应急响应",
-        "heat": "958.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 31,
-        "title": "中国石化驰援甘肃会宁救灾",
-        "heat": "955.7万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 32,
-        "title": "小孩偷拿手机 关机躲避追寻",
-        "heat": "951.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 33,
-        "title": "孙颖莎 顶级运动员要经得起失败",
-        "heat": "947.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 34,
-        "title": "熊出没新预告熊大消失了",
-        "heat": "944.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 35,
-        "title": "中国航展闭幕签约2980亿元",
-        "heat": "942.4万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 36,
-        "title": "特朗普度假村内部曝光",
-        "heat": "936.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 37,
-        "title": "印度煤矿爆炸49名工人被困井下",
-        "heat": "934.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 38,
-        "title": "黄景瑜现发收官依然帅",
-        "heat": "932.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 39,
-        "title": "甘肃地震铁路人紧急扣停列车",
-        "heat": "930.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 40,
-        "title": "厄瓜多尔进入90天紧急状态",
-        "heat": "927.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 41,
-        "title": "11月末社融M2增速均超7%",
-        "heat": "925.1万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 42,
-        "title": "会宁地震已造成倒损房屋6380间",
-        "heat": "924.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 43,
-        "title": "王楚然进行曲",
-        "heat": "923.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 44,
-        "title": "G20峰会主会场安保已就位",
-        "heat": "922.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 45,
-        "title": "博主曝甲醛白菜拒删视频",
-        "heat": "921.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 46,
-        "title": "中央组织部划拨7000万救灾",
-        "heat": "921.1万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 47,
-        "title": "哈尔滨大雪人有多大",
-        "heat": "920.6万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 48,
-        "title": "王楚钦分享涨球心得",
-        "heat": "919.6万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 49,
-        "title": "为什么要开G20",
-        "heat": "919万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      }
-    ],
+    "快手热榜": [],
     "微信热点": []
   }
 }
