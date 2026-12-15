@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T23:35:10+08:00",
+  "updated": "2026-12-15T04:41:34+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "190.1k",
+      "星标": "190.2k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -13,7 +13,7 @@
       "名称": "LangChain",
       "repo": "langchain-ai/langchain",
       "说明": "LLM 应用开发框架，提供链式调用、Agent 编排、RAG 检索增强生成等核心能力。",
-      "星标": "150.7k",
+      "星标": "150.8k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -21,7 +21,7 @@
       "名称": "Vercel AI SDK",
       "repo": "vercel/ai",
       "说明": "Vercel 推出的 AI SDK，提供统一的 LLM 调用接口，支持流式输出、多模型切换。",
-      "星标": "28.5k",
+      "星标": "28.6k",
       "本周变化": "─",
       "语言": "TypeScript"
     },
@@ -60,100 +60,100 @@
   ],
   "trending": [
     {
-      "名称": "icm-architect",
-      "repo": "RinDig/icm-architect",
-      "说明": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "星标": 11981,
-      "本周新增": 6557,
-      "语言": "Python"
+      "名称": "context-mode",
+      "repo": "mksglu/context-mode",
+      "说明": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "星标": 40500,
+      "本周新增": 4998,
+      "语言": "JavaScript"
     },
     {
       "名称": "LangBot",
       "repo": "langbot-app/LangBot",
       "说明": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "星标": 24404,
-      "本周新增": 4248,
+      "星标": 24828,
+      "本周新增": 5089,
       "语言": "Python"
     },
     {
-      "名称": "context-mode",
-      "repo": "mksglu/context-mode",
-      "说明": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "星标": 38999,
-      "本周新增": 2655,
-      "语言": "JavaScript"
+      "名称": "icm-architect",
+      "repo": "RinDig/icm-architect",
+      "说明": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "星标": 12463,
+      "本周新增": 4326,
+      "语言": "Python"
     },
     {
       "名称": "Decepticon",
       "repo": "BitterSecurity/Decepticon",
       "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 11751,
-      "本周新增": 3784,
+      "星标": 14158,
+      "本周新增": 4770,
       "语言": "Python"
     },
     {
-      "名称": "openui",
-      "repo": "thesysdev/openui",
-      "说明": "The Open Standard for Generative UI",
-      "星标": 23390,
-      "本周新增": 5302,
+      "名称": "orca",
+      "repo": "stablyai/orca",
+      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "星标": 183618,
+      "本周新增": 20076,
       "语言": "TypeScript"
     },
     {
       "名称": "Strata",
       "repo": "Niko1221/Strata",
       "说明": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "星标": 62524,
-      "本周新增": 9798,
+      "星标": 63665,
+      "本周新增": 7858,
       "语言": "C++"
-    },
-    {
-      "名称": "orca",
-      "repo": "stablyai/orca",
-      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "星标": 179587,
-      "本周新增": 19818,
-      "语言": "TypeScript"
     },
     {
       "名称": "locally-uncensored",
       "repo": "PurpleDoubleD/locally-uncensored",
       "说明": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "星标": 8548,
-      "本周新增": 3177,
+      "星标": 9109,
+      "本周新增": 3737,
       "语言": "TypeScript"
     },
     {
-      "名称": "infisical",
-      "repo": "Infisical/infisical",
-      "说明": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "星标": 34011,
-      "本周新增": 2254,
+      "名称": "openui",
+      "repo": "thesysdev/openui",
+      "说明": "The Open Standard for Generative UI",
+      "星标": 23751,
+      "本周新增": 3628,
       "语言": "TypeScript"
     },
     {
       "名称": "unsloth",
       "repo": "unslothai/unsloth",
-      "说明": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "星标": 83845,
-      "本周新增": 2659,
+      "说明": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "星标": 84062,
+      "本周新增": 2133,
       "语言": "Python"
     },
     {
-      "名称": "OpenCLI",
-      "repo": "jackwener/OpenCLI",
-      "说明": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "星标": 33323,
-      "本周新增": 1509,
-      "语言": "JavaScript"
+      "名称": "hindsight",
+      "repo": "hindsightai/hindsight",
+      "说明": "Hindsight: Agent Memory That Learns",
+      "星标": 73353,
+      "本周新增": 8313,
+      "语言": "Python"
     },
     {
-      "名称": "awesome-design-md",
-      "repo": "VoltAgent/awesome-design-md",
-      "说明": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "星标": 140123,
-      "本周新增": 5515,
-      "语言": ""
+      "名称": "sf-skills",
+      "repo": "forcedotcom/sf-skills",
+      "说明": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "星标": 1643,
+      "本周新增": 412,
+      "语言": "Python"
+    },
+    {
+      "名称": "archify",
+      "repo": "tt-a1i/archify",
+      "说明": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "星标": 110448,
+      "本周新增": 5274,
+      "语言": "JavaScript"
     }
   ]
 }
