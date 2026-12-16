@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T03:32:55+08:00",
+  "updated": "2026-12-16T18:43:51+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "190.3k",
+      "星标": "190.4k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -13,7 +13,7 @@
       "名称": "LangChain",
       "repo": "langchain-ai/langchain",
       "说明": "LLM 应用开发框架，提供链式调用、Agent 编排、RAG 检索增强生成等核心能力。",
-      "星标": "150.8k",
+      "星标": "150.9k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -63,7 +63,7 @@
       "名称": "context-mode",
       "repo": "mksglu/context-mode",
       "说明": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "星标": 41298,
+      "星标": 41702,
       "本周新增": 5826,
       "语言": "JavaScript"
     },
@@ -71,63 +71,55 @@
       "名称": "Decepticon",
       "repo": "BitterSecurity/Decepticon",
       "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 16351,
+      "星标": 17590,
       "本周新增": 5745,
       "语言": "Python"
+    },
+    {
+      "名称": "Hentai-Park",
+      "repo": "twobirdsfly/Hentai-Park",
+      "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "星标": 18522,
+      "本周新增": 11968,
+      "语言": "TypeScript"
     },
     {
       "名称": "LangBot",
       "repo": "langbot-app/LangBot",
       "说明": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "星标": 25096,
+      "星标": 25263,
       "本周新增": 5036,
       "语言": "Python"
+    },
+    {
+      "名称": "minimax-code",
+      "repo": "MiniMax-AI/minimax-code",
+      "说明": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "星标": 3669,
+      "本周新增": 1218,
+      "语言": "TypeScript"
     },
     {
       "名称": "locally-uncensored",
       "repo": "PurpleDoubleD/locally-uncensored",
       "说明": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "星标": 9400,
+      "星标": 9586,
       "本周新增": 3996,
       "语言": "TypeScript"
     },
     {
-      "名称": "icm-architect",
-      "repo": "RinDig/icm-architect",
-      "说明": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "星标": 12793,
-      "本周新增": 3050,
-      "语言": "Python"
-    },
-    {
-      "名称": "orca",
-      "repo": "stablyai/orca",
-      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "星标": 186469,
-      "本周新增": 19879,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "hindsight",
-      "repo": "hindsightai/hindsight",
-      "说明": "Hindsight: Agent Memory That Learns",
-      "星标": 73741,
-      "本周新增": 8856,
-      "语言": "Python"
-    },
-    {
-      "名称": "unsloth",
-      "repo": "unslothai/unsloth",
-      "说明": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "星标": 84248,
-      "本周新增": 1846,
+      "名称": "khazix-skills",
+      "repo": "KKKKhazix/khazix-skills",
+      "说明": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "星标": 23951,
+      "本周新增": 1038,
       "语言": "Python"
     },
     {
       "名称": "sf-skills",
       "repo": "forcedotcom/sf-skills",
       "说明": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "星标": 1678,
+      "星标": 1710,
       "本周新增": 446,
       "语言": "Python"
     },
@@ -135,25 +127,33 @@
       "名称": "hermes-agent",
       "repo": "NousResearch/hermes-agent",
       "说明": "The agent that grows with you",
-      "星标": 273095,
+      "星标": 273477,
       "本周新增": 3788,
       "语言": "Python"
     },
     {
-      "名称": "mail",
-      "repo": "flectar/mail",
-      "说明": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "星标": 4839,
-      "本周新增": 1251,
-      "语言": "Rust"
+      "名称": "orca",
+      "repo": "stablyai/orca",
+      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "星标": 188447,
+      "本周新增": 19879,
+      "语言": "TypeScript"
     },
     {
-      "名称": "ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "说明": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "星标": 214036,
-      "本周新增": 6805,
-      "语言": "JavaScript"
+      "名称": "hindsight",
+      "repo": "hindsightai/hindsight",
+      "说明": "Hindsight: Agent Memory That Learns",
+      "星标": 73991,
+      "本周新增": 8856,
+      "语言": "Python"
+    },
+    {
+      "名称": "icm-architect",
+      "repo": "RinDig/icm-architect",
+      "说明": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "星标": 12958,
+      "本周新增": 3050,
+      "语言": "Python"
     }
   ]
 }
