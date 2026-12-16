@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T14:24:24+08:00",
+  "generated": "2026-12-17T01:31:50+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 731291660,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -32,11 +32,11 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "ok",
-      "编辑分": 90,
+      "栏目状态": "partial",
+      "编辑分": 84,
       "评分分项": {
         "可信度": 25,
-        "时效": 14,
+        "时效": 8,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -49,61 +49,25 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-16T14:24:24+08:00"
+      "选入时间": "2026-12-17T01:31:50+08:00"
     },
     {
-      "id": 3424136318,
-      "标题": "【原生·模型】模型安全的最后一公里：有针对性的模型修复",
-      "摘要": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow",
-      "内容": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow",
+      "id": 4143560334,
+      "标题": "【原生·模型】阈下启动：根据混合偏好数据训练的模型更容易受到阈下转移的影响",
+      "摘要": "arXiv:2612.23123v1 Announce Type: new Abstract: Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such",
+      "内容": "arXiv:2612.23123v1 Announce Type: new Abstract: Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such",
       "来源": "arXiv AI",
       "分类": "原生资讯",
-      "日期": "2026-12-15",
+      "日期": "2026-12-16",
       "热度": 50,
-      "链接": "https://arxiv.org/abs/2612.19057",
+      "链接": "https://arxiv.org/abs/2612.23123",
       "标签": [
         "原生资讯",
         "arXiv AI"
       ],
-      "原标题": "【原生·模型】The Last Mile of Model Safety: Targeted Model Repair",
+      "原标题": "【原生·模型】Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
       "中文提炼": "",
       "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "候选栏目": "AI",
-      "编辑分": 85,
-      "评分分项": {
-        "可信度": 25,
-        "时效": 14,
-        "公共价值": 16,
-        "一手可追溯": 15,
-        "完整度": 10,
-        "真实图片": 0,
-        "编辑价值": 5,
-        "扣分": 0
-      },
-      "来源级别": "A",
-      "扣分项": [],
-      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
-      "规则版本": "editorial-v1.0",
-      "重大世界杯比赛": false,
-      "选入时间": "2026-12-16T14:24:24+08:00"
-    },
-    {
-      "id": 4081380370,
-      "标题": "【原生·一手】人工智能的使用正在加速。公司之间的差距也是如此。",
-      "摘要": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in",
-      "内容": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in",
-      "来源": "OpenAI 官方",
-      "分类": "原生资讯",
-      "日期": "2026-12-15",
-      "热度": 50,
-      "链接": "https://openai.com/index/enterprise-ai-in-2027",
-      "标签": [
-        "原生资讯",
-        "OpenAI 官方"
-      ],
-      "原标题": "【原生·一手】AI use is accelerating. So is the gap between companies.",
-      "中文提炼": "",
-      "图片": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&amp;h=900&amp;fit=fill",
       "候选栏目": "AI",
       "编辑分": 80,
       "评分分项": {
@@ -121,16 +85,89 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-16T14:24:24+08:00"
+      "选入时间": "2026-12-17T01:31:50+08:00"
+    },
+    {
+      "id": 361601764,
+      "标题": "【原生·一手】德国电信如何将对话变成联系",
+      "摘要": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating",
+      "内容": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating",
+      "来源": "OpenAI 官方",
+      "分类": "原生资讯",
+      "日期": "2026-12-16",
+      "热度": 59,
+      "链接": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "标签": [
+        "原生资讯",
+        "OpenAI 官方",
+        "OpenAI"
+      ],
+      "原标题": "【原生·一手】How Deutsche Telekom turns conversation into connection",
+      "中文提炼": "",
+      "图片": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&amp;h=900&amp;fit=fill",
+      "候选栏目": "AI",
+      "编辑分": 80,
+      "评分分项": {
+        "可信度": 25,
+        "时效": 14,
+        "公共价值": 11,
+        "一手可追溯": 15,
+        "完整度": 10,
+        "真实图片": 0,
+        "编辑价值": 5,
+        "扣分": 0
+      },
+      "来源级别": "A",
+      "扣分项": [],
+      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
+      "规则版本": "editorial-v1.0",
+      "重大世界杯比赛": false,
+      "选入时间": "2026-12-17T01:31:50+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-16T14:24:24+08:00",
+    "as_of": "2026-12-17T01:31:50+08:00",
     "candidate_count": 604,
-    "rejected_count": 360,
+    "rejected_count": 354,
     "rejected": [
       {
+        "id": 783980586,
+        "reason": "off_topic"
+      },
+      {
+        "id": 4078037136,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2819561989,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2749245410,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2702232996,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2070391928,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1554370620,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1328881557,
+        "reason": "off_topic"
+      },
+      {
         "id": 973833249,
+        "reason": "off_topic"
+      },
+      {
+        "id": 859497383,
         "reason": "off_topic"
       },
       {
@@ -150,11 +187,19 @@
         "reason": "off_topic"
       },
       {
+        "id": 3444877356,
+        "reason": "off_topic"
+      },
+      {
         "id": 2244479058,
         "reason": "off_topic"
       },
       {
         "id": 1772198611,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1564869688,
         "reason": "off_topic"
       },
       {
@@ -224,6 +269,11 @@
       {
         "id": 1089994332,
         "reason": "off_topic"
+      },
+      {
+        "id": 820342974,
+        "reason": "score_below_50",
+        "score": 49
       },
       {
         "id": 70749458,
@@ -298,6 +348,11 @@
         "reason": "off_topic"
       },
       {
+        "id": 255945213,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 2412362733,
         "reason": "off_topic"
       },
@@ -306,8 +361,18 @@
         "reason": "off_topic"
       },
       {
+        "id": 2145942485,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 198407242,
         "reason": "off_topic"
+      },
+      {
+        "id": 1934175037,
+        "reason": "score_below_50",
+        "score": 49
       },
       {
         "id": 1781318245,
@@ -1198,210 +1263,107 @@
         "reason": "off_topic"
       },
       {
-        "id": 1000819277,
-        "reason": "off_topic"
-      },
-      {
-        "id": 843672064,
-        "reason": "off_topic"
-      },
-      {
-        "id": 747292338,
-        "reason": "off_topic"
-      },
-      {
-        "id": 567259911,
-        "reason": "off_topic"
-      },
-      {
-        "id": 517889389,
-        "reason": "off_topic"
-      },
-      {
-        "id": 4277522329,
-        "reason": "off_topic"
-      },
-      {
-        "id": 4159221054,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 4018858383,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3989963546,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3816148054,
-        "reason": "off_topic"
-      },
-      {
-        "id": 367960363,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 3469271458,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3355932351,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3093684861,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3067319183,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 2965094160,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2964187604,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2900849624,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 2889341891,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2867753079,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2800665615,
-        "reason": "off_topic"
-      },
-      {
         "id": 3277839510,
         "reason": "score_below_50",
-        "score": 43
+        "score": 37
       },
       {
         "id": 2989385817,
         "reason": "score_below_50",
-        "score": 43
+        "score": 37
       },
       {
         "id": 2287547862,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 3237881909,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 1738483762,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 2708977832,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 1189178384,
         "reason": "score_below_50",
-        "score": 43
+        "score": 37
       },
       {
         "id": 2019126321,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 3425409996,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 3114421793,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 2344442254,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 1644049634,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 2891164710,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 546643559,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 896869661,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 4240037402,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
-        "id": 3797359636,
+        "id": 799129557,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 2905545591,
-        "reason": "score_below_50",
-        "score": 38
-      },
-      {
-        "id": 3260737520,
-        "reason": "score_below_50",
-        "score": 38
-      },
-      {
-        "id": 3831036146,
-        "reason": "score_below_50",
-        "score": 34
-      },
-      {
-        "id": 1041150410,
-        "reason": "score_below_50",
-        "score": 34
-      },
-      {
-        "id": 2130165265,
-        "reason": "score_below_50",
-        "score": 34
-      },
-      {
-        "id": 3272667148,
+        "id": 888313754,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 1145461432,
+        "id": 3583265113,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 493419443,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 4256544185,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1411,19 +1373,29 @@
         "score": 28
       },
       {
-        "id": 3278300132,
+        "id": 818345060,
         "reason": "score_below_50",
-        "score": 28
+        "score": 37
       },
       {
-        "id": 725285585,
+        "id": 3272667148,
         "reason": "score_below_50",
         "score": 26
+      },
+      {
+        "id": 2331106538,
+        "reason": "score_below_50",
+        "score": 26
+      },
+      {
+        "id": 3278300132,
+        "reason": "score_below_50",
+        "score": 22
       },
       {
         "id": 376978860,
         "reason": "score_below_50",
-        "score": 26
+        "score": 20
       },
       {
         "id": 572476648,
@@ -1446,12 +1418,12 @@
         "score": 20
       },
       {
-        "id": 110165307,
+        "id": 3257618944,
         "reason": "score_below_50",
-        "score": 25
+        "score": 20
       },
       {
-        "id": 3257618944,
+        "id": 372686151,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1462,11 +1434,6 @@
       },
       {
         "id": 3233153781,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 4202516902,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1486,9 +1453,19 @@
         "score": 16
       },
       {
+        "id": 2377391107,
+        "reason": "score_below_50",
+        "score": 21
+      },
+      {
         "id": 444437417,
         "reason": "score_below_50",
         "score": 20
+      },
+      {
+        "id": 1930382564,
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 4190298209,
@@ -1543,6 +1520,11 @@
         "reason": "stale_section"
       },
       {
+        "id": 1272891655,
+        "reason": "score_below_50",
+        "score": 30
+      },
+      {
         "id": 1933477854,
         "reason": "score_below_50",
         "score": 31
@@ -1553,12 +1535,12 @@
         "score": 26
       },
       {
-        "id": 245002577,
+        "id": 3153342057,
         "reason": "score_below_50",
         "score": 30
       },
       {
-        "id": 3531035767,
+        "id": 3452154756,
         "reason": "score_below_50",
         "score": 30
       },
@@ -1576,11 +1558,6 @@
         "id": 138308442,
         "reason": "score_below_50",
         "score": 26
-      },
-      {
-        "id": 2527121874,
-        "reason": "score_below_50",
-        "score": 30
       },
       {
         "id": 4065851501,
