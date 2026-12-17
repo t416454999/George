@@ -1,10 +1,46 @@
 {
-  "generated": "2026-12-17T12:57:30+08:00",
+  "generated": "2026-12-17T19:31:31+08:00",
   "policy_version": "editorial-v1.0",
-  "headline_id": 3106053713,
+  "headline_id": 3738704742,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
   "count": 3,
   "articles": [
+    {
+      "id": 3738704742,
+      "标题": "【原生·研究】用于机器学习论文复制的自我改进的标题生成代理",
+      "摘要": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful",
+      "内容": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful",
+      "来源": "arXiv AI",
+      "分类": "原生资讯",
+      "日期": "2026-12-17",
+      "热度": 50,
+      "链接": "https://arxiv.org/abs/2612.25198",
+      "标签": [
+        "原生资讯",
+        "arXiv AI"
+      ],
+      "原标题": "【原生·研究】A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "中文提炼": "",
+      "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "候选栏目": "AI",
+      "编辑分": 91,
+      "评分分项": {
+        "可信度": 25,
+        "时效": 20,
+        "公共价值": 16,
+        "一手可追溯": 15,
+        "完整度": 10,
+        "真实图片": 0,
+        "编辑价值": 5,
+        "扣分": 0
+      },
+      "来源级别": "A",
+      "扣分项": [],
+      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
+      "规则版本": "editorial-v1.0",
+      "重大世界杯比赛": false,
+      "选入时间": "2026-12-17T19:31:31+08:00"
+    },
     {
       "id": 3106053713,
       "标题": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期",
@@ -32,7 +68,7 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "ok",
+      "栏目状态": "partial",
       "编辑分": 90,
       "评分分项": {
         "可信度": 25,
@@ -49,67 +85,32 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-17T12:57:30+08:00"
+      "选入时间": "2026-12-17T19:31:31+08:00"
     },
     {
-      "id": 4143560334,
-      "标题": "【原生·模型】阈下启动：根据混合偏好数据训练的模型更容易受到阈下转移的影响",
-      "摘要": "arXiv:2612.23123v1 Announce Type: new Abstract: Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such",
-      "内容": "arXiv:2612.23123v1 Announce Type: new Abstract: Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such",
-      "来源": "arXiv AI",
-      "分类": "原生资讯",
-      "日期": "2026-12-16",
-      "热度": 50,
-      "链接": "https://arxiv.org/abs/2612.23123",
-      "标签": [
-        "原生资讯",
-        "arXiv AI"
-      ],
-      "原标题": "【原生·模型】Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
-      "中文提炼": "",
-      "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "候选栏目": "AI",
-      "编辑分": 80,
-      "评分分项": {
-        "可信度": 25,
-        "时效": 14,
-        "公共价值": 11,
-        "一手可追溯": 15,
-        "完整度": 10,
-        "真实图片": 0,
-        "编辑价值": 5,
-        "扣分": 0
-      },
-      "来源级别": "A",
-      "扣分项": [],
-      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
-      "规则版本": "editorial-v1.0",
-      "重大世界杯比赛": false,
-      "选入时间": "2026-12-17T12:57:30+08:00"
-    },
-    {
-      "id": 361601764,
-      "标题": "【原生·一手】德国电信如何将对话变成联系",
-      "摘要": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating",
-      "内容": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating",
+      "id": 3466416627,
+      "标题": "【原生·一手】PerfectTed 正在让人工智能成为每个人的优势",
+      "摘要": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha",
+      "内容": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha",
       "来源": "OpenAI 官方",
       "分类": "原生资讯",
-      "日期": "2026-12-16",
-      "热度": 59,
-      "链接": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "日期": "2026-12-17",
+      "热度": 67,
+      "链接": "https://openai.com/business/customer-stories/perfectted",
       "标签": [
         "原生资讯",
         "OpenAI 官方",
+        "ChatGPT",
         "OpenAI"
       ],
-      "原标题": "【原生·一手】How Deutsche Telekom turns conversation into connection",
+      "原标题": "【原生·一手】PerfectTed is making AI everyone’s advantage",
       "中文提炼": "",
-      "图片": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&amp;h=900&amp;fit=fill",
+      "图片": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&amp;h=900&amp;fit=fill",
       "候选栏目": "AI",
-      "编辑分": 80,
+      "编辑分": 86,
       "评分分项": {
         "可信度": 25,
-        "时效": 14,
+        "时效": 20,
         "公共价值": 11,
         "一手可追溯": 15,
         "完整度": 10,
@@ -122,20 +123,28 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-17T12:57:30+08:00"
+      "选入时间": "2026-12-17T19:31:31+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-17T12:57:30+08:00",
-    "candidate_count": 604,
-    "rejected_count": 352,
+    "as_of": "2026-12-17T19:31:31+08:00",
+    "candidate_count": 600,
+    "rejected_count": 339,
     "rejected": [
       {
         "id": 8609198,
         "reason": "off_topic"
       },
       {
+        "id": 80195915,
+        "reason": "off_topic"
+      },
+      {
         "id": 783980586,
+        "reason": "off_topic"
+      },
+      {
+        "id": 679191622,
         "reason": "off_topic"
       },
       {
@@ -183,6 +192,18 @@
         "reason": "off_topic"
       },
       {
+        "id": 3284685287,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3062703610,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2946376729,
+        "reason": "off_topic"
+      },
+      {
         "id": 2819561989,
         "reason": "off_topic"
       },
@@ -196,6 +217,10 @@
       },
       {
         "id": 262521052,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2541217923,
         "reason": "off_topic"
       },
       {
@@ -236,6 +261,18 @@
       },
       {
         "id": 116671828,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1129019436,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1085617068,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1003541656,
         "reason": "off_topic"
       },
       {
@@ -1174,83 +1211,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 341722978,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3391066039,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3301041172,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 3187328570,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2674228441,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2309226851,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2260605365,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1823210964,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 1741756208,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 1704776134,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 1636164530,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1593836514,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 1519996541,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1466799649,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1433879842,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1244684396,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1049121355,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1012041174,
-        "reason": "off_topic"
-      },
-      {
         "id": 1471691687,
         "reason": "score_below_50",
         "score": 33
@@ -1336,12 +1296,32 @@
         "score": 38
       },
       {
-        "id": 745071464,
+        "id": 3808903796,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 2299660431,
+        "id": 540880394,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 4002435627,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 2259669861,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 4029670475,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 745071464,
         "reason": "score_below_50",
         "score": 38
       },
@@ -1351,34 +1331,19 @@
         "score": 38
       },
       {
+        "id": 2488645258,
+        "reason": "score_below_50",
+        "score": 34
+      },
+      {
         "id": 139408084,
         "reason": "score_below_50",
         "score": 34
       },
       {
-        "id": 888313754,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 3583265113,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 2488645258,
-        "reason": "score_below_50",
-        "score": 28
-      },
-      {
         "id": 818345060,
         "reason": "score_below_50",
         "score": 37
-      },
-      {
-        "id": 3272667148,
-        "reason": "score_below_50",
-        "score": 26
       },
       {
         "id": 725285585,
@@ -1391,17 +1356,7 @@
         "score": 20
       },
       {
-        "id": 4186993323,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
         "id": 3576033880,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 3773570574,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1411,17 +1366,22 @@
         "score": 20
       },
       {
+        "id": 3735049963,
+        "reason": "score_below_50",
+        "score": 25
+      },
+      {
         "id": 159186723,
         "reason": "score_below_50",
         "score": 20
       },
       {
-        "id": 4202516902,
+        "id": 3049549950,
         "reason": "score_below_50",
         "score": 20
       },
       {
-        "id": 2270777821,
+        "id": 1041910785,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1451,9 +1411,9 @@
         "score": 21
       },
       {
-        "id": 1930382564,
+        "id": 3869707536,
         "reason": "score_below_50",
-        "score": 16
+        "score": 20
       },
       {
         "id": 4190298209,
@@ -1508,24 +1468,9 @@
         "reason": "stale_section"
       },
       {
-        "id": 1272891655,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 2710653816,
+        "id": 137421094,
         "reason": "score_below_50",
         "score": 26
-      },
-      {
-        "id": 3097557510,
-        "reason": "score_below_50",
-        "score": 26
-      },
-      {
-        "id": 3153342057,
-        "reason": "score_below_50",
-        "score": 30
       },
       {
         "id": 1255602191,
@@ -1533,17 +1478,7 @@
         "score": 26
       },
       {
-        "id": 3452154756,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
         "id": 1514006736,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 276319990,
         "reason": "score_below_50",
         "score": 30
       },
@@ -1553,34 +1488,34 @@
         "score": 26
       },
       {
-        "id": 4065851501,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 7149929,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 3243742594,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 2970742308,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
         "id": 159422819,
         "reason": "score_below_50",
         "score": 30
       },
       {
-        "id": 3064498609,
+        "id": 1710839034,
         "reason": "score_below_50",
-        "score": 24
+        "score": 20
+      },
+      {
+        "id": 1904413987,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 2624698564,
+        "reason": "score_below_50",
+        "score": 25
+      },
+      {
+        "id": 3278864918,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 3553247805,
+        "reason": "score_below_50",
+        "score": 20
       },
       {
         "id": 1355371007,
@@ -1620,6 +1555,10 @@
       },
       {
         "id": 1962636212,
+        "reason": "invalid_or_future_date"
+      },
+      {
+        "id": 279100468,
         "reason": "invalid_or_future_date"
       },
       {
