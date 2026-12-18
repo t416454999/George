@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:18:36+08:00",
+  "generated": "2026-12-19T06:20:04+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 1987234457,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -49,27 +49,26 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-19T02:18:36+08:00"
+      "选入时间": "2026-12-19T06:20:04+08:00"
     },
     {
-      "id": 187369206,
-      "标题": "【原生·发布】推出具有全双工视频的 GPT-Live-1.2",
-      "摘要": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "内容": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "id": 2957309853,
+      "标题": "【原生·研究】保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+      "摘要": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify",
+      "内容": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify",
       "来源": "OpenAI 官方",
       "分类": "原生资讯",
       "日期": "2026-12-18",
-      "热度": 73,
-      "链接": "https://openai.com/index/introducing-gpt-live-1-2",
+      "热度": 59,
+      "链接": "https://openai.com/index/human-oversight-of-ai-research",
       "标签": [
         "原生资讯",
         "OpenAI 官方",
-        "ChatGPT",
         "OpenAI"
       ],
-      "原标题": "【原生·发布】Introducing GPT-Live-1.2 with full-duplex video",
+      "原标题": "【原生·研究】Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "中文提炼": "",
-      "图片": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "图片": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill",
       "候选栏目": "AI",
       "编辑分": 85,
       "评分分项": {
@@ -87,7 +86,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-19T02:18:36+08:00"
+      "选入时间": "2026-12-19T06:20:04+08:00"
     },
     {
       "id": 896431147,
@@ -123,20 +122,32 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-19T02:18:36+08:00"
+      "选入时间": "2026-12-19T06:20:04+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-19T02:18:36+08:00",
+    "as_of": "2026-12-19T06:20:04+08:00",
     "candidate_count": 604,
-    "rejected_count": 355,
+    "rejected_count": 354,
     "rejected": [
       {
         "id": 744749003,
         "reason": "off_topic"
       },
       {
+        "id": 633665687,
+        "reason": "off_topic"
+      },
+      {
         "id": 3855079586,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3554362224,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3174182102,
         "reason": "off_topic"
       },
       {
@@ -145,6 +156,14 @@
       },
       {
         "id": 2881066701,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2416984225,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2206650956,
         "reason": "off_topic"
       },
       {
@@ -1240,30 +1259,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 3221648993,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3074599967,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3031208004,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2980201970,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2964300525,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2963089145,
-        "reason": "off_topic"
-      },
-      {
         "id": 1490817484,
         "reason": "score_below_50",
         "score": 27
@@ -1343,9 +1338,19 @@
         "score": 27
       },
       {
-        "id": 3349803740,
+        "id": 4028824211,
         "reason": "score_below_50",
         "score": 38
+      },
+      {
+        "id": 222041349,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 2488645258,
+        "reason": "score_below_50",
+        "score": 34
       },
       {
         "id": 2863832740,
@@ -1363,34 +1368,14 @@
         "score": 32
       },
       {
-        "id": 4036404772,
+        "id": 2486191752,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 569848095,
+        "id": 2469474828,
         "reason": "score_below_50",
         "score": 32
-      },
-      {
-        "id": 936117202,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 3583265113,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 2118948602,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 2488645258,
-        "reason": "score_below_50",
-        "score": 28
       },
       {
         "id": 2483035968,
@@ -1398,9 +1383,9 @@
         "score": 28
       },
       {
-        "id": 2299660431,
+        "id": 3096997717,
         "reason": "score_below_50",
-        "score": 26
+        "score": 31
       },
       {
         "id": 2256035746,
@@ -1408,9 +1393,9 @@
         "score": 26
       },
       {
-        "id": 3096997717,
+        "id": 2299660431,
         "reason": "score_below_50",
-        "score": 31
+        "score": 26
       },
       {
         "id": 818345060,
@@ -1419,6 +1404,11 @@
       },
       {
         "id": 376978860,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 3696968585,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1434,6 +1424,11 @@
       },
       {
         "id": 3049549950,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 4202516902,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1530,6 +1525,16 @@
         "score": 26
       },
       {
+        "id": 3097557510,
+        "reason": "score_below_50",
+        "score": 26
+      },
+      {
+        "id": 4101792465,
+        "reason": "score_below_50",
+        "score": 30
+      },
+      {
         "id": 3153342057,
         "reason": "score_below_50",
         "score": 30
@@ -1580,19 +1585,9 @@
         "score": 30
       },
       {
-        "id": 159422819,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
         "id": 3064498609,
         "reason": "score_below_50",
         "score": 24
-      },
-      {
-        "id": 1710839034,
-        "reason": "score_below_50",
-        "score": 20
       },
       {
         "id": 1355371007,
