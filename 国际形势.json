@@ -1,13 +1,67 @@
 {
-  "updated": "2026-12-18T08:56:08+08:00",
-  "as_of": "2026-12-18T08:56:08+08:00",
+  "updated": "2026-12-18T14:20:56+08:00",
+  "as_of": "2026-12-18T14:20:56+08:00",
   "category": "国际形势",
   "source": "联合国新闻 / GDELT",
   "description": "全球局势与外交动态；仅展示摘要并链接至原始来源。",
-  "status": "ok",
-  "message": "",
+  "status": "partial",
+  "message": "GDELT：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28diplomacy+OR+ceasefire+OR+summit+OR+sanctions+OR+%22peace+talks%22%29&mode=artlist&format=json&maxrecords=20&sort=datedesc&timespan=2d",
   "count": 40,
   "articles": [
+    {
+      "id": 1734832975,
+      "标题": "安理会呼吁加强追究侵害维和人员罪行责任",
+      "摘要": "安理会周四举行会议，讨论追究侵害联合国维和人员罪行的责任问题。联合国政治和建设和平事务部助理秘书长什佩哈尔通报说，自1948年以来，已有1098名维和人员因恶意行为丧生，至少3299人受伤。她呼吁加强政治接触、国家司法能力和国际合作，推动肇事者受到追究",
+      "来源": "联合国新闻",
+      "分类": "国际形势",
+      "日期": "2026-12-17",
+      "链接": "https://news.un.org/feed/view/zh/story/2026/12/1143380",
+      "标签": [
+        "国际",
+        "联合国"
+      ],
+      "图片": "assets/media/un-1734832975.webp",
+      "封面": "assets/media/un-1734832975.webp",
+      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/23-10-2026_UNISFA_Abyei_Pakistan_peacekeepers.jpg/image560x340cropped.jpg",
+      "导语": "安理会周四举行会议，讨论追究侵害联合国维和人员罪行的责任问题。联合国政治和建设和平事务部助理秘书长什佩哈尔通报说，自1948年以来，已有1098名维和人员因恶意行为丧生，至少3299人受伤。她呼吁加强政治接触、国家司法能",
+      "要点": [
+        "发生了什么",
+        "涉及哪些主体",
+        "后续值得关注什么"
+      ],
+      "正文": "安理会周四举行会议，讨论追究侵害联合国维和人员罪行的责任问题。联合国政治和建设和平事务部助理秘书长什佩哈尔通报说，自1948年以来，已有1098名维和人员因恶意行为丧生，至少3299人受伤。她呼吁加强政治接触、国家司法能力和国际合作，推动肇事者受到追究。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
+      "编辑方式": "规则整理",
+      "原文链接": "https://news.un.org/feed/view/zh/story/2026/12/1143380",
+      "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
+      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
+    },
+    {
+      "id": 3905005960,
+      "标题": "安理会向即将离任的古特雷斯致敬",
+      "摘要": "安理会周四举行会议，向即将结束任期的联合国秘书长古特雷斯致敬。会议由安理会12月轮值主席、利比里亚外交部长尼安蒂主持。安理会以鼓掌方式一致通过决议，确认古特雷斯对国际和平、安全与发展的贡献，赞赏他为解决国际问题、应对人道主义需求和促进人权所作的努力",
+      "来源": "联合国新闻",
+      "分类": "国际形势",
+      "日期": "2026-12-17",
+      "链接": "https://news.un.org/feed/view/zh/story/2026/12/1143379",
+      "标签": [
+        "国际",
+        "联合国"
+      ],
+      "图片": "assets/media/un-3905005960.webp",
+      "封面": "assets/media/un-3905005960.webp",
+      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/17-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+      "导语": "安理会周四举行会议，向即将结束任期的联合国秘书长古特雷斯致敬。会议由安理会12月轮值主席、利比里亚外交部长尼安蒂主持。安理会以鼓掌方式一致通过决议，确认古特雷斯对国际和平、安全与发展的贡献，赞赏他为解决国际问题、应对人道",
+      "要点": [
+        "发生了什么",
+        "涉及哪些主体",
+        "后续值得关注什么"
+      ],
+      "正文": "安理会周四举行会议，向即将结束任期的联合国秘书长古特雷斯致敬。会议由安理会12月轮值主席、利比里亚外交部长尼安蒂主持。安理会以鼓掌方式一致通过决议，确认古特雷斯对国际和平、安全与发展的贡献，赞赏他为解决国际问题、应对人道主义需求和促进人权所作的努力。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
+      "编辑方式": "规则整理",
+      "原文链接": "https://news.un.org/feed/view/zh/story/2026/12/1143379",
+      "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
+      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
+    },
     {
       "id": 1324747721,
       "标题": "安理会聚焦巴以局势：定居点扩张与加沙人道危机引发各方关切",
@@ -22,7 +76,7 @@
       ],
       "图片": "assets/media/un-1324747721.webp",
       "封面": "assets/media/un-1324747721.webp",
-      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/21-05-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/17-12-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
       "导语": "安理会周四举行会议，审议秘书长关于第2334号决议执行情况的季度报告。联合国助理秘书长希阿里在通报中指出，约旦河西岸包括东耶路撒冷在内的地区局势持续恶化，定居点扩张和定居者暴力不断加剧；加沙地带虽然已实施停火，但人道主义",
       "要点": [
         "发生了什么",
@@ -1074,66 +1128,6 @@
       "编辑方式": "规则整理",
       "原文链接": "https://www.pravda.sk/spravy/svet/clanok/2099837-list-z-charkova-utok-dronu-v-priamom-prenose?preview=6sbxxkullecckg0cwwgwc0o4s&rand=803588776",
       "出处说明": "根据pravda.sk公开元数据/摘要整理，非原文转载。",
-      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
-    },
-    {
-      "id": 2248414670,
-      "标题": "欧盟领导人同意“大幅减少”俄罗斯游客在欧洲的签证数量",
-      "原标题": "Liderii UE au convenit asupra reducerii „ semnificative a vizelor acordate turiștilor ruși în Europa",
-      "标题翻译方式": "短译/历史复用",
-      "摘要": "全球新闻索引收录的 antena3.ro 最新报道，点击阅读原文。",
-      "来源": "antena3.ro",
-      "分类": "国际形势",
-      "日期": "2026-12-17",
-      "链接": "https://www.antena3.ro/externe/uniunea-europeana/liderii-ue-au-convenit-asupra-reducerii-semnificative-a-vizelor-acordate-turistilor-rusi-in-europa-815299.html",
-      "标签": [
-        "国际",
-        "全球媒体"
-      ],
-      "原始图片": "https://www.antena3.ro/thumbs/amp/2026/12/17/liderii-ue-au-convenit-asupra-reducerii-semnificative-a-vizelor-acordate-turistilor-rusi-in-europa-1128280.webp",
-      "数据截至": "2026-12-18T00:56:05+00:00",
-      "图片": "assets/covers/international.svg",
-      "封面": "assets/covers/international.svg",
-      "导语": "全球新闻索引收录的 antena3.ro 最新报道，点击阅读原文",
-      "要点": [
-        "发生了什么",
-        "涉及哪些主体",
-        "后续值得关注什么"
-      ],
-      "正文": "全球新闻索引收录的 antena3.ro 最新报道，点击阅读原文。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
-      "编辑方式": "规则整理",
-      "原文链接": "https://www.antena3.ro/externe/uniunea-europeana/liderii-ue-au-convenit-asupra-reducerii-semnificative-a-vizelor-acordate-turistilor-rusi-in-europa-815299.html",
-      "出处说明": "根据antena3.ro公开元数据/摘要整理，非原文转载。",
-      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
-    },
-    {
-      "id": 4121567665,
-      "标题": "特朗普在佛罗里达州度过了漫长的假期。白宫表示不放假 – NBC 湾区",
-      "原标题": "Trump has lengthy holiday in Florida . White House says it no vacation – NBC Bay Area",
-      "标题翻译方式": "短译/历史复用",
-      "摘要": "全球新闻索引收录的 nbcbayarea.com 最新报道，点击阅读原文。",
-      "来源": "nbcbayarea.com",
-      "分类": "国际形势",
-      "日期": "2026-12-17",
-      "链接": "https://www.nbcbayarea.com/news/national-international/trump-lengthy-holiday-stay-florida-white-house-says-no-vacation/4192407/",
-      "标签": [
-        "国际",
-        "全球媒体"
-      ],
-      "原始图片": "https://media.nbcbayarea.com/2026/12/AP26351033222188.jpg?quality=85&strip=all",
-      "数据截至": "2026-12-18T00:56:05+00:00",
-      "图片": "assets/covers/international.svg",
-      "封面": "assets/covers/international.svg",
-      "导语": "全球新闻索引收录的 nbcbayarea.com 最新报道，点击阅读原文",
-      "要点": [
-        "发生了什么",
-        "涉及哪些主体",
-        "后续值得关注什么"
-      ],
-      "正文": "全球新闻索引收录的 nbcbayarea.com 最新报道，点击阅读原文。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
-      "编辑方式": "规则整理",
-      "原文链接": "https://www.nbcbayarea.com/news/national-international/trump-lengthy-holiday-stay-florida-white-house-says-no-vacation/4192407/",
-      "出处说明": "根据nbcbayarea.com公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
     }
   ]
