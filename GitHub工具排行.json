@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T14:56:30+08:00",
+  "updated": "2026-12-18T14:46:55+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "190.5k",
+      "星标": "190.6k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -63,97 +63,81 @@
       "名称": "Decepticon",
       "repo": "BitterSecurity/Decepticon",
       "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 18730,
-      "本周新增": 7756,
+      "星标": 19744,
+      "本周新增": 8324,
       "语言": "Python"
     },
     {
       "名称": "Hentai-Park",
       "repo": "twobirdsfly/Hentai-Park",
       "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "星标": 19126,
-      "本周新增": 12710,
+      "星标": 19766,
+      "本周新增": 13305,
       "语言": "TypeScript"
     },
     {
       "名称": "context-mode",
       "repo": "mksglu/context-mode",
       "说明": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "星标": 42019,
-      "本周新增": 6499,
+      "星标": 42389,
+      "本周新增": 6461,
+      "语言": "JavaScript"
+    },
+    {
+      "名称": "plugins",
+      "repo": "openai/plugins",
+      "说明": "OpenAI Plugins",
+      "星标": 11838,
+      "本周新增": 2209,
       "语言": "JavaScript"
     },
     {
       "名称": "LangBot",
       "repo": "langbot-app/LangBot",
       "说明": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "星标": 25509,
-      "本周新增": 5035,
+      "星标": 25762,
+      "本周新增": 4378,
       "语言": "Python"
     },
     {
-      "名称": "plugins",
-      "repo": "openai/plugins",
-      "说明": "OpenAI Plugins",
-      "星标": 10855,
-      "本周新增": 907,
-      "语言": "JavaScript"
-    },
-    {
-      "名称": "minimax-code",
-      "repo": "MiniMax-AI/minimax-code",
-      "说明": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "星标": 3742,
-      "本周新增": 1071,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "khazix-skills",
-      "repo": "KKKKhazix/khazix-skills",
-      "说明": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "星标": 24081,
-      "本周新增": 1082,
-      "语言": "Python"
+      "名称": "gpui",
+      "repo": "zed-industries/gpui",
+      "说明": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "星标": 7688,
+      "本周新增": 3244,
+      "语言": "Rust"
     },
     {
       "名称": "claude-code-best-practice",
       "repo": "shanraisshan/claude-code-best-practice",
       "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "星标": 72081,
-      "本周新增": 1319,
+      "星标": 73183,
+      "本周新增": 2256,
       "语言": "HTML"
     },
     {
       "名称": "hermes-agent",
       "repo": "NousResearch/hermes-agent",
       "说明": "The agent that grows with you",
-      "星标": 273796,
-      "本周新增": 4237,
+      "星标": 274144,
+      "本周新增": 4257,
       "语言": "Python"
     },
     {
-      "名称": "hindsight",
-      "repo": "hindsightai/hindsight",
-      "说明": "Hindsight: Agent Memory That Learns",
-      "星标": 74397,
-      "本周新增": 7890,
-      "语言": "Python"
+      "名称": "cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "星标": 3485,
+      "本周新增": 1093,
+      "语言": "TypeScript"
     },
     {
-      "名称": "sf-skills",
-      "repo": "forcedotcom/sf-skills",
-      "说明": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "星标": 1743,
-      "本周新增": 483,
-      "语言": "Python"
-    },
-    {
-      "名称": "ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "说明": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "星标": 215173,
-      "本周新增": 7014,
-      "语言": "JavaScript"
+      "名称": "orca",
+      "repo": "stablyai/orca",
+      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "星标": 193854,
+      "本周新增": 19640,
+      "语言": "TypeScript"
     }
   ]
 }
