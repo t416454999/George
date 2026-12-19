@@ -1,495 +1,706 @@
 {
-  "updated": "2026-12-18T23:59:40+08:00",
+  "updated": "2026-12-19T04:56:25+08:00",
   "source": "极光引擎 · 平台热点聚合",
   "description": "各平台实时热点榜单聚合（仅公开标题+链接，不缓存全文）",
-  "count": 68,
+  "count": 98,
   "platforms": {
-    "微博热搜": [],
-    "知乎热榜": [],
+    "微博热搜": [
+      {
+        "rank": 1,
+        "title": "考研政治",
+        "heat": "411.9万",
+        "raw_heat": 4119113,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB"
+      },
+      {
+        "rank": 2,
+        "title": "刘德华公开结婚日期",
+        "heat": "307.7万",
+        "raw_heat": 3076576,
+        "link": "https://s.weibo.com/weibo?q=%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F"
+      },
+      {
+        "rank": 3,
+        "title": "推动农业农村现代化迈出坚实步伐",
+        "heat": "99.4万",
+        "raw_heat": 994325,
+        "link": "https://s.weibo.com/weibo?q=%E6%8E%A8%E5%8A%A8%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E8%BF%88%E5%87%BA%E5%9D%9A%E5%AE%9E%E6%AD%A5%E4%BC%90"
+      },
+      {
+        "rank": 4,
+        "title": "尊界V800调查结果公布",
+        "heat": "81.2万",
+        "raw_heat": 812264,
+        "link": "https://s.weibo.com/weibo?q=%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83"
+      },
+      {
+        "rank": 5,
+        "title": "考研政治选择题 难",
+        "heat": "68.4万",
+        "raw_heat": 684427,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E9%80%89%E6%8B%A9%E9%A2%98%20%E9%9A%BE"
+      },
+      {
+        "rank": 6,
+        "title": "王天辰戏外给郭晓婷暖手",
+        "heat": "67.2万",
+        "raw_heat": 671574,
+        "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A9%E8%BE%B0%E6%88%8F%E5%A4%96%E7%BB%99%E9%83%AD%E6%99%93%E5%A9%B7%E6%9A%96%E6%89%8B"
+      },
+      {
+        "rank": 7,
+        "title": "世界第一例试管婴儿怎么样了",
+        "heat": "65.5万",
+        "raw_heat": 654935,
+        "link": "https://s.weibo.com/weibo?q=%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86"
+      },
+      {
+        "rank": 8,
+        "title": "四部门约谈哈尔滨政府主要负责人",
+        "heat": "62.7万",
+        "raw_heat": 627104,
+        "link": "https://s.weibo.com/weibo?q=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA"
+      },
+      {
+        "rank": 9,
+        "title": "顺丰回应王自如丢件",
+        "heat": "59.1万",
+        "raw_heat": 591448,
+        "link": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E7%8E%8B%E8%87%AA%E5%A6%82%E4%B8%A2%E4%BB%B6"
+      },
+      {
+        "rank": 10,
+        "title": "买房前没人告诉我的避坑清单",
+        "heat": "51.6万",
+        "raw_heat": 516189,
+        "link": "https://s.weibo.com/weibo?q=%E4%B9%B0%E6%88%BF%E5%89%8D%E6%B2%A1%E4%BA%BA%E5%91%8A%E8%AF%89%E6%88%91%E7%9A%84%E9%81%BF%E5%9D%91%E6%B8%85%E5%8D%95"
+      },
+      {
+        "rank": 11,
+        "title": "考研政治徐涛发文",
+        "heat": "51.6万",
+        "raw_heat": 516071,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E5%BE%90%E6%B6%9B%E5%8F%91%E6%96%87"
+      },
+      {
+        "rank": 12,
+        "title": "向太说朱丽蒨从19岁开始喜欢刘德华",
+        "heat": "51.1万",
+        "raw_heat": 511223,
+        "link": "https://s.weibo.com/weibo?q=%E5%90%91%E5%A4%AA%E8%AF%B4%E6%9C%B1%E4%B8%BD%E8%92%A8%E4%BB%8E19%E5%B2%81%E5%BC%80%E5%A7%8B%E5%96%9C%E6%AC%A2%E5%88%98%E5%BE%B7%E5%8D%8E"
+      },
+      {
+        "rank": 13,
+        "title": "青稚 PEL",
+        "heat": "50.6万",
+        "raw_heat": 506266,
+        "link": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%20PEL"
+      },
+      {
+        "rank": 14,
+        "title": "蔚来全新ET5T一个字夯",
+        "heat": "50.0万",
+        "raw_heat": 500459,
+        "link": "https://s.weibo.com/weibo?q=%E8%94%9A%E6%9D%A5%E5%85%A8%E6%96%B0ET5T%E4%B8%80%E4%B8%AA%E5%AD%97%E5%A4%AF"
+      },
+      {
+        "rank": 15,
+        "title": "王俊凯区别对待李娜许昕",
+        "heat": "49.9万",
+        "raw_heat": 499034,
+        "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%8C%BA%E5%88%AB%E5%AF%B9%E5%BE%85%E6%9D%8E%E5%A8%9C%E8%AE%B8%E6%98%95"
+      },
+      {
+        "rank": 16,
+        "title": "考研政治答案",
+        "heat": "49.4万",
+        "raw_heat": 494195,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E7%AD%94%E6%A1%88"
+      },
+      {
+        "rank": 17,
+        "title": "肖秀荣",
+        "heat": "49.1万",
+        "raw_heat": 490993,
+        "link": "https://s.weibo.com/weibo?q=%E8%82%96%E7%A7%80%E8%8D%A3"
+      },
+      {
+        "rank": 18,
+        "title": "张萌说许飞终于又被大家看到了",
+        "heat": "46.8万",
+        "raw_heat": 468119,
+        "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E8%AF%B4%E8%AE%B8%E9%A3%9E%E7%BB%88%E4%BA%8E%E5%8F%88%E8%A2%AB%E5%A4%A7%E5%AE%B6%E7%9C%8B%E5%88%B0%E4%BA%86"
+      },
+      {
+        "rank": 19,
+        "title": "日本发生8级或以上大地震概率提高",
+        "heat": "40.1万",
+        "raw_heat": 400877,
+        "link": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98"
+      },
+      {
+        "rank": 20,
+        "title": "大睡理论",
+        "heat": "40.1万",
+        "raw_heat": 400748,
+        "link": "https://s.weibo.com/weibo?q=%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA"
+      },
+      {
+        "rank": 21,
+        "title": "江淮汽车道歉",
+        "heat": "39.6万",
+        "raw_heat": 396116,
+        "link": "https://s.weibo.com/weibo?q=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E9%81%93%E6%AD%89"
+      },
+      {
+        "rank": 22,
+        "title": "考研管综",
+        "heat": "39.2万",
+        "raw_heat": 391622,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E7%AE%A1%E7%BB%BC"
+      },
+      {
+        "rank": 23,
+        "title": "漫威提前上映从造势变埋雷",
+        "heat": "39.0万",
+        "raw_heat": 389756,
+        "link": "https://s.weibo.com/weibo?q=%E6%BC%AB%E5%A8%81%E6%8F%90%E5%89%8D%E4%B8%8A%E6%98%A0%E4%BB%8E%E9%80%A0%E5%8A%BF%E5%8F%98%E5%9F%8B%E9%9B%B7"
+      },
+      {
+        "rank": 24,
+        "title": "肖四 押题",
+        "heat": "38.3万",
+        "raw_heat": 382929,
+        "link": "https://s.weibo.com/weibo?q=%E8%82%96%E5%9B%9B%20%E6%8A%BC%E9%A2%98"
+      },
+      {
+        "rank": 25,
+        "title": "王俊凯头发怎么了",
+        "heat": "38.3万",
+        "raw_heat": 382889,
+        "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%A4%B4%E5%8F%91%E6%80%8E%E4%B9%88%E4%BA%86"
+      },
+      {
+        "rank": 26,
+        "title": "同事误发消息全群秒跟解围",
+        "heat": "35.8万",
+        "raw_heat": 358149,
+        "link": "https://s.weibo.com/weibo?q=%E5%90%8C%E4%BA%8B%E8%AF%AF%E5%8F%91%E6%B6%88%E6%81%AF%E5%85%A8%E7%BE%A4%E7%A7%92%E8%B7%9F%E8%A7%A3%E5%9B%B4"
+      },
+      {
+        "rank": 27,
+        "title": "尊界转发江汽集团声明",
+        "heat": "35.4万",
+        "raw_heat": 354383,
+        "link": "https://s.weibo.com/weibo?q=%E5%B0%8A%E7%95%8C%E8%BD%AC%E5%8F%91%E6%B1%9F%E6%B1%BD%E9%9B%86%E5%9B%A2%E5%A3%B0%E6%98%8E"
+      },
+      {
+        "rank": 28,
+        "title": "日本议员质问政府是要毁掉日本吗",
+        "heat": "33.5万",
+        "raw_heat": 335371,
+        "link": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E8%AE%AE%E5%91%98%E8%B4%A8%E9%97%AE%E6%94%BF%E5%BA%9C%E6%98%AF%E8%A6%81%E6%AF%81%E6%8E%89%E6%97%A5%E6%9C%AC%E5%90%97"
+      },
+      {
+        "rank": 29,
+        "title": "张昊玥 虞书欣",
+        "heat": "33.3万",
+        "raw_heat": 332853,
+        "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%98%8A%E7%8E%A5%20%E8%99%9E%E4%B9%A6%E6%AC%A3"
+      },
+      {
+        "rank": 30,
+        "title": "刘德华朱丽蒨感情时间线",
+        "heat": "32.7万",
+        "raw_heat": 327194,
+        "link": "https://s.weibo.com/weibo?q=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%9C%B1%E4%B8%BD%E8%92%A8%E6%84%9F%E6%83%85%E6%97%B6%E9%97%B4%E7%BA%BF"
+      },
+      {
+        "rank": 31,
+        "title": "因男方是试管婴儿退婚合理吗",
+        "heat": "32.6万",
+        "raw_heat": 326134,
+        "link": "https://s.weibo.com/weibo?q=%E5%9B%A0%E7%94%B7%E6%96%B9%E6%98%AF%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E9%80%80%E5%A9%9A%E5%90%88%E7%90%86%E5%90%97"
+      },
+      {
+        "rank": 32,
+        "title": "考研",
+        "heat": "32.0万",
+        "raw_heat": 320471,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94"
+      },
+      {
+        "rank": 33,
+        "title": "你倒车10分钟我睡不着觉",
+        "heat": "28.8万",
+        "raw_heat": 288008,
+        "link": "https://s.weibo.com/weibo?q=%E4%BD%A0%E5%80%92%E8%BD%A610%E5%88%86%E9%92%9F%E6%88%91%E7%9D%A1%E4%B8%8D%E7%9D%80%E8%A7%89"
+      },
+      {
+        "rank": 34,
+        "title": "让同事尝寿司忘了自己有多护食",
+        "heat": "28.1万",
+        "raw_heat": 281123,
+        "link": "https://s.weibo.com/weibo?q=%E8%AE%A9%E5%90%8C%E4%BA%8B%E5%B0%9D%E5%AF%BF%E5%8F%B8%E5%BF%98%E4%BA%86%E8%87%AA%E5%B7%B1%E6%9C%89%E5%A4%9A%E6%8A%A4%E9%A3%9F"
+      },
+      {
+        "rank": 35,
+        "title": "第五人格",
+        "heat": "27.9万",
+        "raw_heat": 279451,
+        "link": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC"
+      },
+      {
+        "rank": 36,
+        "title": "潘宥诚发文为虞书欣庆生",
+        "heat": "25.1万",
+        "raw_heat": 251163,
+        "link": "https://s.weibo.com/weibo?q=%E6%BD%98%E5%AE%A5%E8%AF%9A%E5%8F%91%E6%96%87%E4%B8%BA%E8%99%9E%E4%B9%A6%E6%AC%A3%E5%BA%86%E7%94%9F"
+      },
+      {
+        "rank": 37,
+        "title": "考研英语",
+        "heat": "24.5万",
+        "raw_heat": 244797,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD"
+      },
+      {
+        "rank": 38,
+        "title": "辅警冲上前为摔倒女孩拦停车辆",
+        "heat": "24.2万",
+        "raw_heat": 241931,
+        "link": "https://s.weibo.com/weibo?q=%E8%BE%85%E8%AD%A6%E5%86%B2%E4%B8%8A%E5%89%8D%E4%B8%BA%E6%91%94%E5%80%92%E5%A5%B3%E5%AD%A9%E6%8B%A6%E5%81%9C%E8%BD%A6%E8%BE%86"
+      },
+      {
+        "rank": 39,
+        "title": "启境汽车第10000台今日交付",
+        "heat": "22.5万",
+        "raw_heat": 224688,
+        "link": "https://s.weibo.com/weibo?q=%E5%90%AF%E5%A2%83%E6%B1%BD%E8%BD%A6%E7%AC%AC10000%E5%8F%B0%E4%BB%8A%E6%97%A5%E4%BA%A4%E4%BB%98"
+      },
+      {
+        "rank": 40,
+        "title": "漫威提前上映中国口碑变埋雷",
+        "heat": "22.3万",
+        "raw_heat": 222784,
+        "link": "https://s.weibo.com/weibo?q=%E6%BC%AB%E5%A8%81%E6%8F%90%E5%89%8D%E4%B8%8A%E6%98%A0%E4%B8%AD%E5%9B%BD%E5%8F%A3%E7%A2%91%E5%8F%98%E5%9F%8B%E9%9B%B7"
+      },
+      {
+        "rank": 41,
+        "title": "田曦薇杂志",
+        "heat": "22.1万",
+        "raw_heat": 221185,
+        "link": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%82%E5%BF%97"
+      },
+      {
+        "rank": 42,
+        "title": "尊界V800召回",
+        "heat": "21.8万",
+        "raw_heat": 217624,
+        "link": "https://s.weibo.com/weibo?q=%E5%B0%8A%E7%95%8CV800%E5%8F%AC%E5%9B%9E"
+      },
+      {
+        "rank": 43,
+        "title": "全国到处都是王一博",
+        "heat": "21.7万",
+        "raw_heat": 216788,
+        "link": "https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E5%88%B0%E5%A4%84%E9%83%BD%E6%98%AF%E7%8E%8B%E4%B8%80%E5%8D%9A"
+      },
+      {
+        "rank": 44,
+        "title": "谷爱凌2026年收入1.68亿元",
+        "heat": "21.7万",
+        "raw_heat": 216573,
+        "link": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C2026%E5%B9%B4%E6%94%B6%E5%85%A51.68%E4%BA%BF%E5%85%83"
+      },
+      {
+        "rank": 45,
+        "title": "本研倒挂第一学历含金量",
+        "heat": "19.8万",
+        "raw_heat": 198210,
+        "link": "https://s.weibo.com/weibo?q=%E6%9C%AC%E7%A0%94%E5%80%92%E6%8C%82%E7%AC%AC%E4%B8%80%E5%AD%A6%E5%8E%86%E5%90%AB%E9%87%91%E9%87%8F"
+      },
+      {
+        "rank": 46,
+        "title": "田曦薇星光大赏待遇",
+        "heat": "18.6万",
+        "raw_heat": 185681,
+        "link": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%BE%85%E9%81%87"
+      },
+      {
+        "rank": 47,
+        "title": "考研时间",
+        "heat": "17.9万",
+        "raw_heat": 178648,
+        "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%97%B6%E9%97%B4"
+      },
+      {
+        "rank": 48,
+        "title": "章莹颖凶手被判终身监禁",
+        "heat": "17.1万",
+        "raw_heat": 171200,
+        "link": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E5%87%B6%E6%89%8B%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81"
+      },
+      {
+        "rank": 49,
+        "title": "喜人奇妙夜",
+        "heat": "16.9万",
+        "raw_heat": 169157,
+        "link": "https://s.weibo.com/weibo?q=%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C"
+      },
+      {
+        "rank": 50,
+        "title": "谷歌发布新模型Gemini Helium",
+        "heat": "16.7万",
+        "raw_heat": 166852,
+        "link": "https://s.weibo.com/weibo?q=%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8BGemini%20Helium"
+      }
+    ],
+    "知乎热榜": [
+      {
+        "rank": 1,
+        "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117545128818765993"
+      },
+      {
+        "rank": 2,
+        "title": "路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117518434930128048"
+      },
+      {
+        "rank": 3,
+        "title": "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117255931318891964"
+      },
+      {
+        "rank": 4,
+        "title": "江淮汽车因制动踏板设计问题召回25321辆尊界，尊界发布召回补偿方案，能保护尊界车主的权益吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117551533487415671"
+      },
+      {
+        "rank": 5,
+        "title": "2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116174022149009535"
+      },
+      {
+        "rank": 6,
+        "title": "西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117286898104325528"
+      },
+      {
+        "rank": 7,
+        "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117224982627591986"
+      },
+      {
+        "rank": 8,
+        "title": "如何评价Gemini Helium(氦)？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117404292034343238"
+      },
+      {
+        "rank": 9,
+        "title": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117358192044926339"
+      },
+      {
+        "rank": 10,
+        "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117419187467559323"
+      },
+      {
+        "rank": 11,
+        "title": "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117404159565620833"
+      },
+      {
+        "rank": 12,
+        "title": "明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2100326815646667684"
+      },
+      {
+        "rank": 13,
+        "title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117254855265993985"
+      },
+      {
+        "rank": 14,
+        "title": "Linus 怒批 Linux 纵容超长文件名，提议设文件名 1KB 上限，该方案落地难度有多大？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116337123406123530"
+      },
+      {
+        "rank": 15,
+        "title": "羽毛球沿用近20年的21分制将取消，2027年换成15分制，你看好这次改革吗？将给羽毛球带来哪些变化？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2109900100289947315"
+      },
+      {
+        "rank": 16,
+        "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116897274458661401"
+      },
+      {
+        "rank": 17,
+        "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117209904180207647"
+      },
+      {
+        "rank": 18,
+        "title": "理性讨论，遇到伦纳德这种理论上上限极高的脆皮，球队最合理的处理方式是什么？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117279302945464567"
+      },
+      {
+        "rank": 19,
+        "title": "如何评价2027考研政治难度？今年有哪些题目让你印象深刻？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117575288150419240"
+      },
+      {
+        "rank": 20,
+        "title": "小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116571611755198152"
+      },
+      {
+        "rank": 21,
+        "title": "如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117200850212935454"
+      },
+      {
+        "rank": 22,
+        "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2113663642373837377"
+      },
+      {
+        "rank": 23,
+        "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2106869627393401539"
+      },
+      {
+        "rank": 24,
+        "title": "一份真正让人安心的旅行保险，除了经济补偿，还应该提供哪些安全保障？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2117206019193436144"
+      },
+      {
+        "rank": 25,
+        "title": "如何评价蔡浩宇的AI新游《Whispers from the Star》（《群星低语》）宣布停服？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2116871722620277259"
+      },
+      {
+        "rank": 26,
+        "title": "跑步从 10 公里进阶到 20 公里需要注意什么？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/1996546279052947840"
+      },
+      {
+        "rank": 27,
+        "title": "哪本书的结尾让你回味无穷至今？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/1988968595842168788"
+      },
+      {
+        "rank": 28,
+        "title": "中国历史五大民族英雄，霍去病、李靖、岳飞、戚继光、左宗棠，谁的军事指挥能力最强？",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.zhihu.com/question/2112549575814860832"
+      }
+    ],
     "B站热门": [
       {
         "rank": 1,
         "title": "《你看我像啥》",
-        "heat": "134.9万",
-        "raw_heat": 1349451,
+        "heat": "286.8万",
+        "raw_heat": 2868140,
         "link": "https://www.bilibili.com/video/BV1SzUaz1EgB"
       },
       {
         "rank": 2,
-        "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
-        "heat": "200.9万",
-        "raw_heat": 2008859,
-        "link": "https://www.bilibili.com/video/BV1oxmZz4EPL"
-      },
-      {
-        "rank": 3,
-        "title": "【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”",
-        "heat": "175.8万",
-        "raw_heat": 1758075,
-        "link": "https://www.bilibili.com/video/BV1D6UezXEco"
-      },
-      {
-        "rank": 4,
-        "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
-        "heat": "143.5万",
-        "raw_heat": 1435276,
-        "link": "https://www.bilibili.com/video/BV1xNCdzbEz8"
-      },
-      {
-        "rank": 5,
         "title": "“雨爱，但是冻雨”",
-        "heat": "69.3万",
-        "raw_heat": 692852,
+        "heat": "227.8万",
+        "raw_heat": 2277810,
         "link": "https://www.bilibili.com/video/BV1kcUvzuEuW"
       },
       {
-        "rank": 6,
-        "title": "《我家闹人了》",
-        "heat": "309.9万",
-        "raw_heat": 3098827,
-        "link": "https://www.bilibili.com/video/BV1XAmRz1EQy"
-      },
-      {
-        "rank": 7,
-        "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
-        "heat": "42.7万",
-        "raw_heat": 426928,
-        "link": "https://www.bilibili.com/video/BV1FLU8zsEkD"
-      },
-      {
-        "rank": 8,
-        "title": "一口气跳完2026年热门舞蹈！",
-        "heat": "119.3万",
-        "raw_heat": 1193141,
-        "link": "https://www.bilibili.com/video/BV1sFUtzoErg"
-      },
-      {
-        "rank": 9,
-        "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
-        "heat": "96.4万",
-        "raw_heat": 963593,
-        "link": "https://www.bilibili.com/video/BV1K6Utz8ECj"
-      },
-      {
-        "rank": 10,
-        "title": "2026年的3D打印，进化成什么样了？",
-        "heat": "80.4万",
-        "raw_heat": 803978,
-        "link": "https://www.bilibili.com/video/BV1Y5UYzQErF"
-      },
-      {
-        "rank": 11,
-        "title": "聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？",
-        "heat": "136.7万",
-        "raw_heat": 1366595,
-        "link": "https://www.bilibili.com/video/BV1yUmZzrEgh"
-      },
-      {
-        "rank": 12,
-        "title": "接下来便是众神的反攻时间!",
-        "heat": "55.6万",
-        "raw_heat": 555587,
-        "link": "https://www.bilibili.com/video/BV1QVUhzyEVs"
-      },
-      {
-        "rank": 13,
-        "title": "博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）",
-        "heat": "96.0万",
-        "raw_heat": 959690,
-        "link": "https://www.bilibili.com/video/BV1SvU8z6E9g"
-      },
-      {
-        "rank": 14,
-        "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
-        "heat": "32.2万",
-        "raw_heat": 321546,
-        "link": "https://www.bilibili.com/video/BV19iC2zjEKZ"
-      },
-      {
-        "rank": 15,
-        "title": "兄弟，这次是真的没办法了......",
-        "heat": "58.3万",
-        "raw_heat": 582765,
-        "link": "https://www.bilibili.com/video/BV1FLmZzNEbC"
-      },
-      {
-        "rank": 16,
+        "rank": 3,
         "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
-        "heat": "16.1万",
-        "raw_heat": 161338,
+        "heat": "70.1万",
+        "raw_heat": 700959,
         "link": "https://www.bilibili.com/video/BV1cfUezrEzt"
       },
       {
-        "rank": 17,
-        "title": "【微电影】星河外卖员：智械危机",
-        "heat": "58.2万",
-        "raw_heat": 582463,
-        "link": "https://www.bilibili.com/video/BV11CU8zNEWD"
+        "rank": 4,
+        "title": "【独家】《凡人修仙传之慕兰之战》第29集【总第205集】",
+        "heat": "139.0万",
+        "raw_heat": 1389708,
+        "link": "https://www.bilibili.com/video/BV1GFUizfE5s"
       },
       {
-        "rank": 18,
+        "rank": 5,
+        "title": "《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启",
+        "heat": "254.8万",
+        "raw_heat": 2547786,
+        "link": "https://www.bilibili.com/video/BV1eUCRzgESX"
+      },
+      {
+        "rank": 6,
+        "title": "国民舅舅想和我一起评车，这能行吗？",
+        "heat": "45.8万",
+        "raw_heat": 457918,
+        "link": "https://www.bilibili.com/video/BV1ZjU8zXEXi"
+      },
+      {
+        "rank": 7,
         "title": "《今天有神仙来视察》",
-        "heat": "40.8万",
-        "raw_heat": 407528,
+        "heat": "81.7万",
+        "raw_heat": 816526,
         "link": "https://www.bilibili.com/video/BV18umRzrEBX"
       },
       {
+        "rank": 8,
+        "title": "《为什么像我这么拉风的男人，却在做送外卖》",
+        "heat": "57.6万",
+        "raw_heat": 575539,
+        "link": "https://www.bilibili.com/video/BV1UBU8zBELZ"
+      },
+      {
+        "rank": 9,
+        "title": "能在2026年结束前玩到白银之城，是我的幸运",
+        "heat": "88.6万",
+        "raw_heat": 886177,
+        "link": "https://www.bilibili.com/video/BV1CQUazqEHm"
+      },
+      {
+        "rank": 10,
+        "title": "【纪录片】守护解放西·传承季 第5集 青春“修正”时",
+        "heat": "84.9万",
+        "raw_heat": 848829,
+        "link": "https://www.bilibili.com/video/BV17jU8z9EDo"
+      },
+      {
+        "rank": 11,
+        "title": "一口气跳完2026年热门舞蹈！",
+        "heat": "338.1万",
+        "raw_heat": 3381025,
+        "link": "https://www.bilibili.com/video/BV1sFUtzoErg"
+      },
+      {
+        "rank": 12,
+        "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+        "heat": "82.9万",
+        "raw_heat": 829416,
+        "link": "https://www.bilibili.com/video/BV1FLU8zsEkD"
+      },
+      {
+        "rank": 13,
+        "title": "《沉默的肥羊》",
+        "heat": "59.2万",
+        "raw_heat": 591625,
+        "link": "https://www.bilibili.com/video/BV1J4mXzHEr5"
+      },
+      {
+        "rank": 14,
+        "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+        "heat": "259.0万",
+        "raw_heat": 2589560,
+        "link": "https://www.bilibili.com/video/BV1oxmZz4EPL"
+      },
+      {
+        "rank": 15,
+        "title": "【mj】DC班拓展包：扎啤内战",
+        "heat": "60.7万",
+        "raw_heat": 607070,
+        "link": "https://www.bilibili.com/video/BV1WsUbzbETA"
+      },
+      {
+        "rank": 16,
+        "title": "接下来便是众神的反攻时间!",
+        "heat": "92.7万",
+        "raw_heat": 927156,
+        "link": "https://www.bilibili.com/video/BV1QVUhzyEVs"
+      },
+      {
+        "rank": 17,
+        "title": "《我家闹人了》",
+        "heat": "384.1万",
+        "raw_heat": 3840727,
+        "link": "https://www.bilibili.com/video/BV1XAmRz1EQy"
+      },
+      {
+        "rank": 18,
+        "title": "不通关……就永远无法逃离这场噩梦……",
+        "heat": "11.0万",
+        "raw_heat": 110459,
+        "link": "https://www.bilibili.com/video/BV17SUvziE6f"
+      },
+      {
         "rank": 19,
-        "title": "我的角色【原神旅途正长 × bilibilionly】",
-        "heat": "26.1万",
-        "raw_heat": 260778,
-        "link": "https://www.bilibili.com/video/BV1aDCXzcE9K"
+        "title": "2026年的3D打印，进化成什么样了？",
+        "heat": "162.6万",
+        "raw_heat": 1626350,
+        "link": "https://www.bilibili.com/video/BV1Y5UYzQErF"
       },
       {
         "rank": 20,
-        "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
-        "heat": "118.7万",
-        "raw_heat": 1187363,
-        "link": "https://www.bilibili.com/video/BV1SEUhz3ERy"
+        "title": "【微电影】星河外卖员：智械危机",
+        "heat": "94.9万",
+        "raw_heat": 949069,
+        "link": "https://www.bilibili.com/video/BV11CU8zNEWD"
       }
     ],
     "百度热搜": [],
     "抖音热榜": [],
     "头条热榜": [],
     "小红书热榜": [],
-    "快手热榜": [
-      {
-        "rank": 1,
-        "title": "习近平总书记心系乡村全面振兴",
-        "heat": "",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 2,
-        "title": "2027考研今日正式启幕",
-        "heat": "1180.7万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 3,
-        "title": "台军舰起火有人员伤亡",
-        "heat": "1180.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 4,
-        "title": "2026年全国粮食产量14447亿斤",
-        "heat": "1179.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 5,
-        "title": "兔娘 唯有破开了天转场",
-        "heat": "1179.7万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 6,
-        "title": "刘德华朱丽蒨情侣装现身红馆",
-        "heat": "1157万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 7,
-        "title": "龙井轿车左转未礼让直行担全责",
-        "heat": "1134.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 8,
-        "title": "吴宜泽锁定年终世界第一",
-        "heat": "1112.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 9,
-        "title": "魏大勋被父亲告诫不能强奸",
-        "heat": "1101.6万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 10,
-        "title": "3元差评拖垮60万小店",
-        "heat": "1090.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 11,
-        "title": "青龙梯田照入展全国摄影大集",
-        "heat": "1067.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 12,
-        "title": "17岁职校生实习结束48天离世",
-        "heat": "1047万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 13,
-        "title": "宫百万发文回应被带走",
-        "heat": "1024.4万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 14,
-        "title": "合肥本轮降雪为什么这么强",
-        "heat": "1021.7万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 15,
-        "title": "黑河现2米长百斤大鱼",
-        "heat": "1019.1万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 16,
-        "title": "居家防流感一天通风两次",
-        "heat": "1016.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 17,
-        "title": "陈数说不必苛责自己",
-        "heat": "1013万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 18,
-        "title": "老缝纫机成年轻人手作新宠",
-        "heat": "1009.6万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 19,
-        "title": "病猪流入市场敲响警钟",
-        "heat": "1007.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 20,
-        "title": "中纪委连打两虎",
-        "heat": "1003.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 21,
-        "title": "赵家驹回应夺冠后首秀退赛",
-        "heat": "1000.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 22,
-        "title": "黄宏溢称和文俊辉合作是缘分",
-        "heat": "997.1万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 23,
-        "title": "曝短剧演员赵早儿死因",
-        "heat": "995.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 24,
-        "title": "东莞女子隆胸被注入去颈纹嗨体",
-        "heat": "993.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 25,
-        "title": "打火机气竟成毒品替代品",
-        "heat": "990.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 26,
-        "title": "张云龙去了虞书欣演唱会",
-        "heat": "988万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 27,
-        "title": "会宁老君李伟家乡地震后回家团圆",
-        "heat": "985.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 28,
-        "title": "杭州6人非法持枪被刑拘",
-        "heat": "982.4万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 29,
-        "title": "跨年妆容提前安排上了",
-        "heat": "981.2万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 30,
-        "title": "日本战犯用南京血土造观音",
-        "heat": "977.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 31,
-        "title": "中国10岁女孩无人机夺冠",
-        "heat": "975.4万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 32,
-        "title": "媒体评博主举报货车违规反被质问",
-        "heat": "973.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 33,
-        "title": "东风27亮相射程达8000公里",
-        "heat": "970.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 34,
-        "title": "00后老师收情书后黑化",
-        "heat": "967.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 35,
-        "title": "日本要把自己变成能发动战争国家",
-        "heat": "962.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 36,
-        "title": "中方回应卢卡申科涉华言论",
-        "heat": "960万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 37,
-        "title": "会宁地震3名伤患完成手术",
-        "heat": "957.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 38,
-        "title": "日本网友担心这是亡国第一步",
-        "heat": "954.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 39,
-        "title": "欢迎来到快手神秘净化组织",
-        "heat": "952.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 40,
-        "title": "欧阳娜娜刘耀文竟都是王力宏亲戚",
-        "heat": "949.8万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 41,
-        "title": "冬天血压升高降压药或需调整",
-        "heat": "947.7万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 42,
-        "title": "日本右翼已经等不及了",
-        "heat": "945.6万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 43,
-        "title": "黄子韬徐艺洋儿子长这么高了",
-        "heat": "943.3万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 44,
-        "title": "白血病男孩化疗前连夜冻精",
-        "heat": "940.9万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 45,
-        "title": "马里18名被绑中国人获救",
-        "heat": "938万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 46,
-        "title": "高市早苗有多么急不可耐",
-        "heat": "935.5万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 47,
-        "title": "奶茶店一年关14万家",
-        "heat": "933万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      },
-      {
-        "rank": 48,
-        "title": "金龙鱼子公司申请破产重整",
-        "heat": "930.1万",
-        "raw_heat": 0,
-        "link": "https://www.kuaishou.com/hot-board"
-      }
-    ],
+    "快手热榜": [],
     "微信热点": []
   }
 }
