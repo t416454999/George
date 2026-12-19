@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-18T22:58:13+08:00",
+  "updated": "2026-12-19T01:54:28+08:00",
   "source": "极光引擎 · HN翻译",
   "count": 50,
   "articles": [
+    {
+      "id": "1febc212",
+      "标题": "诺伊塔眼睛信息谜题的解决方案",
+      "原文": "Solution for Noita's eye messages puzzle",
+      "摘要": "Solution for Noita's eye messages puzzle",
+      "来源": "Hacker News",
+      "日期": "2026-12-19",
+      "热度": 65,
+      "分类": "科技商业",
+      "链接": "https://github.com/Amon0x/noita-eyes",
+      "标签": []
+    },
+    {
+      "id": "2b71d064",
+      "标题": "LePallas：TPU Pallas 内核的精益辅助形式验证",
+      "原文": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "摘要": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "来源": "Hacker News",
+      "日期": "2026-12-19",
+      "热度": 65,
+      "分类": "科技商业",
+      "链接": "https://arxiv.org/abs/2612.14168",
+      "标签": []
+    },
+    {
+      "id": "f803ee38",
+      "标题": "单 CPU 核心上 0.76 毫秒内预测下一个令牌",
+      "原文": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "摘要": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "来源": "Hacker News",
+      "日期": "2026-12-19",
+      "热度": 65,
+      "分类": "科技商业",
+      "链接": "https://arxiv.org/abs/2612.28930",
+      "标签": []
+    },
+    {
+      "id": "6c8f6a9c",
+      "标题": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 运行",
+      "原文": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "摘要": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "来源": "Hacker News",
+      "日期": "2026-12-19",
+      "热度": 65,
+      "分类": "科技商业",
+      "链接": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "标签": []
+    },
+    {
+      "id": "4cad9c8b",
+      "标题": "缪斯视频2",
+      "原文": "Muse Video 2",
+      "摘要": "Muse Video 2",
+      "来源": "Hacker News",
+      "日期": "2026-12-19",
+      "热度": 65,
+      "分类": "科技商业",
+      "链接": "https://dev.meta.ai/models/muse-video",
+      "标签": []
+    },
+    {
+      "id": "2f2d5f9e",
+      "标题": "Anthropic 验证的 Rattle 解析器中的三个错误",
+      "原文": "Three bugs in Anthropic's verified Rattle parser",
+      "摘要": "Three bugs in Anthropic's verified Rattle parser",
+      "来源": "Hacker News",
+      "日期": "2026-12-19",
+      "热度": 65,
+      "分类": "科技商业",
+      "链接": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "标签": []
+    },
     {
       "id": "0730fa01",
       "标题": "每年一次，数以百万计的海洋蠕虫从美属萨摩亚的珊瑚礁中升起",
@@ -529,78 +601,6 @@
       "热度": 65,
       "分类": "科技商业",
       "链接": "https://www.pi.website/blog/pi1",
-      "标签": []
-    },
-    {
-      "id": "5d119fd4",
-      "标题": "数学灾难追踪器",
-      "原文": "Mathocalypse Tracker",
-      "摘要": "Mathocalypse Tracker",
-      "来源": "Hacker News",
-      "日期": "2026-12-18",
-      "热度": 65,
-      "分类": "科技商业",
-      "链接": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "标签": []
-    },
-    {
-      "id": "cec03538",
-      "标题": "Keycloak 身份验证绕过/帐户接管漏洞",
-      "原文": "Keycloak authentication bypass/account takeover vulnerability",
-      "摘要": "Keycloak authentication bypass/account takeover vulnerability",
-      "来源": "Hacker News",
-      "日期": "2026-12-18",
-      "热度": 65,
-      "分类": "科技商业",
-      "链接": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "标签": []
-    },
-    {
-      "id": "12d4c4cc",
-      "标题": "Magnolia，在欧洲运营的免费后量子 CA",
-      "原文": "Magnolia, a free post-quantum CA operated in Europe",
-      "摘要": "Magnolia, a free post-quantum CA operated in Europe",
-      "来源": "Hacker News",
-      "日期": "2026-12-17",
-      "热度": 65,
-      "分类": "科技商业",
-      "链接": "https://blog.magnolia-ca.eu/hello/",
-      "标签": []
-    },
-    {
-      "id": "fbb79447",
-      "标题": "L[1/2, 3.4=>2] 中的椭圆曲线离散对数",
-      "原文": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "摘要": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "来源": "Hacker News",
-      "日期": "2026-12-17",
-      "热度": 65,
-      "分类": "科技商业",
-      "链接": "https://hexagonmath.org/2612.03048v1",
-      "标签": []
-    },
-    {
-      "id": "ddd24a45",
-      "标题": "英国上议院将由选举产生的参议院取代",
-      "原文": "UK House of Lords to be replaced with elected Senate",
-      "摘要": "UK House of Lords to be replaced with elected Senate",
-      "来源": "Hacker News",
-      "日期": "2026-12-17",
-      "热度": 65,
-      "分类": "科技商业",
-      "链接": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "标签": []
-    },
-    {
-      "id": "f2dcdb2f",
-      "标题": "NES 的 BX3D 引擎",
-      "原文": "BX3D Engine for NES",
-      "摘要": "BX3D Engine for NES",
-      "来源": "Hacker News",
-      "日期": "2026-12-17",
-      "热度": 65,
-      "分类": "科技商业",
-      "链接": "https://www.bxfoundry.com/bx3d/",
       "标签": []
     }
   ]
