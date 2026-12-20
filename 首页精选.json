@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T07:48:37+08:00",
+  "generated": "2026-12-20T11:58:11+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 893271697,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -49,7 +49,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-20T07:48:37+08:00"
+      "选入时间": "2026-12-20T11:58:11+08:00"
     },
     {
       "id": 2957309853,
@@ -86,7 +86,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-20T07:48:37+08:00"
+      "选入时间": "2026-12-20T11:58:11+08:00"
     },
     {
       "id": 896431147,
@@ -122,16 +122,28 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-20T07:48:37+08:00"
+      "选入时间": "2026-12-20T11:58:11+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-20T07:48:37+08:00",
+    "as_of": "2026-12-20T11:58:11+08:00",
     "candidate_count": 604,
-    "rejected_count": 367,
+    "rejected_count": 374,
     "rejected": [
       {
         "id": 658146251,
+        "reason": "off_topic"
+      },
+      {
+        "id": 472909888,
+        "reason": "off_topic"
+      },
+      {
+        "id": 386568494,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3183438669,
         "reason": "off_topic"
       },
       {
@@ -143,11 +155,39 @@
         "reason": "off_topic"
       },
       {
+        "id": 2327411500,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1999165946,
+        "reason": "off_topic"
+      },
+      {
         "id": 1909811476,
         "reason": "off_topic"
       },
       {
         "id": 1906956948,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1729475321,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1696981666,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1509511606,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1224992160,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1009611755,
         "reason": "off_topic"
       },
       {
@@ -1291,19 +1331,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 669985306,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 4127238405,
-        "reason": "off_topic"
-      },
-      {
-        "id": 401565956,
-        "reason": "off_topic"
-      },
-      {
         "id": 3581152426,
         "reason": "score_below_50",
         "score": 33
@@ -1404,14 +1431,19 @@
         "score": 32
       },
       {
-        "id": 1911365282,
+        "id": 3888438637,
+        "reason": "score_below_50",
+        "score": 37
+      },
+      {
+        "id": 4114183809,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 3888438637,
+        "id": 1613206964,
         "reason": "score_below_50",
-        "score": 37
+        "score": 32
       },
       {
         "id": 1096855572,
@@ -1459,6 +1491,11 @@
         "score": 20
       },
       {
+        "id": 3808903796,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
         "id": 2256035746,
         "reason": "score_below_50",
         "score": 20
@@ -1479,17 +1516,7 @@
         "score": 20
       },
       {
-        "id": 372686151,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
         "id": 159186723,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 3049549950,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1561,11 +1588,6 @@
         "reason": "stale_section"
       },
       {
-        "id": 137421094,
-        "reason": "score_below_50",
-        "score": 26
-      },
-      {
         "id": 4101792465,
         "reason": "score_below_50",
         "score": 30
@@ -1616,7 +1638,7 @@
         "score": 30
       },
       {
-        "id": 2427294995,
+        "id": 159422819,
         "reason": "score_below_50",
         "score": 30
       },
@@ -1631,9 +1653,14 @@
         "score": 20
       },
       {
-        "id": 2624698564,
+        "id": 3892170956,
         "reason": "score_below_50",
-        "score": 25
+        "score": 24
+      },
+      {
+        "id": 1904413987,
+        "reason": "score_below_50",
+        "score": 20
       },
       {
         "id": 1355371007,
