@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T13:55:35+08:00",
+  "updated": "2026-12-20T14:09:48+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "190.7k",
+      "星标": "190.8k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -13,7 +13,7 @@
       "名称": "LangChain",
       "repo": "langchain-ai/langchain",
       "说明": "LLM 应用开发框架，提供链式调用、Agent 编排、RAG 检索增强生成等核心能力。",
-      "星标": "150.9k",
+      "星标": "151.0k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -21,7 +21,7 @@
       "名称": "Vercel AI SDK",
       "repo": "vercel/ai",
       "说明": "Vercel 推出的 AI SDK，提供统一的 LLM 调用接口，支持流式输出、多模型切换。",
-      "星标": "28.6k",
+      "星标": "28.7k",
       "本周变化": "─",
       "语言": "TypeScript"
     },
@@ -37,7 +37,7 @@
       "名称": "DeepSeek-V3",
       "repo": "deepseek-ai/DeepSeek-V3",
       "说明": "深度求索开源大语言模型，MoE 架构 671B 参数，性能对标 GPT-4。",
-      "星标": "105.0k",
+      "星标": "105.1k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -63,89 +63,89 @@
       "名称": "Decepticon",
       "repo": "BitterSecurity/Decepticon",
       "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 20317,
-      "本周新增": 8898,
+      "星标": 20848,
+      "本周新增": 9188,
       "语言": "Python"
-    },
-    {
-      "名称": "Hentai-Park",
-      "repo": "twobirdsfly/Hentai-Park",
-      "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "星标": 20263,
-      "本周新增": 12361,
-      "语言": "TypeScript"
     },
     {
       "名称": "plugins",
       "repo": "openai/plugins",
       "说明": "OpenAI Plugins",
-      "星标": 12211,
-      "本周新增": 3250,
-      "语言": "JavaScript"
-    },
-    {
-      "名称": "context-mode",
-      "repo": "mksglu/context-mode",
-      "说明": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "星标": 42734,
-      "本周新增": 6346,
+      "星标": 12369,
+      "本周新增": 3634,
       "语言": "JavaScript"
     },
     {
       "名称": "claude-code-best-practice",
       "repo": "shanraisshan/claude-code-best-practice",
       "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "星标": 73958,
-      "本周新增": 3360,
+      "星标": 74262,
+      "本周新增": 4166,
       "语言": "HTML"
     },
     {
-      "名称": "LangBot",
-      "repo": "langbot-app/LangBot",
-      "说明": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "星标": 25994,
-      "本周新增": 3197,
+      "名称": "Hentai-Park",
+      "repo": "twobirdsfly/Hentai-Park",
+      "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "星标": 20683,
+      "本周新增": 11441,
+      "语言": "TypeScript"
+    },
+    {
+      "名称": "cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "星标": 6175,
+      "本周新增": 3162,
+      "语言": "TypeScript"
+    },
+    {
+      "名称": "context-mode",
+      "repo": "mksglu/context-mode",
+      "说明": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "星标": 43072,
+      "本周新增": 5515,
+      "语言": "JavaScript"
+    },
+    {
+      "名称": "gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "说明": "Skills for the Gemini API, SDK and model/agent interactions",
+      "星标": 7369,
+      "本周新增": 1508,
       "语言": "Python"
     },
     {
       "名称": "hermes-agent",
       "repo": "NousResearch/hermes-agent",
       "说明": "The agent that grows with you",
-      "星标": 274431,
-      "本周新增": 3924,
+      "星标": 274740,
+      "本周新增": 3944,
       "语言": "Python"
     },
     {
-      "名称": "gemini-skills",
-      "repo": "google-gemini/gemini-skills",
-      "说明": "Skills for the Gemini API, SDK and model/agent interactions",
-      "星标": 6860,
-      "本周新增": 1173,
+      "名称": "LangBot",
+      "repo": "langbot-app/LangBot",
+      "说明": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "星标": 26217,
+      "本周新增": 2531,
       "语言": "Python"
     },
     {
-      "名称": "gpui",
-      "repo": "zed-industries/gpui",
-      "说明": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "星标": 7911,
-      "本周新增": 2593,
-      "语言": "Rust"
+      "名称": "skills",
+      "repo": "mattpocock/skills",
+      "说明": "Skills for Real Engineers. Straight from my .agents directory.",
+      "星标": 353545,
+      "本周新增": 7742,
+      "语言": "Shell"
     },
     {
       "名称": "orca",
       "repo": "stablyai/orca",
       "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "星标": 195831,
-      "本周新增": 19242,
+      "星标": 198126,
+      "本周新增": 19157,
       "语言": "TypeScript"
-    },
-    {
-      "名称": "ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "说明": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "星标": 216355,
-      "本周新增": 7072,
-      "语言": "JavaScript"
     }
   ]
 }
