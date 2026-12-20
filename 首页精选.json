@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T03:52:16+08:00",
+  "generated": "2026-12-21T07:09:56+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 893271697,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -32,7 +32,7 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "partial",
+      "栏目状态": "ok",
       "编辑分": 78,
       "评分分项": {
         "可信度": 25,
@@ -49,7 +49,41 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-21T03:52:16+08:00"
+      "选入时间": "2026-12-21T07:09:56+08:00"
+    },
+    {
+      "id": 2224392935,
+      "标题": "12月21日周末要闻：美参议院通过芯片出口法案 SpaceX推迟星舰试飞 微软CEO建议AI网络防御按算力成本定价",
+      "摘要": "市场 12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数 12月19日美股成交额前20：Anthropic大涨逾12%...",
+      "内容": "市场 12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数 12月19日美股成交额前20：Anthropic大涨逾12%...",
+      "来源": "新浪科技",
+      "分类": "行业动态",
+      "日期": "2026-12-21",
+      "热度": 64,
+      "链接": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevtph3171954.shtml",
+      "标签": [
+        "Anthropic",
+        "微软"
+      ],
+      "图片": "https://n.sinaimg.cn/finance/transform/162/w550h412/20261221/77ec-74202b2ec1d1e757a93a36c3a685dc42.png",
+      "候选栏目": "AI",
+      "编辑分": 76,
+      "评分分项": {
+        "可信度": 17,
+        "时效": 20,
+        "公共价值": 16,
+        "一手可追溯": 10,
+        "完整度": 10,
+        "真实图片": 0,
+        "编辑价值": 3,
+        "扣分": 0
+      },
+      "来源级别": "B",
+      "扣分项": [],
+      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
+      "规则版本": "editorial-v1.0",
+      "重大世界杯比赛": false,
+      "选入时间": "2026-12-21T07:09:56+08:00"
     },
     {
       "id": 2957309853,
@@ -86,52 +120,44 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-21T03:52:16+08:00"
-    },
-    {
-      "id": 3738704742,
-      "标题": "【原生·研究】用于机器学习论文复制的自我改进的标题生成代理",
-      "摘要": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful",
-      "内容": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful",
-      "来源": "arXiv AI",
-      "分类": "原生资讯",
-      "日期": "2026-12-17",
-      "热度": 50,
-      "链接": "https://arxiv.org/abs/2612.25198",
-      "标签": [
-        "原生资讯",
-        "arXiv AI"
-      ],
-      "原标题": "【原生·研究】A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "中文提炼": "",
-      "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "候选栏目": "AI",
-      "编辑分": 73,
-      "评分分项": {
-        "可信度": 25,
-        "时效": 2,
-        "公共价值": 16,
-        "一手可追溯": 15,
-        "完整度": 10,
-        "真实图片": 0,
-        "编辑价值": 5,
-        "扣分": 0
-      },
-      "来源级别": "A",
-      "扣分项": [],
-      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
-      "规则版本": "editorial-v1.0",
-      "重大世界杯比赛": false,
-      "选入时间": "2026-12-21T03:52:16+08:00"
+      "选入时间": "2026-12-21T07:09:56+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-21T03:52:16+08:00",
+    "as_of": "2026-12-21T07:09:56+08:00",
     "candidate_count": 604,
     "rejected_count": 379,
     "rejected": [
       {
         "id": 490767446,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3833284203,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2921261078,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2861473439,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2632717965,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2411385060,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1351151678,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1099116918,
         "reason": "off_topic"
       },
       {
@@ -1320,113 +1346,84 @@
         "reason": "off_topic"
       },
       {
-        "id": 611416327,
-        "reason": "off_topic"
-      },
-      {
-        "id": 586468886,
-        "reason": "off_topic"
-      },
-      {
-        "id": 539102741,
-        "reason": "off_topic"
-      },
-      {
-        "id": 516207695,
-        "reason": "off_topic"
-      },
-      {
-        "id": 4163161037,
+        "id": 3489954125,
         "reason": "score_below_50",
-        "score": 49
+        "score": 37
       },
       {
-        "id": 4144211749,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3952885922,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3581152426,
+        "id": 200627616,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 746016314,
+        "id": 1647421419,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 2964505112,
+        "id": 876998548,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 3853723950,
+        "id": 3632773154,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 209506436,
+        "id": 2176847886,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 1240246996,
+        "id": 2827113892,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 4105875534,
+        "id": 1640216899,
         "reason": "score_below_50",
-        "score": 31
+        "score": 33
       },
       {
-        "id": 1170475901,
+        "id": 1374907067,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 3838153897,
+        "id": 3611983281,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 2494764598,
+        "id": 1291297355,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 1324836507,
+        "id": 782060200,
         "reason": "score_below_50",
-        "score": 31
+        "score": 33
       },
       {
-        "id": 24441459,
+        "id": 1361989652,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 3981807004,
+        "id": 1059494385,
         "reason": "score_below_50",
-        "score": 27
+        "score": 33
       },
       {
-        "id": 3347884661,
+        "id": 6564246,
         "reason": "score_below_50",
-        "score": 31
+        "score": 33
       },
       {
-        "id": 2004081536,
+        "id": 4160450170,
         "reason": "score_below_50",
-        "score": 27
-      },
-      {
-        "id": 3582111766,
-        "reason": "score_below_50",
-        "score": 27
+        "score": 37
       },
       {
         "id": 2612552416,
@@ -1439,7 +1436,27 @@
         "score": 38
       },
       {
+        "id": 3344107247,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 2757739887,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 1696553587,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
         "id": 2488645258,
+        "reason": "score_below_50",
+        "score": 34
+      },
+      {
+        "id": 2155717999,
         "reason": "score_below_50",
         "score": 34
       },
@@ -1449,17 +1466,7 @@
         "score": 34
       },
       {
-        "id": 4094845817,
-        "reason": "score_below_50",
-        "score": 34
-      },
-      {
         "id": 3659887554,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 635212806,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1499,12 +1506,12 @@
         "score": 26
       },
       {
-        "id": 2905651769,
+        "id": 3705367031,
         "reason": "score_below_50",
         "score": 20
       },
       {
-        "id": 2469474828,
+        "id": 1522216289,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1529,19 +1536,9 @@
         "score": 20
       },
       {
-        "id": 3696968585,
+        "id": 110165307,
         "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 159186723,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 3049549950,
-        "reason": "score_below_50",
-        "score": 20
+        "score": 25
       },
       {
         "id": 461933557,
