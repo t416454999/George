@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T23:39:37+08:00",
+  "generated": "2026-12-21T03:52:16+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 893271697,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -33,10 +33,10 @@
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
       "栏目状态": "partial",
-      "编辑分": 84,
+      "编辑分": 78,
       "评分分项": {
         "可信度": 25,
-        "时效": 8,
+        "时效": 2,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -49,7 +49,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-20T23:39:37+08:00"
+      "选入时间": "2026-12-21T03:52:16+08:00"
     },
     {
       "id": 2957309853,
@@ -70,10 +70,10 @@
       "中文提炼": "",
       "图片": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill",
       "候选栏目": "AI",
-      "编辑分": 79,
+      "编辑分": 73,
       "评分分项": {
         "可信度": 25,
-        "时效": 8,
+        "时效": 2,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -86,48 +86,54 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-20T23:39:37+08:00"
+      "选入时间": "2026-12-21T03:52:16+08:00"
     },
     {
-      "id": 395941113,
-      "标题": "大动作！抢夺“AI汽车”机遇，华为、字节密集出手",
-      "摘要": "来源：英华价值研究院 作者：邱德坤 “AI汽车”正在霸榜汽车行业！ 12月16日，字节跳动旗下火山引擎发布豆包座舱助手双擎版，将豆包大模型首次部署在车载端侧...",
-      "内容": "来源：英华价值研究院 作者：邱德坤 “AI汽车”正在霸榜汽车行业！ 12月16日，字节跳动旗下火山引擎发布豆包座舱助手双擎版，将豆包大模型首次部署在车载端侧...",
-      "来源": "新浪科技",
-      "分类": "大模型",
-      "日期": "2026-12-20",
-      "热度": 64,
-      "链接": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkeumsm9716512.shtml",
+      "id": 3738704742,
+      "标题": "【原生·研究】用于机器学习论文复制的自我改进的标题生成代理",
+      "摘要": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful",
+      "内容": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful",
+      "来源": "arXiv AI",
+      "分类": "原生资讯",
+      "日期": "2026-12-17",
+      "热度": 50,
+      "链接": "https://arxiv.org/abs/2612.25198",
       "标签": [
-        "华为",
-        "大模型"
+        "原生资讯",
+        "arXiv AI"
       ],
-      "图片": "https://n.sinaimg.cn/finance/crawl/36/w550h286/20261220/84c8-99ff85f769c08d3488d7b8596230a3fd.png",
+      "原标题": "【原生·研究】A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "中文提炼": "",
+      "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "候选栏目": "AI",
-      "编辑分": 76,
+      "编辑分": 73,
       "评分分项": {
-        "可信度": 17,
-        "时效": 20,
+        "可信度": 25,
+        "时效": 2,
         "公共价值": 16,
-        "一手可追溯": 10,
+        "一手可追溯": 15,
         "完整度": 10,
         "真实图片": 0,
-        "编辑价值": 3,
+        "编辑价值": 5,
         "扣分": 0
       },
-      "来源级别": "B",
+      "来源级别": "A",
       "扣分项": [],
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-20T23:39:37+08:00"
+      "选入时间": "2026-12-21T03:52:16+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-20T23:39:37+08:00",
+    "as_of": "2026-12-21T03:52:16+08:00",
     "candidate_count": 604,
-    "rejected_count": 380,
+    "rejected_count": 379,
     "rejected": [
+      {
+        "id": 490767446,
+        "reason": "off_topic"
+      },
       {
         "id": 658146251,
         "reason": "off_topic"
@@ -645,12 +651,22 @@
         "reason": "off_topic"
       },
       {
+        "id": 1350880061,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 1298218368,
         "reason": "off_topic"
       },
       {
         "id": 1127016383,
         "reason": "off_topic"
+      },
+      {
+        "id": 1069429541,
+        "reason": "score_below_50",
+        "score": 49
       },
       {
         "id": 8609198,
@@ -1333,114 +1349,92 @@
         "reason": "off_topic"
       },
       {
-        "id": 393852492,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 3642652774,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3292234323,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3220254402,
-        "reason": "off_topic"
-      },
-      {
         "id": 3581152426,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 746016314,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 2964505112,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3853723950,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 209506436,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 1240246996,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 4105875534,
         "reason": "score_below_50",
-        "score": 37
+        "score": 31
       },
       {
         "id": 1170475901,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3838153897,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 2494764598,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 1324836507,
         "reason": "score_below_50",
-        "score": 37
+        "score": 31
       },
       {
         "id": 24441459,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3981807004,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3347884661,
         "reason": "score_below_50",
-        "score": 37
+        "score": 31
       },
       {
         "id": 2004081536,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3582111766,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
-        "id": 635212806,
+        "id": 2612552416,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 3949508387,
-        "reason": "score_below_50",
-        "score": 38
-      },
-      {
-        "id": 1320621603,
+        "id": 1548364649,
         "reason": "score_below_50",
         "score": 38
       },
@@ -1450,69 +1444,89 @@
         "score": 34
       },
       {
-        "id": 2367621292,
+        "id": 3901933761,
+        "reason": "score_below_50",
+        "score": 34
+      },
+      {
+        "id": 4094845817,
+        "reason": "score_below_50",
+        "score": 34
+      },
+      {
+        "id": 3659887554,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 635212806,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 3949508387,
         "reason": "score_below_50",
         "score": 32
       },
       {
         "id": 4028824211,
         "reason": "score_below_50",
-        "score": 32
+        "score": 26
+      },
+      {
+        "id": 2367621292,
+        "reason": "score_below_50",
+        "score": 26
       },
       {
         "id": 1613206964,
         "reason": "score_below_50",
-        "score": 32
+        "score": 26
       },
       {
         "id": 966997802,
         "reason": "score_below_50",
-        "score": 32
+        "score": 26
       },
       {
         "id": 1096855572,
         "reason": "score_below_50",
-        "score": 32
+        "score": 26
       },
       {
         "id": 2988922351,
         "reason": "score_below_50",
-        "score": 32
+        "score": 26
       },
       {
         "id": 2905651769,
         "reason": "score_below_50",
-        "score": 26
-      },
-      {
-        "id": 3705367031,
-        "reason": "score_below_50",
-        "score": 26
-      },
-      {
-        "id": 1522216289,
-        "reason": "score_below_50",
-        "score": 26
+        "score": 20
       },
       {
         "id": 2469474828,
         "reason": "score_below_50",
-        "score": 26
+        "score": 20
       },
       {
         "id": 2483035968,
         "reason": "score_below_50",
-        "score": 22
+        "score": 16
       },
       {
         "id": 1687493848,
         "reason": "score_below_50",
-        "score": 22
+        "score": 16
       },
       {
         "id": 818345060,
         "reason": "score_below_50",
         "score": 25
+      },
+      {
+        "id": 372686151,
+        "reason": "score_below_50",
+        "score": 20
       },
       {
         "id": 3696968585,
@@ -1530,17 +1544,7 @@
         "score": 20
       },
       {
-        "id": 370258651,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
         "id": 461933557,
-        "reason": "score_below_50",
-        "score": 16
-      },
-      {
-        "id": 619245987,
         "reason": "score_below_50",
         "score": 16
       },
@@ -1548,11 +1552,6 @@
         "id": 444437417,
         "reason": "score_below_50",
         "score": 20
-      },
-      {
-        "id": 2377391107,
-        "reason": "score_below_50",
-        "score": 21
       },
       {
         "id": 4190298209,
