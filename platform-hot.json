@@ -1,158 +1,495 @@
 {
-  "updated": "2026-12-20T12:55:47+08:00",
+  "updated": "2026-12-20T17:39:35+08:00",
   "source": "极光引擎 · 平台热点聚合",
   "description": "各平台实时热点榜单聚合（仅公开标题+链接，不缓存全文）",
-  "count": 20,
+  "count": 68,
   "platforms": {
     "微博热搜": [],
     "知乎热榜": [],
     "B站热门": [
       {
         "rank": 1,
-        "title": "我们拍到了蓝鲸！",
-        "heat": "82.4万",
-        "raw_heat": 824100,
-        "link": "https://www.bilibili.com/video/BV1dAUJzQEUs"
+        "title": "超人嘘嘘模拟器",
+        "heat": "63.5万",
+        "raw_heat": 634826,
+        "link": "https://www.bilibili.com/video/BV1LnUjzCEvf"
       },
       {
         "rank": 2,
-        "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
-        "heat": "226.7万",
-        "raw_heat": 2267017,
-        "link": "https://www.bilibili.com/video/BV1WGUpzVEkW"
+        "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+        "heat": "84.0万",
+        "raw_heat": 839926,
+        "link": "https://www.bilibili.com/video/BV1XjUWzbEbT"
       },
       {
         "rank": 3,
-        "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
-        "heat": "173.2万",
-        "raw_heat": 1731861,
-        "link": "https://www.bilibili.com/video/BV1YkULzzEPD"
+        "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
+        "heat": "108.0万",
+        "raw_heat": 1079580,
+        "link": "https://www.bilibili.com/video/BV1EyUYzwEtm"
       },
       {
         "rank": 4,
         "title": "【独家】牧神记 第114集 父与子",
-        "heat": "158.0万",
-        "raw_heat": 1579815,
+        "heat": "186.7万",
+        "raw_heat": 1867411,
         "link": "https://www.bilibili.com/video/BV1b1UVzfEzL"
       },
       {
         "rank": 5,
-        "title": "妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇",
-        "heat": "139.5万",
-        "raw_heat": 1394612,
-        "link": "https://www.bilibili.com/video/BV1WYUYzzEHG"
+        "title": "《子弹般の拳头》",
+        "heat": "82.1万",
+        "raw_heat": 821217,
+        "link": "https://www.bilibili.com/video/BV1TwUnzVESh"
       },
       {
         "rank": 6,
-        "title": "我在一个县城环球旅行！被狂加微信",
-        "heat": "83.9万",
-        "raw_heat": 839186,
-        "link": "https://www.bilibili.com/video/BV16qUJzbEb2"
+        "title": "“谁的蓝牙耳机掉这了？”",
+        "heat": "93.6万",
+        "raw_heat": 936287,
+        "link": "https://www.bilibili.com/video/BV1oBUBz6EgJ"
       },
       {
         "rank": 7,
-        "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
-        "heat": "22.4万",
-        "raw_heat": 223817,
-        "link": "https://www.bilibili.com/video/BV1XjUWzbEbT"
+        "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+        "heat": "17.3万",
+        "raw_heat": 172531,
+        "link": "https://www.bilibili.com/video/BV1TsUHzjE4g"
       },
       {
         "rank": 8,
-        "title": "《鸣潮》共鸣者「安娜」PV | 筹码",
-        "heat": "98.2万",
-        "raw_heat": 981804,
-        "link": "https://www.bilibili.com/video/BV1JpUpziE3v"
-      },
-      {
-        "rank": 9,
-        "title": "2026年全球总决赛LPL纪录片《风起今朝》",
-        "heat": "313.6万",
-        "raw_heat": 3135780,
-        "link": "https://www.bilibili.com/video/BV1EkUYzYEko"
-      },
-      {
-        "rank": 10,
-        "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
-        "heat": "199.5万",
-        "raw_heat": 1995147,
-        "link": "https://www.bilibili.com/video/BV1ovUBzkEGa"
-      },
-      {
-        "rank": 11,
-        "title": "⚡️原谅我这一生哈撒给给已废废⚡️——《海阔天空》",
-        "heat": "33.9万",
-        "raw_heat": 339006,
-        "link": "https://www.bilibili.com/video/BV117ULzdEpU"
-      },
-      {
-        "rank": 12,
-        "title": "隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！",
-        "heat": "17.8万",
-        "raw_heat": 177768,
-        "link": "https://www.bilibili.com/video/BV1MPUpzSEiU"
-      },
-      {
-        "rank": 13,
         "title": "小时候我就这样打架",
-        "heat": "111.8万",
-        "raw_heat": 1118091,
+        "heat": "132.4万",
+        "raw_heat": 1324167,
         "link": "https://www.bilibili.com/video/BV168U7zxEkC"
       },
       {
-        "rank": 14,
-        "title": "《天下第一刀》【年度动画巡礼】",
-        "heat": "121.5万",
-        "raw_heat": 1215030,
-        "link": "https://www.bilibili.com/video/BV17mUGzzEYD"
+        "rank": 9,
+        "title": "我们拍到了蓝鲸！",
+        "heat": "134.0万",
+        "raw_heat": 1339983,
+        "link": "https://www.bilibili.com/video/BV1dAUJzQEUs"
       },
       {
-        "rank": 15,
-        "title": "史密斯先生在备考",
-        "heat": "109.4万",
-        "raw_heat": 1093582,
-        "link": "https://www.bilibili.com/video/BV1oQU5zCEzG"
+        "rank": 10,
+        "title": "粉色小蛋糕制作中...",
+        "heat": "54.3万",
+        "raw_heat": 542719,
+        "link": "https://www.bilibili.com/video/BV1DnUWzdEL1"
       },
       {
-        "rank": 16,
-        "title": "国民舅舅想和我一起评车，这能行吗？",
-        "heat": "242.4万",
-        "raw_heat": 2424020,
-        "link": "https://www.bilibili.com/video/BV1ZjU8zXEXi"
-      },
-      {
-        "rank": 17,
-        "title": "在宿舍举办了一场校运会！",
-        "heat": "639.7万",
-        "raw_heat": 6397085,
-        "link": "https://www.bilibili.com/video/BV1sYUvz7EyQ"
-      },
-      {
-        "rank": 18,
+        "rank": 11,
         "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
-        "heat": "23.4万",
-        "raw_heat": 233700,
+        "heat": "43.8万",
+        "raw_heat": 437563,
         "link": "https://www.bilibili.com/video/BV1WSUnzgEZP"
       },
       {
+        "rank": 12,
+        "title": "得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人",
+        "heat": "70.6万",
+        "raw_heat": 705539,
+        "link": "https://www.bilibili.com/video/BV1CtCRz9EZa"
+      },
+      {
+        "rank": 13,
+        "title": "隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！",
+        "heat": "38.2万",
+        "raw_heat": 381784,
+        "link": "https://www.bilibili.com/video/BV1MPUpzSEiU"
+      },
+      {
+        "rank": 14,
+        "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+        "heat": "223.9万",
+        "raw_heat": 2239463,
+        "link": "https://www.bilibili.com/video/BV1YkULzzEPD"
+      },
+      {
+        "rank": 15,
+        "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+        "heat": "250.2万",
+        "raw_heat": 2502108,
+        "link": "https://www.bilibili.com/video/BV1WGUpzVEkW"
+      },
+      {
+        "rank": 16,
+        "title": "【全网首发!】一个猜想 颠覆你对复联五的认知！",
+        "heat": "103.9万",
+        "raw_heat": 1038582,
+        "link": "https://www.bilibili.com/video/BV1s3UezCExk"
+      },
+      {
+        "rank": 17,
+        "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
+        "heat": "233.3万",
+        "raw_heat": 2332952,
+        "link": "https://www.bilibili.com/video/BV1ovUBzkEGa"
+      },
+      {
+        "rank": 18,
+        "title": "从暗黑童谣到嘲讽小调！全世界熊孩子共同的BGM，到底是谁发明的？",
+        "heat": "47.5万",
+        "raw_heat": 474820,
+        "link": "https://www.bilibili.com/video/BV19FULzME5e"
+      },
+      {
         "rank": 19,
-        "title": "马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】",
-        "heat": "102.9万",
-        "raw_heat": 1028978,
-        "link": "https://www.bilibili.com/video/BV1WYUYzzEuk"
+        "title": "整蛊！凌晨在熟睡妈妈旁故意大声剁饺子馅…再让她出门送十几份饺子外卖给路人！",
+        "heat": "65.1万",
+        "raw_heat": 650997,
+        "link": "https://www.bilibili.com/video/BV1cjUazaEbS"
       },
       {
         "rank": 20,
-        "title": "真的，白银之城，我和解了",
-        "heat": "191.3万",
-        "raw_heat": 1912960,
-        "link": "https://www.bilibili.com/video/BV1XVUYzpEVY"
+        "title": "马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】",
+        "heat": "103.7万",
+        "raw_heat": 1036997,
+        "link": "https://www.bilibili.com/video/BV1WYUYzzEuk"
       }
     ],
     "百度热搜": [],
     "抖音热榜": [],
     "头条热榜": [],
     "小红书热榜": [],
-    "快手热榜": [],
+    "快手热榜": [
+      {
+        "rank": 1,
+        "title": "汇聚合力迈向新程",
+        "heat": "",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 2,
+        "title": "病猪事件60人被采取刑事强制措施",
+        "heat": "1039.6万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 3,
+        "title": "2027中国时刻汇总版来了",
+        "heat": "1039.1万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 4,
+        "title": "基层卫生健康发展十五五规划发布",
+        "heat": "1038.9万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 5,
+        "title": "87版红楼梦晴雯扮演者安雯去世",
+        "heat": "1038.7万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 6,
+        "title": "林允摔了",
+        "heat": "1038.7万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 7,
+        "title": "筹10万元善款患者仅拿1万5千元",
+        "heat": "1038.6万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 8,
+        "title": "2026我的年度关键词",
+        "heat": "1027.9万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 9,
+        "title": "佘诗曼母亲去世",
+        "heat": "1017.2万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 10,
+        "title": "马拉多纳死亡案12月22日宣判",
+        "heat": "996万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 11,
+        "title": "孙红雷红毯走保安人设",
+        "heat": "973.4万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 12,
+        "title": "刘德华14岁女儿正面照曝光",
+        "heat": "956.4万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 13,
+        "title": "甘肃乡亲追车送别子弟兵",
+        "heat": "950.7万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 14,
+        "title": "日本校园霸凌近80万起创新高",
+        "heat": "929.3万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 15,
+        "title": "张杰香港开唱粤语版天下",
+        "heat": "926.3万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 16,
+        "title": "周深差点摔进黄景瑜怀中",
+        "heat": "922.9万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 17,
+        "title": "还有10天就2027啦",
+        "heat": "919.5万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 18,
+        "title": "C罗身体年龄28.9岁",
+        "heat": "917万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 19,
+        "title": "美特斯邦威员工爆料欠薪数月",
+        "heat": "914.3万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 20,
+        "title": "张凌赫走秀把台下沈腾看兴奋了",
+        "heat": "911.9万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 21,
+        "title": "80后死亡超千万系AI幻觉",
+        "heat": "909.6万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 22,
+        "title": "2026神图有了",
+        "heat": "908.4万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 23,
+        "title": "冬至别只知道吃饺子了",
+        "heat": "907.1万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 24,
+        "title": "日本曾借疫苗在印尼搞人体实验",
+        "heat": "905万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 25,
+        "title": "三亚国佳队夺U10村BA冠军",
+        "heat": "902.9万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 26,
+        "title": "西安赛格坠亡 商场责任怎么算",
+        "heat": "900.4万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 27,
+        "title": "日本乌鸦密布网友直呼末日",
+        "heat": "898.2万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 28,
+        "title": "赵今麦上台踩到裙子",
+        "heat": "895.3万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 29,
+        "title": "泽连斯基最忌惮的那个人杀回来了",
+        "heat": "892.5万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 30,
+        "title": "女儿笑起来太像亡妻",
+        "heat": "890.4万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 31,
+        "title": "田曦薇 花仙子掉落人间",
+        "heat": "888.1万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 32,
+        "title": "章莹颖父亲称仍想不通",
+        "heat": "885.8万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 33,
+        "title": "贵州女子爬山寻得发小坟墓",
+        "heat": "883.5万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 34,
+        "title": "日本打造准战略轰炸机",
+        "heat": "881.1万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 35,
+        "title": "星光大赏红毯",
+        "heat": "876.2万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 36,
+        "title": "鞠婧祎 你究竟要美出怎样的人生",
+        "heat": "872.6万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 37,
+        "title": "国家文物局原副局长胡冰被查",
+        "heat": "871.4万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 38,
+        "title": "日本万人抗议军事扩张",
+        "heat": "868.5万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 39,
+        "title": "河南男子给96岁父亲搭暖棚",
+        "heat": "866.1万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 40,
+        "title": "周深星光大赏唱好运来大点兵",
+        "heat": "864万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 41,
+        "title": "老头乐出半挂 下步出飞机",
+        "heat": "861.9万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 42,
+        "title": "白小纯追星追进赵露思剧组",
+        "heat": "859.6万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 43,
+        "title": "男子网恋2年转7万发现女友重婚",
+        "heat": "857.2万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 44,
+        "title": "张凌赫田曦薇今夕是何年",
+        "heat": "855万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 45,
+        "title": "印巴边境交火互召外交官",
+        "heat": "852.7万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 46,
+        "title": "利雅得胜利vs拉斯永恒",
+        "heat": "850.1万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 47,
+        "title": "纽约女子公交滋事被乘客踹下车",
+        "heat": "847.8万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      },
+      {
+        "rank": 48,
+        "title": "星光大赏VIP之星11人获奖",
+        "heat": "845.2万",
+        "raw_heat": 0,
+        "link": "https://www.kuaishou.com/hot-board"
+      }
+    ],
     "微信热点": []
   }
 }
