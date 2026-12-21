@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T14:09:48+08:00",
+  "updated": "2026-12-21T17:41:20+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "190.8k",
+      "星标": "191.0k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -63,89 +63,81 @@
       "名称": "Decepticon",
       "repo": "BitterSecurity/Decepticon",
       "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 20848,
-      "本周新增": 9188,
+      "星标": 21632,
+      "本周新增": 9491,
       "语言": "Python"
+    },
+    {
+      "名称": "cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "星标": 8417,
+      "本周新增": 4287,
+      "语言": "TypeScript"
     },
     {
       "名称": "plugins",
       "repo": "openai/plugins",
       "说明": "OpenAI Plugins",
-      "星标": 12369,
-      "本周新增": 3634,
+      "星标": 12583,
+      "本周新增": 3746,
       "语言": "JavaScript"
     },
     {
       "名称": "claude-code-best-practice",
       "repo": "shanraisshan/claude-code-best-practice",
       "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "星标": 74262,
-      "本周新增": 4166,
+      "星标": 74731,
+      "本周新增": 4495,
       "语言": "HTML"
     },
     {
       "名称": "Hentai-Park",
       "repo": "twobirdsfly/Hentai-Park",
       "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "星标": 20683,
-      "本周新增": 11441,
+      "星标": 23408,
+      "本周新增": 10070,
       "语言": "TypeScript"
-    },
-    {
-      "名称": "cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "星标": 6175,
-      "本周新增": 3162,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "context-mode",
-      "repo": "mksglu/context-mode",
-      "说明": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "星标": 43072,
-      "本周新增": 5515,
-      "语言": "JavaScript"
     },
     {
       "名称": "gemini-skills",
       "repo": "google-gemini/gemini-skills",
       "说明": "Skills for the Gemini API, SDK and model/agent interactions",
-      "星标": 7369,
-      "本周新增": 1508,
+      "星标": 7579,
+      "本周新增": 2090,
       "语言": "Python"
     },
     {
-      "名称": "hermes-agent",
-      "repo": "NousResearch/hermes-agent",
-      "说明": "The agent that grows with you",
-      "星标": 274740,
-      "本周新增": 3944,
-      "语言": "Python"
-    },
-    {
-      "名称": "LangBot",
-      "repo": "langbot-app/LangBot",
-      "说明": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "星标": 26217,
-      "本周新增": 2531,
-      "语言": "Python"
+      "名称": "3FS",
+      "repo": "deepseek-ai/3FS",
+      "说明": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "星标": 11479,
+      "本周新增": 419,
+      "语言": "C++"
     },
     {
       "名称": "skills",
       "repo": "mattpocock/skills",
       "说明": "Skills for Real Engineers. Straight from my .agents directory.",
-      "星标": 353545,
-      "本周新增": 7742,
+      "星标": 354488,
+      "本周新增": 7773,
       "语言": "Shell"
     },
     {
-      "名称": "orca",
-      "repo": "stablyai/orca",
-      "说明": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "星标": 198126,
-      "本周新增": 19157,
-      "语言": "TypeScript"
+      "名称": "hermes-agent",
+      "repo": "NousResearch/hermes-agent",
+      "说明": "The agent that grows with you",
+      "星标": 275137,
+      "本周新增": 3706,
+      "语言": "Python"
+    },
+    {
+      "名称": "anarlog",
+      "repo": "fastrepl/anarlog",
+      "说明": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "星标": 12347,
+      "本周新增": 1326,
+      "语言": "Rust"
     }
   ]
 }
