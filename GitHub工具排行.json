@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T17:41:20+08:00",
+  "updated": "2026-12-22T15:38:49+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "191.0k",
+      "星标": "191.1k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -13,7 +13,7 @@
       "名称": "LangChain",
       "repo": "langchain-ai/langchain",
       "说明": "LLM 应用开发框架，提供链式调用、Agent 编排、RAG 检索增强生成等核心能力。",
-      "星标": "151.0k",
+      "星标": "151.1k",
       "本周变化": "─",
       "语言": "Python"
     },
@@ -60,84 +60,100 @@
   ],
   "trending": [
     {
-      "名称": "Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 21632,
-      "本周新增": 9491,
-      "语言": "Python"
-    },
-    {
       "名称": "cinetic",
       "repo": "Leonxlnx/cinetic",
       "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "星标": 8417,
-      "本周新增": 4287,
+      "星标": 10048,
+      "本周新增": 6203,
       "语言": "TypeScript"
     },
     {
       "名称": "plugins",
       "repo": "openai/plugins",
       "说明": "OpenAI Plugins",
-      "星标": 12583,
-      "本周新增": 3746,
+      "星标": 12747,
+      "本周新增": 3891,
       "语言": "JavaScript"
     },
     {
       "名称": "claude-code-best-practice",
       "repo": "shanraisshan/claude-code-best-practice",
       "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "星标": 74731,
-      "本周新增": 4495,
+      "星标": 75056,
+      "本周新增": 4857,
       "语言": "HTML"
     },
     {
-      "名称": "Hentai-Park",
-      "repo": "twobirdsfly/Hentai-Park",
-      "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "星标": 23408,
-      "本周新增": 10070,
-      "语言": "TypeScript"
-    },
-    {
-      "名称": "gemini-skills",
-      "repo": "google-gemini/gemini-skills",
-      "说明": "Skills for the Gemini API, SDK and model/agent interactions",
-      "星标": 7579,
-      "本周新增": 2090,
+      "名称": "Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "说明": "Autonomous Hacking Agent for Red Team",
+      "星标": 22369,
+      "本周新增": 8514,
       "语言": "Python"
     },
     {
       "名称": "3FS",
       "repo": "deepseek-ai/3FS",
       "说明": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "星标": 11479,
-      "本周新增": 419,
+      "星标": 11986,
+      "本周新增": 830,
       "语言": "C++"
     },
     {
-      "名称": "skills",
-      "repo": "mattpocock/skills",
-      "说明": "Skills for Real Engineers. Straight from my .agents directory.",
-      "星标": 354488,
-      "本周新增": 7773,
-      "语言": "Shell"
+      "名称": "gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "说明": "Skills for the Gemini API, SDK and model/agent interactions",
+      "星标": 7709,
+      "本周新增": 2247,
+      "语言": "Python"
     },
     {
-      "名称": "hermes-agent",
-      "repo": "NousResearch/hermes-agent",
-      "说明": "The agent that grows with you",
-      "星标": 275137,
-      "本周新增": 3706,
-      "语言": "Python"
+      "名称": "Hentai-Park",
+      "repo": "twobirdsfly/Hentai-Park",
+      "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "星标": 24261,
+      "本周新增": 9060,
+      "语言": "TypeScript"
     },
     {
       "名称": "anarlog",
       "repo": "fastrepl/anarlog",
       "说明": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "星标": 12347,
-      "本周新增": 1326,
+      "星标": 13030,
+      "本周新增": 2079,
       "语言": "Rust"
+    },
+    {
+      "名称": "skills",
+      "repo": "mattpocock/skills",
+      "说明": "Skills for Real Engineers. Straight from my .agents directory.",
+      "星标": 355224,
+      "本周新增": 7815,
+      "语言": "Shell"
+    },
+    {
+      "名称": "openpilot",
+      "repo": "commaai/openpilot",
+      "说明": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "星标": 66524,
+      "本周新增": 2104,
+      "语言": "Python"
+    },
+    {
+      "名称": "agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "说明": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "星标": 54088,
+      "本周新增": 1921,
+      "语言": "Python"
+    },
+    {
+      "名称": "hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "说明": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "星标": 16367,
+      "本周新增": 1794,
+      "语言": "Python"
     }
   ]
 }
