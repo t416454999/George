@@ -1,10 +1,45 @@
 {
-  "generated": "2026-12-23T00:33:26+08:00",
+  "generated": "2026-12-23T05:52:11+08:00",
   "policy_version": "editorial-v1.0",
-  "headline_id": 3726441227,
+  "headline_id": 3914883385,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
   "count": 3,
   "articles": [
+    {
+      "id": 3914883385,
+      "标题": "【原生·安全】An update on OpenAI’s approach to safety cases",
+      "摘要": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "内容": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "来源": "OpenAI 官方",
+      "分类": "原生资讯",
+      "日期": "2026-12-22",
+      "热度": 59,
+      "链接": "https://openai.com/index/openai-safety-cases-update",
+      "标签": [
+        "原生资讯",
+        "OpenAI 官方",
+        "OpenAI"
+      ],
+      "图片": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "候选栏目": "AI",
+      "编辑分": 85,
+      "评分分项": {
+        "可信度": 25,
+        "时效": 14,
+        "公共价值": 16,
+        "一手可追溯": 15,
+        "完整度": 10,
+        "真实图片": 0,
+        "编辑价值": 5,
+        "扣分": 0
+      },
+      "来源级别": "A",
+      "扣分项": [],
+      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
+      "规则版本": "editorial-v1.0",
+      "重大世界杯比赛": false,
+      "选入时间": "2026-12-23T05:52:11+08:00"
+    },
     {
       "id": 3726441227,
       "标题": "【原生·模型】通过 fMRI 连接图神经网络和临床测量在 Cam-CAN 上进行可解释的多模式抑郁症筛查",
@@ -39,45 +74,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-23T00:33:26+08:00"
-    },
-    {
-      "id": 2709007852,
-      "标题": "【原生·开发者】为人工智能代理带来实时安全监督",
-      "摘要": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "内容": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "来源": "Google DeepMind 官方",
-      "分类": "原生资讯",
-      "日期": "2026-12-22",
-      "热度": 65,
-      "链接": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "标签": [
-        "原生资讯",
-        "Google DeepMind 官方",
-        "Google",
-        "AI Agent"
-      ],
-      "图片": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-      "原标题": "【原生·开发者】Bringing real-time security oversight to AI agents",
-      "中文提炼": "",
-      "候选栏目": "AI",
-      "编辑分": 85,
-      "评分分项": {
-        "可信度": 25,
-        "时效": 14,
-        "公共价值": 16,
-        "一手可追溯": 15,
-        "完整度": 10,
-        "真实图片": 0,
-        "编辑价值": 5,
-        "扣分": 0
-      },
-      "来源级别": "A",
-      "扣分项": [],
-      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
-      "规则版本": "editorial-v1.0",
-      "重大世界杯比赛": false,
-      "选入时间": "2026-12-23T00:33:26+08:00"
+      "选入时间": "2026-12-23T05:52:11+08:00"
     },
     {
       "id": 65567892,
@@ -106,7 +103,7 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "ok",
+      "栏目状态": "partial",
       "编辑分": 84,
       "评分分项": {
         "可信度": 25,
@@ -123,16 +120,40 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-23T00:33:26+08:00"
+      "选入时间": "2026-12-23T05:52:11+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-23T00:33:26+08:00",
+    "as_of": "2026-12-23T05:52:11+08:00",
     "candidate_count": 604,
-    "rejected_count": 372,
+    "rejected_count": 371,
     "rejected": [
       {
+        "id": 980831294,
+        "reason": "off_topic"
+      },
+      {
+        "id": 4020179578,
+        "reason": "off_topic"
+      },
+      {
         "id": 3781008952,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3749502155,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3623417787,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1570673518,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1206066389,
         "reason": "off_topic"
       },
       {
@@ -1283,35 +1304,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 419433212,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 399988515,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3882155053,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3850706338,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3840344935,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3778322466,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3703076371,
-        "reason": "off_topic"
-      },
-      {
         "id": 1886341065,
         "reason": "sensational_title"
       },
@@ -1391,34 +1383,29 @@
         "score": 33
       },
       {
-        "id": 2706409941,
+        "id": 245234380,
         "reason": "score_below_50",
-        "score": 32
+        "score": 38
+      },
+      {
+        "id": 3814524721,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 2826258145,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 3465195563,
+        "reason": "score_below_50",
+        "score": 38
       },
       {
         "id": 4033174519,
         "reason": "score_below_50",
         "score": 32
-      },
-      {
-        "id": 3814524721,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 1685479069,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 3889790892,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 126631513,
-        "reason": "score_below_50",
-        "score": 37
       },
       {
         "id": 2488645258,
@@ -1436,14 +1423,14 @@
         "score": 28
       },
       {
-        "id": 763150171,
-        "reason": "score_below_50",
-        "score": 28
-      },
-      {
         "id": 2155717999,
         "reason": "score_below_50",
         "score": 22
+      },
+      {
+        "id": 1098949744,
+        "reason": "score_below_50",
+        "score": 27
       },
       {
         "id": 2399714849,
@@ -1452,11 +1439,6 @@
       },
       {
         "id": 3659887554,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 2367621292,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1484,6 +1466,16 @@
         "id": 110165307,
         "reason": "score_below_50",
         "score": 25
+      },
+      {
+        "id": 3257618944,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 729394323,
+        "reason": "score_below_50",
+        "score": 20
       },
       {
         "id": 1041910785,
@@ -1578,6 +1570,11 @@
         "score": 30
       },
       {
+        "id": 3452154756,
+        "reason": "score_below_50",
+        "score": 30
+      },
+      {
         "id": 276319990,
         "reason": "score_below_50",
         "score": 30
@@ -1594,11 +1591,6 @@
       },
       {
         "id": 4279798319,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
-        "id": 2527121874,
         "reason": "score_below_50",
         "score": 30
       },
@@ -1623,7 +1615,7 @@
         "score": 24
       },
       {
-        "id": 1165752461,
+        "id": 1453257347,
         "reason": "score_below_50",
         "score": 24
       },
