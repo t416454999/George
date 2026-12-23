@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:22:59+08:00",
+  "generated": "2026-12-24T05:28:59+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 510707114,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -49,32 +49,31 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-24T00:22:59+08:00"
+      "选入时间": "2026-12-24T05:28:59+08:00"
     },
     {
-      "id": 3914883385,
-      "标题": "【原生·安全】OpenAI 安全案例方法的更新",
-      "摘要": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "内容": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "id": 603138862,
+      "标题": "【原生·一手】动画世界",
+      "摘要": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "内容": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "来源": "OpenAI 官方",
       "分类": "原生资讯",
-      "日期": "2026-12-22",
-      "热度": 59,
-      "链接": "https://openai.com/index/openai-safety-cases-update",
+      "日期": "2026-12-23",
+      "热度": 50,
+      "链接": "https://openai.com/index/animating-worlds",
       "标签": [
         "原生资讯",
-        "OpenAI 官方",
-        "OpenAI"
+        "OpenAI 官方"
       ],
-      "图片": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
-      "原标题": "【原生·安全】An update on OpenAI’s approach to safety cases",
+      "原标题": "【原生·一手】Animating worlds",
       "中文提炼": "",
+      "图片": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill",
       "候选栏目": "AI",
-      "编辑分": 79,
+      "编辑分": 80,
       "评分分项": {
         "可信度": 25,
-        "时效": 8,
-        "公共价值": 16,
+        "时效": 14,
+        "公共价值": 11,
         "一手可追溯": 15,
         "完整度": 10,
         "真实图片": 0,
@@ -86,7 +85,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-24T00:22:59+08:00"
+      "选入时间": "2026-12-24T05:28:59+08:00"
     },
     {
       "id": 3726441227,
@@ -122,16 +121,20 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-24T00:22:59+08:00"
+      "选入时间": "2026-12-24T05:28:59+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-24T00:22:59+08:00",
+    "as_of": "2026-12-24T05:28:59+08:00",
     "candidate_count": 604,
-    "rejected_count": 384,
+    "rejected_count": 386,
     "rejected": [
       {
         "id": 556251019,
+        "reason": "off_topic"
+      },
+      {
+        "id": 4085234493,
         "reason": "off_topic"
       },
       {
@@ -144,6 +147,34 @@
       },
       {
         "id": 3164130594,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3118760466,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2696207920,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2045263244,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1745031855,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1427206823,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1390133463,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1367605746,
         "reason": "off_topic"
       },
       {
@@ -1332,30 +1363,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 1554370620,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1385621432,
-        "reason": "off_topic"
-      },
-      {
-        "id": 134019106,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1328881557,
-        "reason": "off_topic"
-      },
-      {
-        "id": 116671828,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1129019436,
-        "reason": "off_topic"
-      },
-      {
         "id": 1058237494,
         "reason": "score_below_50",
         "score": 27
@@ -1436,6 +1443,11 @@
         "score": 27
       },
       {
+        "id": 1944678128,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
         "id": 2101729963,
         "reason": "score_below_50",
         "score": 32
@@ -1451,37 +1463,22 @@
         "score": 32
       },
       {
-        "id": 881116645,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
         "id": 372845348,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 2232760207,
+        "id": 881116645,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 676723427,
+        "id": 3614224458,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 1859459691,
-        "reason": "score_below_50",
-        "score": 28
-      },
-      {
-        "id": 2819227095,
-        "reason": "score_below_50",
-        "score": 28
-      },
-      {
-        "id": 2122860514,
+        "id": 2488645258,
         "reason": "score_below_50",
         "score": 28
       },
@@ -1546,6 +1543,11 @@
         "score": 16
       },
       {
+        "id": 3246854698,
+        "reason": "score_below_50",
+        "score": 16
+      },
+      {
         "id": 444437417,
         "reason": "score_below_50",
         "score": 20
@@ -1554,6 +1556,11 @@
         "id": 2377391107,
         "reason": "score_below_50",
         "score": 21
+      },
+      {
+        "id": 1930382564,
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 2863590109,
@@ -1643,11 +1650,6 @@
         "score": 30
       },
       {
-        "id": 4279798319,
-        "reason": "score_below_50",
-        "score": 30
-      },
-      {
         "id": 4065851501,
         "reason": "score_below_50",
         "score": 30
@@ -1659,6 +1661,11 @@
       },
       {
         "id": 2427294995,
+        "reason": "score_below_50",
+        "score": 30
+      },
+      {
+        "id": 3629723127,
         "reason": "score_below_50",
         "score": 30
       },
