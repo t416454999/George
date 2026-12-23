@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:42:58+08:00",
+  "generated": "2026-12-24T00:22:59+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 510707114,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -33,10 +33,10 @@
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
       "栏目状态": "partial",
-      "编辑分": 90,
+      "编辑分": 84,
       "评分分项": {
         "可信度": 25,
-        "时效": 14,
+        "时效": 8,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -49,11 +49,11 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-23T16:42:58+08:00"
+      "选入时间": "2026-12-24T00:22:59+08:00"
     },
     {
       "id": 3914883385,
-      "标题": "【原生·安全】An update on OpenAI’s approach to safety cases",
+      "标题": "【原生·安全】OpenAI 安全案例方法的更新",
       "摘要": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "内容": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "来源": "OpenAI 官方",
@@ -67,11 +67,13 @@
         "OpenAI"
       ],
       "图片": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "原标题": "【原生·安全】An update on OpenAI’s approach to safety cases",
+      "中文提炼": "",
       "候选栏目": "AI",
-      "编辑分": 85,
+      "编辑分": 79,
       "评分分项": {
         "可信度": 25,
-        "时效": 14,
+        "时效": 8,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -84,7 +86,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-23T16:42:58+08:00"
+      "选入时间": "2026-12-24T00:22:59+08:00"
     },
     {
       "id": 3726441227,
@@ -104,10 +106,10 @@
       "中文提炼": "",
       "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "候选栏目": "AI",
-      "编辑分": 85,
+      "编辑分": 79,
       "评分分项": {
         "可信度": 25,
-        "时效": 14,
+        "时效": 8,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -120,20 +122,40 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-23T16:42:58+08:00"
+      "选入时间": "2026-12-24T00:22:59+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-23T16:42:58+08:00",
+    "as_of": "2026-12-24T00:22:59+08:00",
     "candidate_count": 604,
-    "rejected_count": 380,
+    "rejected_count": 384,
     "rejected": [
+      {
+        "id": 556251019,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3672970972,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3376324617,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3164130594,
+        "reason": "off_topic"
+      },
       {
         "id": 994647656,
         "reason": "off_topic"
       },
       {
         "id": 980831294,
+        "reason": "off_topic"
+      },
+      {
+        "id": 96815943,
         "reason": "off_topic"
       },
       {
@@ -154,6 +176,10 @@
       },
       {
         "id": 4020179578,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3791935714,
         "reason": "off_topic"
       },
       {
@@ -205,7 +231,15 @@
         "reason": "off_topic"
       },
       {
+        "id": 2696251740,
+        "reason": "off_topic"
+      },
+      {
         "id": 2408146296,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2404967892,
         "reason": "off_topic"
       },
       {
@@ -218,6 +252,10 @@
       },
       {
         "id": 2059169874,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1731363388,
         "reason": "off_topic"
       },
       {
@@ -429,6 +467,11 @@
         "reason": "off_topic"
       },
       {
+        "id": 700046714,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 654017967,
         "reason": "off_topic"
       },
@@ -477,6 +520,11 @@
         "reason": "off_topic"
       },
       {
+        "id": 2942259481,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 2921261078,
         "reason": "off_topic"
       },
@@ -513,6 +561,11 @@
         "reason": "off_topic"
       },
       {
+        "id": 2462701304,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 2411385060,
         "reason": "off_topic"
       },
@@ -531,6 +584,11 @@
       {
         "id": 1702737708,
         "reason": "off_topic"
+      },
+      {
+        "id": 1639193146,
+        "reason": "score_below_50",
+        "score": 49
       },
       {
         "id": 1443980823,
@@ -1298,181 +1356,149 @@
         "reason": "off_topic"
       },
       {
-        "id": 1085617068,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1003541656,
-        "reason": "off_topic"
-      },
-      {
-        "id": 973833249,
-        "reason": "off_topic"
-      },
-      {
-        "id": 943552367,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 859497383,
-        "reason": "off_topic"
-      },
-      {
-        "id": 756005290,
-        "reason": "off_topic"
-      },
-      {
-        "id": 438746776,
-        "reason": "off_topic"
-      },
-      {
-        "id": 403565358,
-        "reason": "off_topic"
-      },
-      {
-        "id": 4025400862,
-        "reason": "off_topic"
-      },
-      {
         "id": 1058237494,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 4229429400,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 195387378,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 2003817727,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3635924515,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3222656378,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 1873669435,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 2885556223,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 1751507211,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 2487088242,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 86894656,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 777351451,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3811331946,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 2681470234,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 3274640276,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
       },
       {
         "id": 685855720,
         "reason": "score_below_50",
-        "score": 33
+        "score": 27
+      },
+      {
+        "id": 2101729963,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 2008531974,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
         "id": 245234380,
         "reason": "score_below_50",
-        "score": 38
+        "score": 32
       },
       {
         "id": 881116645,
         "reason": "score_below_50",
-        "score": 38
+        "score": 32
       },
       {
-        "id": 3814524721,
+        "id": 372845348,
         "reason": "score_below_50",
-        "score": 38
-      },
-      {
-        "id": 676723427,
-        "reason": "score_below_50",
-        "score": 38
+        "score": 32
       },
       {
         "id": 2232760207,
         "reason": "score_below_50",
-        "score": 38
+        "score": 32
+      },
+      {
+        "id": 676723427,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
         "id": 1859459691,
         "reason": "score_below_50",
-        "score": 34
+        "score": 28
       },
       {
         "id": 2819227095,
         "reason": "score_below_50",
-        "score": 34
+        "score": 28
       },
       {
         "id": 2122860514,
         "reason": "score_below_50",
-        "score": 34
+        "score": 28
       },
       {
         "id": 2628371508,
         "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 4033174519,
-        "reason": "score_below_50",
-        "score": 32
+        "score": 26
       },
       {
         "id": 4167466810,
         "reason": "score_below_50",
-        "score": 32
+        "score": 26
       },
       {
         "id": 2155717999,
         "reason": "score_below_50",
-        "score": 22
+        "score": 16
       },
       {
         "id": 4036404772,
@@ -1506,11 +1532,6 @@
       },
       {
         "id": 729394323,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 1041910785,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1642,6 +1663,11 @@
         "score": 30
       },
       {
+        "id": 3140540963,
+        "reason": "score_below_50",
+        "score": 30
+      },
+      {
         "id": 159422819,
         "reason": "score_below_50",
         "score": 30
@@ -1660,11 +1686,6 @@
         "id": 1710839034,
         "reason": "score_below_50",
         "score": 20
-      },
-      {
-        "id": 3892170956,
-        "reason": "score_below_50",
-        "score": 24
       },
       {
         "id": 1355371007,
