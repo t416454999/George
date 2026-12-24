@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T15:36:40+08:00",
+  "updated": "2026-12-24T15:30:25+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "191.2k",
+      "星标": "191.3k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -63,96 +63,96 @@
       "名称": "cinetic",
       "repo": "Leonxlnx/cinetic",
       "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "星标": 11232,
-      "本周新增": 8028,
+      "星标": 12150,
+      "本周新增": 9219,
       "语言": "TypeScript"
-    },
-    {
-      "名称": "plugins",
-      "repo": "openai/plugins",
-      "说明": "OpenAI Plugins",
-      "星标": 12897,
-      "本周新增": 3920,
-      "语言": "JavaScript"
-    },
-    {
-      "名称": "claude-code-best-practice",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "星标": 75351,
-      "本周新增": 5211,
-      "语言": "HTML"
-    },
-    {
-      "名称": "Decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 22960,
-      "本周新增": 7614,
-      "语言": "Python"
     },
     {
       "名称": "3FS",
       "repo": "deepseek-ai/3FS",
       "说明": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "星标": 12435,
-      "本周新增": 1383,
+      "星标": 12658,
+      "本周新增": 1847,
       "语言": "C++"
-    },
-    {
-      "名称": "gemini-skills",
-      "repo": "google-gemini/gemini-skills",
-      "说明": "Skills for the Gemini API, SDK and model/agent interactions",
-      "星标": 7846,
-      "本周新增": 2379,
-      "语言": "Python"
-    },
-    {
-      "名称": "Hentai-Park",
-      "repo": "twobirdsfly/Hentai-Park",
-      "说明": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "星标": 24820,
-      "本周新增": 7768,
-      "语言": "TypeScript"
     },
     {
       "名称": "anarlog",
       "repo": "fastrepl/anarlog",
       "说明": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "星标": 13643,
-      "本周新增": 2823,
+      "星标": 13984,
+      "本周新增": 3416,
       "语言": "Rust"
     },
     {
-      "名称": "skills",
-      "repo": "mattpocock/skills",
-      "说明": "Skills for Real Engineers. Straight from my .agents directory.",
-      "星标": 355982,
-      "本周新增": 7707,
-      "语言": "Shell"
+      "名称": "claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "星标": 75617,
+      "本周新增": 4733,
+      "语言": "HTML"
     },
     {
-      "名称": "openpilot",
-      "repo": "commaai/openpilot",
-      "说明": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "星标": 66631,
-      "本周新增": 2160,
+      "名称": "reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "说明": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "星标": 9511,
+      "本周新增": 2748,
+      "语言": "Python"
+    },
+    {
+      "名称": "gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "说明": "Skills for the Gemini API, SDK and model/agent interactions",
+      "星标": 8008,
+      "本周新增": 2498,
+      "语言": "Python"
+    },
+    {
+      "名称": "plugins",
+      "repo": "openai/plugins",
+      "说明": "OpenAI Plugins",
+      "星标": 13035,
+      "本周新增": 3459,
+      "语言": "JavaScript"
+    },
+    {
+      "名称": "Vibe-Trading",
+      "repo": "HKUDS/Vibe-Trading",
+      "说明": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "星标": 43328,
+      "本周新增": 2785,
       "语言": "Python"
     },
     {
       "名称": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "说明": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "星标": 54603,
-      "本周新增": 2515,
+      "说明": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "星标": 54855,
+      "本周新增": 2983,
       "语言": "Python"
     },
     {
       "名称": "hexstrike-ai",
       "repo": "0x4m4/hexstrike-ai",
       "说明": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "星标": 16509,
-      "本周新增": 1867,
+      "星标": 16666,
+      "本周新增": 2008,
+      "语言": "Python"
+    },
+    {
+      "名称": "openpilot",
+      "repo": "commaai/openpilot",
+      "说明": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "星标": 66722,
+      "本周新增": 1937,
+      "语言": "Python"
+    },
+    {
+      "名称": "garak",
+      "repo": "NVIDIA/garak",
+      "说明": "the LLM vulnerability scanner",
+      "星标": 12971,
+      "本周新增": 2364,
       "语言": "Python"
     }
   ]
