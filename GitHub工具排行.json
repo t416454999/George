@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T15:32:25+08:00",
+  "updated": "2026-12-26T14:45:41+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "191.4k",
+      "星标": "191.5k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -63,96 +63,88 @@
       "名称": "cinetic",
       "repo": "Leonxlnx/cinetic",
       "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "星标": 12700,
-      "本周新增": 9476,
+      "星标": 13437,
+      "本周新增": 9306,
       "语言": "TypeScript"
-    },
-    {
-      "名称": "3FS",
-      "repo": "deepseek-ai/3FS",
-      "说明": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "星标": 12778,
-      "本周新增": 2094,
-      "语言": "C++"
     },
     {
       "名称": "reverse-api-engineer",
       "repo": "kalil0321/reverse-api-engineer",
       "说明": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "星标": 11007,
-      "本周新增": 3416,
+      "星标": 12332,
+      "本周新增": 4978,
       "语言": "Python"
+    },
+    {
+      "名称": "3FS",
+      "repo": "deepseek-ai/3FS",
+      "说明": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "星标": 12851,
+      "本周新增": 2137,
+      "语言": "C++"
     },
     {
       "名称": "anarlog",
       "repo": "fastrepl/anarlog",
       "说明": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "星标": 14412,
-      "本周新增": 3757,
+      "星标": 14606,
+      "本周新增": 4169,
       "语言": "Rust"
-    },
-    {
-      "名称": "claude-code-best-practice",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "星标": 75825,
-      "本周新增": 3798,
-      "语言": "HTML"
     },
     {
       "名称": "garak",
       "repo": "NVIDIA/garak",
       "说明": "the LLM vulnerability scanner",
-      "星标": 13178,
-      "本周新增": 2487,
+      "星标": 13307,
+      "本周新增": 2675,
       "语言": "Python"
     },
     {
       "名称": "Vibe-Trading",
       "repo": "HKUDS/Vibe-Trading",
       "说明": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "星标": 43674,
-      "本周新增": 3183,
+      "星标": 43850,
+      "本周新增": 3482,
       "语言": "Python"
     },
     {
       "名称": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "说明": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "星标": 55024,
-      "本周新增": 3231,
+      "说明": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "星标": 55153,
+      "本周新增": 3351,
       "语言": "Python"
     },
     {
-      "名称": "gemini-skills",
-      "repo": "google-gemini/gemini-skills",
-      "说明": "Skills for the Gemini API, SDK and model/agent interactions",
-      "星标": 8154,
-      "本周新增": 2406,
+      "名称": "Horizon",
+      "repo": "Thysrael/Horizon",
+      "说明": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "星标": 19003,
+      "本周新增": 2685,
       "语言": "Python"
     },
     {
-      "名称": "jcode",
-      "repo": "1jehuang/jcode",
-      "说明": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "星标": 24051,
-      "本周新增": 1402,
-      "语言": "Rust"
+      "名称": "claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "说明": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "星标": 76056,
+      "本周新增": 2788,
+      "语言": "HTML"
     },
     {
-      "名称": "hexstrike-ai",
-      "repo": "0x4m4/hexstrike-ai",
-      "说明": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "星标": 16810,
-      "本周新增": 2115,
+      "名称": "mlflow",
+      "repo": "mlflow/mlflow",
+      "说明": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "星标": 30483,
+      "本周新增": 934,
       "语言": "Python"
     },
     {
       "名称": "transitions.dev",
       "repo": "Jakubantalik/transitions.dev",
       "说明": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
-      "星标": 7995,
-      "本周新增": 1036,
+      "星标": 8122,
+      "本周新增": 1047,
       "语言": "HTML"
     }
   ]
