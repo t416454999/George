@@ -1,10 +1,46 @@
 {
-  "generated": "2026-12-26T09:35:39+08:00",
+  "generated": "2026-12-26T16:17:51+08:00",
   "policy_version": "editorial-v1.0",
-  "headline_id": 3172938100,
+  "headline_id": 49211475,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
   "count": 3,
   "articles": [
+    {
+      "id": 49211475,
+      "标题": "【原生·研究】安全自动化研究",
+      "摘要": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the",
+      "内容": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the",
+      "来源": "arXiv AI",
+      "分类": "原生资讯",
+      "日期": "2026-12-26",
+      "热度": 50,
+      "链接": "https://arxiv.org/abs/2612.39815",
+      "标签": [
+        "原生资讯",
+        "arXiv AI"
+      ],
+      "原标题": "【原生·研究】Safe Automated Research",
+      "中文提炼": "",
+      "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "候选栏目": "AI",
+      "编辑分": 91,
+      "评分分项": {
+        "可信度": 25,
+        "时效": 20,
+        "公共价值": 16,
+        "一手可追溯": 15,
+        "完整度": 10,
+        "真实图片": 0,
+        "编辑价值": 5,
+        "扣分": 0
+      },
+      "来源级别": "A",
+      "扣分项": [],
+      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
+      "规则版本": "editorial-v1.0",
+      "重大世界杯比赛": false,
+      "选入时间": "2026-12-26T16:17:51+08:00"
+    },
     {
       "id": 3172938100,
       "标题": "【子午播报】2026年12月25日",
@@ -32,7 +68,7 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "ok",
+      "栏目状态": "partial",
       "编辑分": 90,
       "评分分项": {
         "可信度": 25,
@@ -49,43 +85,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-26T09:35:39+08:00"
-    },
-    {
-      "id": 811746283,
-      "标题": "【原生·模型】叙事供应链：在法学硕士培训、提炼和部署交接中界定行为安全证据",
-      "摘要": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the",
-      "内容": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the",
-      "来源": "arXiv AI",
-      "分类": "原生资讯",
-      "日期": "2026-12-25",
-      "热度": 50,
-      "链接": "https://arxiv.org/abs/2612.37840",
-      "标签": [
-        "原生资讯",
-        "arXiv AI"
-      ],
-      "原标题": "【原生·模型】The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "中文提炼": "",
-      "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "候选栏目": "AI",
-      "编辑分": 85,
-      "评分分项": {
-        "可信度": 25,
-        "时效": 14,
-        "公共价值": 16,
-        "一手可追溯": 15,
-        "完整度": 10,
-        "真实图片": 0,
-        "编辑价值": 5,
-        "扣分": 0
-      },
-      "来源级别": "A",
-      "扣分项": [],
-      "入选理由": "可信来源、时效与公共价值达到推荐门槛",
-      "规则版本": "editorial-v1.0",
-      "重大世界杯比赛": false,
-      "选入时间": "2026-12-26T09:35:39+08:00"
+      "选入时间": "2026-12-26T16:17:51+08:00"
     },
     {
       "id": 4189993991,
@@ -116,14 +116,18 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-26T09:35:39+08:00"
+      "选入时间": "2026-12-26T16:17:51+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-26T09:35:39+08:00",
+    "as_of": "2026-12-26T16:17:51+08:00",
     "candidate_count": 604,
-    "rejected_count": 409,
+    "rejected_count": 405,
     "rejected": [
+      {
+        "id": 965293226,
+        "reason": "off_topic"
+      },
       {
         "id": 946916805,
         "reason": "off_topic"
@@ -145,7 +149,27 @@
         "reason": "off_topic"
       },
       {
+        "id": 3830065856,
+        "reason": "off_topic"
+      },
+      {
+        "id": 368120048,
+        "reason": "off_topic"
+      },
+      {
         "id": 3660486381,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3565529542,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3557621048,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3487458098,
         "reason": "off_topic"
       },
       {
@@ -165,6 +189,22 @@
         "reason": "off_topic"
       },
       {
+        "id": 2447534957,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2383918370,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2358939131,
+        "reason": "off_topic"
+      },
+      {
+        "id": 22166197,
+        "reason": "off_topic"
+      },
+      {
         "id": 1880934616,
         "reason": "off_topic"
       },
@@ -174,6 +214,10 @@
       },
       {
         "id": 1851065618,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1465357951,
         "reason": "off_topic"
       },
       {
@@ -1406,66 +1450,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 2114195561,
-        "reason": "off_topic"
-      },
-      {
-        "id": 210919267,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1962183703,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1652638046,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1466577626,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1441134146,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1345047838,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1337401950,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1094629362,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1038030750,
-        "reason": "off_topic"
-      },
-      {
-        "id": 916847143,
-        "reason": "off_topic"
-      },
-      {
-        "id": 746755309,
-        "reason": "off_topic"
-      },
-      {
-        "id": 724627639,
-        "reason": "off_topic"
-      },
-      {
-        "id": 67978868,
-        "reason": "off_topic"
-      },
-      {
-        "id": 656658497,
-        "reason": "off_topic"
-      },
-      {
         "id": 552195245,
         "reason": "score_below_50",
         "score": 33
@@ -1546,7 +1530,17 @@
         "score": 33
       },
       {
-        "id": 3654903325,
+        "id": 370765143,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 1696130773,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 847447697,
         "reason": "score_below_50",
         "score": 38
       },
@@ -1556,12 +1550,27 @@
         "score": 38
       },
       {
+        "id": 2995887181,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
         "id": 4073481019,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 1711992824,
+        "id": 2251490001,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 2488645258,
+        "reason": "score_below_50",
+        "score": 34
+      },
+      {
+        "id": 2051502441,
         "reason": "score_below_50",
         "score": 34
       },
@@ -1571,19 +1580,9 @@
         "score": 37
       },
       {
-        "id": 4288013220,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
         "id": 317740319,
         "reason": "score_below_50",
         "score": 32
-      },
-      {
-        "id": 2488645258,
-        "reason": "score_below_50",
-        "score": 28
       },
       {
         "id": 1412325953,
@@ -1596,24 +1595,19 @@
         "score": 26
       },
       {
-        "id": 3331374220,
+        "id": 3671535326,
         "reason": "score_below_50",
         "score": 26
       },
       {
-        "id": 3278207268,
+        "id": 3906169606,
         "reason": "score_below_50",
-        "score": 22
+        "score": 26
       },
       {
-        "id": 881116645,
+        "id": 2820118566,
         "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 2008531974,
-        "reason": "score_below_50",
-        "score": 20
+        "score": 26
       },
       {
         "id": 1976807159,
@@ -1621,34 +1615,14 @@
         "score": 16
       },
       {
-        "id": 677136730,
-        "reason": "score_below_50",
-        "score": 16
-      },
-      {
-        "id": 4036404772,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 3257618944,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 110165307,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 3735049963,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
         "id": 370258651,
         "reason": "score_below_50",
         "score": 20
+      },
+      {
+        "id": 4212374522,
+        "reason": "score_below_50",
+        "score": 25
       },
       {
         "id": 3615216733,
@@ -1666,9 +1640,19 @@
         "score": 16
       },
       {
+        "id": 3246854698,
+        "reason": "score_below_50",
+        "score": 16
+      },
+      {
         "id": 444437417,
         "reason": "score_below_50",
         "score": 20
+      },
+      {
+        "id": 2377391107,
+        "reason": "score_below_50",
+        "score": 21
       },
       {
         "id": 4190298209,
@@ -1773,12 +1757,12 @@
         "score": 30
       },
       {
-        "id": 3629723127,
+        "id": 7149929,
         "reason": "score_below_50",
         "score": 30
       },
       {
-        "id": 3140540963,
+        "id": 3629723127,
         "reason": "score_below_50",
         "score": 30
       },
