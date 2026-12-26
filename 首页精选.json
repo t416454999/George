@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T23:07:03+08:00",
+  "generated": "2026-12-27T03:36:42+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 49211475,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -23,10 +23,10 @@
       "中文提炼": "",
       "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "候选栏目": "AI",
-      "编辑分": 91,
+      "编辑分": 85,
       "评分分项": {
         "可信度": 25,
-        "时效": 20,
+        "时效": 14,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -39,7 +39,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-26T23:07:03+08:00"
+      "选入时间": "2026-12-27T03:36:42+08:00"
     },
     {
       "id": 3172938100,
@@ -68,11 +68,11 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "ok",
-      "编辑分": 90,
+      "栏目状态": "partial",
+      "编辑分": 84,
       "评分分项": {
         "可信度": 25,
-        "时效": 14,
+        "时效": 8,
         "公共价值": 16,
         "一手可追溯": 15,
         "完整度": 10,
@@ -85,45 +85,55 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-26T23:07:03+08:00"
+      "选入时间": "2026-12-27T03:36:42+08:00"
     },
     {
-      "id": 4189993991,
-      "标题": "今日视点：莫让消费者被“智能推荐”误导",
-      "摘要": "■李春莲 12月23日，中国互联网络信息中心发布的第58次《中国互联网络发展状况统计报告》显示，我国网络购物用户规模接近十亿，其中近两亿用户使用人工智能（AI）辅助消费决...",
-      "内容": "■李春莲 12月23日，中国互联网络信息中心发布的第58次《中国互联网络发展状况统计报告》显示，我国网络购物用户规模接近十亿，其中近两亿用户使用人工智能（AI）辅助消费决...",
-      "来源": "新浪科技",
-      "分类": "行业动态",
-      "日期": "2026-12-26",
-      "热度": 56,
-      "链接": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcet6707822.shtml",
-      "标签": [],
-      "图片": "https://n.sinaimg.cn/default/feedbackpics/transform/116/w550h366/20180418/o6Lb-fzihnep5208756.png",
+      "id": 3914883385,
+      "标题": "【原生·安全】OpenAI 安全案例方法的更新",
+      "摘要": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "内容": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "来源": "OpenAI 官方",
+      "分类": "原生资讯",
+      "日期": "2026-12-22",
+      "热度": 59,
+      "链接": "https://openai.com/index/openai-safety-cases-update",
+      "标签": [
+        "原生资讯",
+        "OpenAI 官方",
+        "OpenAI"
+      ],
+      "图片": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "原标题": "【原生·安全】An update on OpenAI’s approach to safety cases",
+      "中文提炼": "",
       "候选栏目": "AI",
-      "编辑分": 76,
+      "编辑分": 73,
       "评分分项": {
-        "可信度": 17,
-        "时效": 20,
+        "可信度": 25,
+        "时效": 2,
         "公共价值": 16,
-        "一手可追溯": 10,
+        "一手可追溯": 15,
         "完整度": 10,
         "真实图片": 0,
-        "编辑价值": 3,
+        "编辑价值": 5,
         "扣分": 0
       },
-      "来源级别": "B",
+      "来源级别": "A",
       "扣分项": [],
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-26T23:07:03+08:00"
+      "选入时间": "2026-12-27T03:36:42+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-26T23:07:03+08:00",
-    "candidate_count": 604,
-    "rejected_count": 404,
+    "as_of": "2026-12-27T03:36:42+08:00",
+    "candidate_count": 603,
+    "rejected_count": 407,
     "rejected": [
+      {
+        "id": 3644097731,
+        "reason": "off_topic"
+      },
       {
         "id": 965293226,
         "reason": "off_topic"
@@ -186,6 +196,10 @@
       },
       {
         "id": 3174289569,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3163213985,
         "reason": "off_topic"
       },
       {
@@ -367,7 +381,7 @@
       {
         "id": 2435256553,
         "reason": "score_below_50",
-        "score": 26
+        "score": 20
       },
       {
         "id": 2412768730,
@@ -416,7 +430,7 @@
       {
         "id": 1548692617,
         "reason": "score_below_50",
-        "score": 26
+        "score": 20
       },
       {
         "id": 1345835223,
@@ -437,6 +451,11 @@
       {
         "id": 939419294,
         "reason": "off_topic"
+      },
+      {
+        "id": 92097071,
+        "reason": "score_below_50",
+        "score": 49
       },
       {
         "id": 849832925,
@@ -547,6 +566,11 @@
         "reason": "off_topic"
       },
       {
+        "id": 2919654252,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 2806520536,
         "reason": "off_topic"
       },
@@ -561,7 +585,7 @@
       {
         "id": 2449281919,
         "reason": "score_below_50",
-        "score": 20
+        "score": 14
       },
       {
         "id": 2444363406,
@@ -580,6 +604,16 @@
         "reason": "off_topic"
       },
       {
+        "id": 2178190537,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
+        "id": 2147786347,
+        "reason": "score_below_50",
+        "score": 49
+      },
+      {
         "id": 2098671112,
         "reason": "off_topic"
       },
@@ -594,7 +628,7 @@
       {
         "id": 1945919523,
         "reason": "score_below_50",
-        "score": 20
+        "score": 14
       },
       {
         "id": 1890374801,
@@ -1437,192 +1471,209 @@
         "reason": "off_topic"
       },
       {
-        "id": 2679927216,
-        "reason": "off_topic"
-      },
-      {
         "id": 4053421086,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 614310073,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 3543770600,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 3513640041,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 527630418,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 1375351643,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 942669382,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 4160983459,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 2270148081,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 1454790294,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 4114708811,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 1175934326,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 198227488,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 3439124421,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 1573895371,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
       },
       {
         "id": 485133697,
         "reason": "score_below_50",
-        "score": 39
+        "score": 33
+      },
+      {
+        "id": 2419037206,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 1186152129,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 63376121,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
         "id": 370765143,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 3457748905,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
         "id": 1696130773,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 32
       },
       {
-        "id": 847447697,
-        "reason": "stale_section"
+        "id": 1870289435,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
-        "id": 2673103088,
-        "reason": "stale_section"
+        "id": 3927186947,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
-        "id": 2995887181,
-        "reason": "stale_section"
+        "id": 1731287491,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
-        "id": 4073481019,
-        "reason": "stale_section"
-      },
-      {
-        "id": 2251490001,
-        "reason": "stale_section"
+        "id": 1884442996,
+        "reason": "score_below_50",
+        "score": 32
       },
       {
         "id": 2488645258,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 28
       },
       {
         "id": 2051502441,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 28
+      },
+      {
+        "id": 4043602338,
+        "reason": "score_below_50",
+        "score": 28
       },
       {
         "id": 3551025455,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 31
       },
       {
         "id": 317740319,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 26
+      },
+      {
+        "id": 4288013220,
+        "reason": "score_below_50",
+        "score": 26
       },
       {
         "id": 1412325953,
-        "reason": "stale_section"
-      },
-      {
-        "id": 2630679098,
-        "reason": "stale_section"
-      },
-      {
-        "id": 3671535326,
-        "reason": "stale_section"
-      },
-      {
-        "id": 3906169606,
-        "reason": "stale_section"
-      },
-      {
-        "id": 2820118566,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 22
       },
       {
         "id": 1976807159,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 370258651,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 20
       },
       {
         "id": 4212374522,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 25
+      },
+      {
+        "id": 2470484058,
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 3615216733,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 461933557,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 619245987,
-        "reason": "stale_section"
-      },
-      {
-        "id": 3246854698,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 444437417,
-        "reason": "stale_section"
-      },
-      {
-        "id": 2377391107,
-        "reason": "stale_section"
-      },
-      {
-        "id": 3278245669,
-        "reason": "stale_section"
+        "reason": "score_below_50",
+        "score": 20
       },
       {
         "id": 4190298209,
@@ -1737,11 +1788,6 @@
         "score": 30
       },
       {
-        "id": 4233306717,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
         "id": 3064498609,
         "reason": "score_below_50",
         "score": 24
@@ -1750,6 +1796,11 @@
         "id": 1710839034,
         "reason": "score_below_50",
         "score": 20
+      },
+      {
+        "id": 2624698564,
+        "reason": "score_below_50",
+        "score": 25
       },
       {
         "id": 1355371007,
@@ -1785,10 +1836,6 @@
       },
       {
         "id": 3939049379,
-        "reason": "invalid_or_future_date"
-      },
-      {
-        "id": 2186746608,
         "reason": "invalid_or_future_date"
       },
       {
