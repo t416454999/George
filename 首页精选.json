@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T00:52:18+08:00",
+  "generated": "2026-12-28T05:18:42+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 49211475,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -39,7 +39,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-28T00:52:18+08:00"
+      "选入时间": "2026-12-28T05:18:42+08:00"
     },
     {
       "id": 3172938100,
@@ -85,51 +85,68 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-28T00:52:18+08:00"
+      "选入时间": "2026-12-28T05:18:42+08:00"
     },
     {
-      "id": 3914883385,
-      "标题": "【原生·安全】OpenAI 安全案例方法的更新",
-      "摘要": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "内容": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "来源": "OpenAI 官方",
-      "分类": "原生资讯",
-      "日期": "2026-12-22",
-      "热度": 59,
-      "链接": "https://openai.com/index/openai-safety-cases-update",
+      "id": 563641457,
+      "标题": "纳德拉主张限制智能体的系统访问权限",
+      "摘要": "微软CEO纳德拉提出，应当将AI智能体视作内部安全风险，因为任何能力足够强、接入重要系统的主体，都有可能出错或者遭到入侵。",
+      "内容": "微软CEO纳德拉提出，应当将AI智能体视作内部安全风险，因为任何能力足够强、接入重要系统的主体，都有可能出错或者遭到入侵。",
+      "来源": "新浪科技",
+      "分类": "AI应用",
+      "日期": "2026-12-28",
+      "热度": 57,
+      "链接": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfqynv5020883.shtml",
       "标签": [
-        "原生资讯",
-        "OpenAI 官方",
-        "OpenAI"
+        "微软"
       ],
-      "图片": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
-      "原标题": "【原生·安全】An update on OpenAI’s approach to safety cases",
-      "中文提炼": "",
+      "图片": {
+        "u": "http://n.sinaimg.cn/finance/c30320b4/20210712/wx_poster_finance1.png",
+        "w": 100,
+        "h": 100,
+        "t": ""
+      },
       "候选栏目": "AI",
-      "编辑分": 73,
+      "编辑分": 76,
       "评分分项": {
-        "可信度": 25,
-        "时效": 2,
+        "可信度": 17,
+        "时效": 20,
         "公共价值": 16,
-        "一手可追溯": 15,
+        "一手可追溯": 10,
         "完整度": 10,
         "真实图片": 0,
-        "编辑价值": 5,
+        "编辑价值": 3,
         "扣分": 0
       },
-      "来源级别": "A",
+      "来源级别": "B",
       "扣分项": [],
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-28T00:52:18+08:00"
+      "选入时间": "2026-12-28T05:18:42+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-28T00:52:18+08:00",
+    "as_of": "2026-12-28T05:18:42+08:00",
     "candidate_count": 602,
-    "rejected_count": 410,
+    "rejected_count": 409,
     "rejected": [
+      {
+        "id": 4211824382,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2602781722,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2578928398,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1204411681,
+        "reason": "off_topic"
+      },
       {
         "id": 987034003,
         "reason": "off_topic"
@@ -292,6 +309,10 @@
       },
       {
         "id": 1356243493,
+        "reason": "off_topic"
+      },
+      {
+        "id": 121997718,
         "reason": "off_topic"
       },
       {
@@ -1465,30 +1486,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 1909811476,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1906956948,
-        "reason": "off_topic"
-      },
-      {
-        "id": 179722002,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1751642798,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1729475321,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1696981666,
-        "reason": "off_topic"
-      },
-      {
         "id": 3299881155,
         "reason": "score_below_50",
         "score": 33
@@ -1569,12 +1566,22 @@
         "score": 33
       },
       {
-        "id": 466859520,
+        "id": 4808808,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 2574007823,
+        "id": 3319673132,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 1245927723,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 1242424347,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1594,32 +1601,17 @@
         "score": 32
       },
       {
-        "id": 2390677637,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
         "id": 124423572,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 1245927723,
+        "id": 4083075441,
         "reason": "score_below_50",
         "score": 32
       },
       {
-        "id": 4074794933,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 2681609804,
-        "reason": "score_below_50",
-        "score": 37
-      },
-      {
-        "id": 1884442996,
+        "id": 2390677637,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1639,17 +1631,17 @@
         "score": 33
       },
       {
-        "id": 1186152129,
+        "id": 129168182,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 1802461042,
         "reason": "score_below_50",
         "score": 26
       },
       {
         "id": 4288013220,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 317740319,
         "reason": "score_below_50",
         "score": 20
       },
@@ -1664,9 +1656,24 @@
         "score": 16
       },
       {
-        "id": 370258651,
+        "id": 3257618944,
         "reason": "score_below_50",
         "score": 20
+      },
+      {
+        "id": 110165307,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 3735049963,
+        "reason": "score_below_50",
+        "score": 20
+      },
+      {
+        "id": 2470484058,
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 461933557,
@@ -1682,16 +1689,6 @@
         "id": 619245987,
         "reason": "score_below_50",
         "score": 16
-      },
-      {
-        "id": 444437417,
-        "reason": "score_below_50",
-        "score": 20
-      },
-      {
-        "id": 2377391107,
-        "reason": "score_below_50",
-        "score": 21
       },
       {
         "id": 4190298209,
