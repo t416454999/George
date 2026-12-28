@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T05:18:42+08:00",
+  "generated": "2026-12-28T09:31:50+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 49211475,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -39,7 +39,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-28T05:18:42+08:00"
+      "选入时间": "2026-12-28T09:31:50+08:00"
     },
     {
       "id": 3172938100,
@@ -68,7 +68,7 @@
       "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写",
       "候选栏目": "国际形势",
-      "栏目状态": "partial",
+      "栏目状态": "ok",
       "编辑分": 78,
       "评分分项": {
         "可信度": 25,
@@ -85,7 +85,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-28T05:18:42+08:00"
+      "选入时间": "2026-12-28T09:31:50+08:00"
     },
     {
       "id": 563641457,
@@ -123,16 +123,44 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-28T05:18:42+08:00"
+      "选入时间": "2026-12-28T09:31:50+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-28T05:18:42+08:00",
+    "as_of": "2026-12-28T09:31:50+08:00",
     "candidate_count": 602,
-    "rejected_count": 409,
+    "rejected_count": 411,
     "rejected": [
       {
+        "id": 481481028,
+        "reason": "off_topic"
+      },
+      {
+        "id": 432307616,
+        "reason": "off_topic"
+      },
+      {
         "id": 4211824382,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3886422280,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3791712219,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3469103166,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3187605218,
+        "reason": "off_topic"
+      },
+      {
+        "id": 3003272924,
         "reason": "off_topic"
       },
       {
@@ -141,6 +169,22 @@
       },
       {
         "id": 2578928398,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2167184463,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2058974319,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1396049148,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1348283486,
         "reason": "off_topic"
       },
       {
@@ -1449,124 +1493,92 @@
         "reason": "off_topic"
       },
       {
-        "id": 2845285022,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2754123415,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2681554782,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2388067828,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2376947970,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2327411500,
-        "reason": "off_topic"
-      },
-      {
-        "id": 2295876539,
+        "id": 3909655255,
         "reason": "score_below_50",
-        "score": 49
+        "score": 39
       },
       {
-        "id": 2051742728,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1999165946,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3299881155,
+        "id": 3983047911,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 297546680,
+        "id": 2702480028,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 2258505793,
+        "id": 824198609,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 1279309804,
+        "id": 3792864905,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 2835443335,
+        "id": 4227322794,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 2309188577,
+        "id": 3888326665,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 1635779621,
+        "id": 1798317625,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 2950286463,
+        "id": 36993927,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 650031710,
+        "id": 1891932081,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 2667104334,
+        "id": 4077026142,
         "reason": "score_below_50",
-        "score": 37
+        "score": 39
       },
       {
-        "id": 249609533,
+        "id": 731613195,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 3896102650,
+        "id": 1291959698,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 2590896246,
+        "id": 1054885388,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 4053837901,
+        "id": 1344759044,
         "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
-        "id": 2122916627,
+        "id": 1795103141,
         "reason": "score_below_50",
-        "score": 33
-      },
-      {
-        "id": 1084573803,
-        "reason": "score_below_50",
-        "score": 33
+        "score": 39
       },
       {
         "id": 4808808,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 135817552,
         "reason": "score_below_50",
         "score": 38
       },
@@ -1576,12 +1588,32 @@
         "score": 38
       },
       {
+        "id": 527069288,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
         "id": 1245927723,
         "reason": "score_below_50",
         "score": 38
       },
       {
+        "id": 3844460343,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 2488645258,
+        "reason": "score_below_50",
+        "score": 34
+      },
+      {
         "id": 1242424347,
+        "reason": "score_below_50",
+        "score": 32
+      },
+      {
+        "id": 864200038,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1591,34 +1623,9 @@
         "score": 32
       },
       {
-        "id": 875046037,
+        "id": 2574007823,
         "reason": "score_below_50",
         "score": 32
-      },
-      {
-        "id": 1311121675,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 124423572,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 4083075441,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 2390677637,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 2488645258,
-        "reason": "score_below_50",
-        "score": 28
       },
       {
         "id": 2279186239,
@@ -1676,12 +1683,12 @@
         "score": 16
       },
       {
-        "id": 461933557,
+        "id": 3615216733,
         "reason": "score_below_50",
         "score": 16
       },
       {
-        "id": 3615216733,
+        "id": 461933557,
         "reason": "score_below_50",
         "score": 16
       },
