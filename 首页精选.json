@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T15:03:31+08:00",
+  "generated": "2026-12-30T23:03:00+08:00",
   "policy_version": "editorial-v1.0",
   "headline_id": 2362043530,
   "headline_reason": "可信来源、时效与公共价值达到推荐门槛",
@@ -49,7 +49,7 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-30T15:03:31+08:00"
+      "选入时间": "2026-12-30T23:03:00+08:00"
     },
     {
       "id": 4144709214,
@@ -83,50 +83,51 @@
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-30T15:03:31+08:00"
+      "选入时间": "2026-12-30T23:03:00+08:00"
     },
     {
-      "id": 49211475,
-      "标题": "【原生·研究】安全自动化研究",
-      "摘要": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the",
-      "内容": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the",
-      "来源": "arXiv AI",
-      "分类": "原生资讯",
-      "日期": "2026-12-26",
-      "热度": 50,
-      "链接": "https://arxiv.org/abs/2612.39815",
+      "id": 1780559957,
+      "标题": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "摘要": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "内容": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "来源": "量子位",
+      "分类": "AI应用",
+      "日期": "2026-12-30",
+      "热度": 65,
+      "链接": "https://www.qbitai.com/2026/12/520116.html",
       "标签": [
-        "原生资讯",
-        "arXiv AI"
+        "人形机器人"
       ],
-      "原标题": "【原生·研究】Safe Automated Research",
-      "中文提炼": "",
-      "图片": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "图片": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
       "候选栏目": "AI",
-      "编辑分": 73,
+      "编辑分": 76,
       "评分分项": {
-        "可信度": 25,
-        "时效": 2,
+        "可信度": 17,
+        "时效": 20,
         "公共价值": 16,
-        "一手可追溯": 15,
+        "一手可追溯": 10,
         "完整度": 10,
         "真实图片": 0,
-        "编辑价值": 5,
+        "编辑价值": 3,
         "扣分": 0
       },
-      "来源级别": "A",
+      "来源级别": "B",
       "扣分项": [],
       "入选理由": "可信来源、时效与公共价值达到推荐门槛",
       "规则版本": "editorial-v1.0",
       "重大世界杯比赛": false,
-      "选入时间": "2026-12-30T15:03:31+08:00"
+      "选入时间": "2026-12-30T23:03:00+08:00"
     }
   ],
   "audit": {
-    "as_of": "2026-12-30T15:03:31+08:00",
+    "as_of": "2026-12-30T23:03:00+08:00",
     "candidate_count": 602,
-    "rejected_count": 440,
+    "rejected_count": 439,
     "rejected": [
+      {
+        "id": 998556798,
+        "reason": "off_topic"
+      },
       {
         "id": 995571078,
         "reason": "off_topic"
@@ -145,6 +146,10 @@
       },
       {
         "id": 4134111173,
+        "reason": "off_topic"
+      },
+      {
+        "id": 4031984752,
         "reason": "off_topic"
       },
       {
@@ -168,6 +173,10 @@
         "reason": "off_topic"
       },
       {
+        "id": 316655015,
+        "reason": "off_topic"
+      },
+      {
         "id": 3160317509,
         "reason": "off_topic"
       },
@@ -180,11 +189,23 @@
         "reason": "off_topic"
       },
       {
+        "id": 2668257581,
+        "reason": "off_topic"
+      },
+      {
         "id": 2657416420,
         "reason": "off_topic"
       },
       {
+        "id": 2608911735,
+        "reason": "off_topic"
+      },
+      {
         "id": 2516354935,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2446896184,
         "reason": "off_topic"
       },
       {
@@ -197,6 +218,34 @@
       },
       {
         "id": 2354080987,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2311161959,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2258937307,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2131322208,
+        "reason": "off_topic"
+      },
+      {
+        "id": 2049732695,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1946035118,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1931552318,
+        "reason": "off_topic"
+      },
+      {
+        "id": 1506380466,
         "reason": "off_topic"
       },
       {
@@ -1557,63 +1606,6 @@
         "reason": "off_topic"
       },
       {
-        "id": 1215716732,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1185066110,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1179015607,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1162196079,
-        "reason": "off_topic"
-      },
-      {
-        "id": 114419250,
-        "reason": "off_topic"
-      },
-      {
-        "id": 1120726493,
-        "reason": "off_topic"
-      },
-      {
-        "id": 942078360,
-        "reason": "off_topic"
-      },
-      {
-        "id": 844282369,
-        "reason": "off_topic"
-      },
-      {
-        "id": 776085375,
-        "reason": "off_topic"
-      },
-      {
-        "id": 700046714,
-        "reason": "score_below_50",
-        "score": 49
-      },
-      {
-        "id": 654017967,
-        "reason": "off_topic"
-      },
-      {
-        "id": 535082412,
-        "reason": "off_topic"
-      },
-      {
-        "id": 490767446,
-        "reason": "off_topic"
-      },
-      {
-        "id": 3981192162,
-        "reason": "off_topic"
-      },
-      {
         "id": 250951687,
         "reason": "score_below_50",
         "score": 33
@@ -1694,7 +1686,27 @@
         "score": 33
       },
       {
+        "id": 2963352379,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
         "id": 606043658,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 1011885384,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 2817593416,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 4055516199,
         "reason": "score_below_50",
         "score": 38
       },
@@ -1704,27 +1716,17 @@
         "score": 38
       },
       {
-        "id": 3079466674,
-        "reason": "score_below_50",
-        "score": 38
-      },
-      {
-        "id": 620456384,
-        "reason": "score_below_50",
-        "score": 34
-      },
-      {
-        "id": 637582813,
-        "reason": "score_below_50",
-        "score": 38
-      },
-      {
         "id": 3640277587,
         "reason": "score_below_50",
         "score": 38
       },
       {
-        "id": 1964299088,
+        "id": 719068510,
+        "reason": "score_below_50",
+        "score": 38
+      },
+      {
+        "id": 4105548011,
         "reason": "score_below_50",
         "score": 38
       },
@@ -1734,14 +1736,19 @@
         "score": 34
       },
       {
-        "id": 1872130545,
+        "id": 2780891506,
         "reason": "score_below_50",
         "score": 39
       },
       {
-        "id": 2963352379,
+        "id": 2096940753,
         "reason": "score_below_50",
-        "score": 32
+        "score": 34
+      },
+      {
+        "id": 1872130545,
+        "reason": "score_below_50",
+        "score": 39
       },
       {
         "id": 3155084039,
@@ -1755,16 +1762,6 @@
       },
       {
         "id": 931927849,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 181023429,
-        "reason": "score_below_50",
-        "score": 32
-      },
-      {
-        "id": 3389280248,
         "reason": "score_below_50",
         "score": 32
       },
@@ -1804,19 +1801,14 @@
         "score": 20
       },
       {
-        "id": 461933557,
-        "reason": "score_below_50",
-        "score": 16
-      },
-      {
-        "id": 619245987,
-        "reason": "score_below_50",
-        "score": 16
-      },
-      {
-        "id": 444437417,
+        "id": 1235035727,
         "reason": "score_below_50",
         "score": 20
+      },
+      {
+        "id": 2470484058,
+        "reason": "score_below_50",
+        "score": 16
       },
       {
         "id": 4190298209,
