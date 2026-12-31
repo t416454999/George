@@ -1,13 +1,67 @@
 {
-  "updated": "2026-12-31T09:53:39+08:00",
-  "as_of": "2026-12-31T09:53:39+08:00",
+  "updated": "2026-12-31T17:04:16+08:00",
+  "as_of": "2026-12-31T17:04:16+08:00",
   "category": "国际形势",
   "source": "联合国新闻 / GDELT",
   "description": "全球局势与外交动态；仅展示摘要并链接至原始来源。",
-  "status": "ok",
-  "message": "",
+  "status": "partial",
+  "message": "GDELT：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28diplomacy+OR+ceasefire+OR+summit+OR+sanctions+OR+%22peace+talks%22%29&mode=artlist&format=json&maxrecords=20&sort=datedesc&timespan=2d",
   "count": 40,
   "articles": [
+    {
+      "id": 3537398217,
+      "标题": "【子午播报】2026年12月31日",
+      "摘要": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。2026年12月31日是联合国秘书长古特雷斯10年任期的最后一天。纽约联合国总部30日举行纪念活动，送别古特雷斯。从2017到2026，古特雷斯的联合国十年，经历了疫情、战争与撕裂。今天，他正式告别。身后，是一个比十年前更加分裂的世界；面前，是一个仍在等待下一任掌舵人的联合国。再见，秘书长先生！但联合国的未来，又将驶向何方？",
+      "来源": "联合国新闻",
+      "分类": "国际形势",
+      "日期": "2026-12-31",
+      "链接": "https://news.un.org/feed/view/zh/story/2026/12/1143432",
+      "标签": [
+        "国际",
+        "联合国"
+      ],
+      "图片": "assets/media/un-3537398217.webp",
+      "封面": "assets/media/un-3537398217.webp",
+      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/15-07-2024_un_meridian.png/image560x340cropped.jpg",
+      "导语": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。2026年12月31日是联合国秘书长古特雷斯10年任期的最后一天。纽约联合国总部30日举行纪念活动，送别古特雷斯。从2017到2026，古特雷斯的联合国十年，经历",
+      "要点": [
+        "发生了什么",
+        "涉及哪些主体",
+        "后续值得关注什么"
+      ],
+      "正文": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。2026年12月31日是联合国秘书长古特雷斯10年任期的最后一天。纽约联合国总部30日举行纪念活动，送别古特雷斯。从2017到2026，古特雷斯的联合国十年，经历了疫情、战争与撕裂。今天，他正式告别。身后，是一个比十年前更加分裂的世界；面前，是一个仍在等待下一任掌舵人的联合国。再见，秘书长先生！但联合国的未来，又将驶向何方？。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
+      "编辑方式": "规则整理",
+      "原文链接": "https://news.un.org/feed/view/zh/story/2026/12/1143432",
+      "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
+      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
+    },
+    {
+      "id": 2767062935,
+      "标题": "【现场直击】再见，古特雷斯秘书长！",
+      "摘要": "2026年12月31日是联合国秘书长古特雷斯10年任期的最后一天。纽约联合国总部30日举行纪念活动，送别古特雷斯",
+      "来源": "联合国新闻",
+      "分类": "国际形势",
+      "日期": "2026-12-30",
+      "链接": "https://news.un.org/feed/view/zh/story/2026/12/1143433",
+      "标签": [
+        "国际",
+        "联合国"
+      ],
+      "图片": "assets/media/un-2767062935.webp",
+      "封面": "assets/media/un-2767062935.webp",
+      "原始图片": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/30-12-2026_UN%20SGs.jpg/image560x340cropped.jpg",
+      "导语": "2026年12月31日是联合国秘书长古特雷斯10年任期的最后一天。纽约联合国总部30日举行纪念活动，送别古特雷斯",
+      "要点": [
+        "发生了什么",
+        "涉及哪些主体",
+        "后续值得关注什么"
+      ],
+      "正文": "2026年12月31日是联合国秘书长古特雷斯10年任期的最后一天。纽约联合国总部30日举行纪念活动，送别古特雷斯。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
+      "编辑方式": "规则整理",
+      "原文链接": "https://news.un.org/feed/view/zh/story/2026/12/1143433",
+      "出处说明": "根据联合国新闻公开元数据/摘要整理，非原文转载。",
+      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
+    },
     {
       "id": 993563174,
       "标题": "古特雷斯呼吁全面执行安理会决议 停止敌对行动并维护黎巴嫩主权",
@@ -1074,66 +1128,6 @@
       "编辑方式": "规则整理",
       "原文链接": "https://gazette.com/2026/12/30/a-taste-of-asia-four-new-restaurants-spice-up-north-colorado-springs/",
       "出处说明": "根据gazette.com公开元数据/摘要整理，非原文转载。",
-      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
-    },
-    {
-      "id": 2077031928,
-      "标题": "外文资讯",
-      "原标题": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-      "标题翻译方式": "短译/历史复用",
-      "摘要": "全球新闻索引收录的 wwaytv3.com 最新报道，点击阅读原文。",
-      "来源": "wwaytv3.com",
-      "分类": "国际形势",
-      "日期": "2026-12-31",
-      "链接": "https://www.wwaytv3.com/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins/",
-      "标签": [
-        "国际",
-        "全球媒体"
-      ],
-      "原始图片": "https://wpcdn.us-east-1.vip.tn-cloud.net/www.wwaytv3.com/content/uploads/2022/03/e/a/mgn-1280x960-20316b00-gbhkp.jpg",
-      "数据截至": "2026-12-31T01:53:34+00:00",
-      "图片": "assets/covers/international.svg",
-      "封面": "assets/covers/international.svg",
-      "导语": "全球新闻索引收录的 wwaytv3.com 最新报道，点击阅读原文",
-      "要点": [
-        "发生了什么",
-        "涉及哪些主体",
-        "后续值得关注什么"
-      ],
-      "正文": "全球新闻索引收录的 wwaytv3.com 最新报道，点击阅读原文。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
-      "编辑方式": "规则整理",
-      "原文链接": "https://www.wwaytv3.com/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins/",
-      "出处说明": "根据wwaytv3.com公开元数据/摘要整理，非原文转载。",
-      "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
-    },
-    {
-      "id": 3123088713,
-      "标题": "外文资讯",
-      "原标题": "West Coast Cookbook & Speakeasy Daily Special , Smothered Benedict Wednesdays Podcast ( Audio )",
-      "标题翻译方式": "短译/历史复用",
-      "摘要": "全球新闻索引收录的 dailykos.com 最新报道，点击阅读原文。",
-      "来源": "dailykos.com",
-      "分类": "国际形势",
-      "日期": "2026-12-31",
-      "链接": "https://www.dailykos.com/stories/2026/12/30/800148579/community/west-coast-cookbook-speakeasy-daily-special-smothered-benedict-wednesdays-podcast-audio/",
-      "标签": [
-        "国际",
-        "全球媒体"
-      ],
-      "原始图片": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/04/WCC-Podcast_Art-4.jpg",
-      "数据截至": "2026-12-31T01:53:34+00:00",
-      "图片": "assets/covers/international.svg",
-      "封面": "assets/covers/international.svg",
-      "导语": "全球新闻索引收录的 dailykos.com 最新报道，点击阅读原文",
-      "要点": [
-        "发生了什么",
-        "涉及哪些主体",
-        "后续值得关注什么"
-      ],
-      "正文": "全球新闻索引收录的 dailykos.com 最新报道，点击阅读原文。本短稿依据公开标题与摘要整理，用于帮助读者快速了解事件脉络；信息仍可能更新，请结合原出处核对",
-      "编辑方式": "规则整理",
-      "原文链接": "https://www.dailykos.com/stories/2026/12/30/800148579/community/west-coast-cookbook-speakeasy-daily-special-smothered-benedict-wednesdays-podcast-audio/",
-      "出处说明": "根据dailykos.com公开元数据/摘要整理，非原文转载。",
       "版权": "标题与摘要版权归原发布者；本站短稿为资料性改写"
     }
   ]
