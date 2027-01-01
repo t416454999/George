@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T16:05:36+08:00",
+  "updated": "2027-01-01T16:28:08+08:00",
   "stable": [
     {
       "名称": "Ollama",
       "repo": "ollama/ollama",
       "说明": "本地大模型运行工具，一键下载并运行 Llama、DeepSeek、Qwen 等开源模型。",
-      "星标": "192.0k",
+      "星标": "192.1k",
       "本周变化": "─",
       "语言": "Go"
     },
@@ -53,107 +53,99 @@
       "名称": "Cursor",
       "repo": "getcursor/cursor",
       "说明": "AI 原生代码编辑器，深度集成 Claude 和 GPT 模型，支持自然语言编程和多文件重构。",
-      "星标": "33.4k",
+      "星标": "33.5k",
       "本周变化": "─",
       "语言": ""
     }
   ],
   "trending": [
     {
-      "名称": "Horizon",
-      "repo": "Thysrael/Horizon",
-      "说明": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "星标": 24872,
-      "本周新增": 8288,
-      "语言": "Python"
-    },
-    {
       "名称": "agent-sprite-forge",
       "repo": "0x0funky/agent-sprite-forge",
       "说明": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "星标": 15667,
-      "本周新增": 7338,
+      "星标": 16522,
+      "本周新增": 8531,
       "语言": "Python"
     },
     {
-      "名称": "reverse-api-engineer",
-      "repo": "kalil0321/reverse-api-engineer",
-      "说明": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "星标": 16906,
-      "本周新增": 7506,
+      "名称": "Horizon",
+      "repo": "Thysrael/Horizon",
+      "说明": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "星标": 25188,
+      "本周新增": 8402,
       "语言": "Python"
     },
     {
       "名称": "MinerU",
       "repo": "opendatalab/MinerU",
       "说明": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "星标": 90343,
-      "本周新增": 3770,
+      "星标": 90937,
+      "本周新增": 4706,
       "语言": "Python"
     },
     {
-      "名称": "Agent-Reach",
-      "repo": "Panniantong/Agent-Reach",
-      "说明": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "星标": 131669,
-      "本周新增": 8092,
+      "名称": "reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "说明": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "星标": 17999,
+      "本周新增": 7424,
       "语言": "Python"
     },
     {
       "名称": "Decepticon",
       "repo": "BitterSecurity/Decepticon",
       "说明": "Autonomous Hacking Agent for Red Team",
-      "星标": 32903,
-      "本周新增": 8483,
+      "星标": 33773,
+      "本周新增": 9499,
       "语言": "Python"
     },
     {
-      "名称": "ui-ux-pro-max-skill",
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "说明": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "星标": 177192,
-      "本周新增": 8594,
+      "名称": "Agent-Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "说明": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "星标": 132073,
+      "本周新增": 8475,
       "语言": "Python"
     },
     {
       "名称": "ai-pose-gallery-zh",
       "repo": "anhao/ai-pose-gallery-zh",
       "说明": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "星标": 13636,
-      "本周新增": 2377,
+      "星标": 13944,
+      "本周新增": 2643,
       "语言": "TypeScript"
     },
     {
-      "名称": "linkedin-skills",
-      "repo": "sergebulaev/linkedin-skills",
-      "说明": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "星标": 9733,
-      "本周新增": 2790,
+      "名称": "ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "说明": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "星标": 177782,
+      "本周新增": 8164,
       "语言": "Python"
     },
     {
       "名称": "raea",
       "repo": "shinyobjectz/raea",
       "说明": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "星标": 9185,
-      "本周新增": 2202,
+      "星标": 10164,
+      "本周新增": 2488,
       "语言": "TypeScript"
     },
     {
-      "名称": "dsh-Go",
-      "repo": "ccch1mneyyy/dsh-Go",
-      "说明": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "星标": 87074,
-      "本周新增": 15456,
-      "语言": "Dart"
+      "名称": "linkedin-skills",
+      "repo": "sergebulaev/linkedin-skills",
+      "说明": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "星标": 9893,
+      "本周新增": 2947,
+      "语言": "Python"
     },
     {
-      "名称": "cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "说明": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "星标": 16767,
-      "本周新增": 5078,
-      "语言": "TypeScript"
+      "名称": "deer-flow",
+      "repo": "bytedance/deer-flow",
+      "说明": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "星标": 88542,
+      "本周新增": 1368,
+      "语言": "Python"
     }
   ]
 }
